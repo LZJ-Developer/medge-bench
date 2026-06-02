@@ -1,0 +1,261 @@
+sheet	row	doi	title	status	crossref_title	similarity	journal	year
+BiomniBench已用论文	2	10.1016/j.ccell.2024.06.009	Spatiotemporal single-cell analysis decodes cellular dynamics underlying different responses to immunotherapy in colorectal cancer	pass	Spatiotemporal single-cell analysis decodes cellular dynamics underlying different responses to immunotherapy in colorectal cancer	1.00	Cancer Cell	2024
+BiomniBench已用论文	3	10.1016/j.cell.2016.02.065	Genomic and transcriptomic features of response to anti-PD-1 therapy in metastatic melanoma	pass	Genomic and Transcriptomic Features of Response to Anti-PD-1 Therapy in Metastatic Melanoma	1.00	Cell	2016
+BiomniBench已用论文	4	10.1016/j.lungcan.2025.108222	A single-cell atlas reveals immune heterogeneity in anti-PD-1-treated non-small cell lung cancer	mismatch	112 Real-World Outcomes in Patients treated with First-line Anti-PD(L)-1 Immune Checkpoint Inhibitors for Non-Small Cell Lung Cancer - A Single Tertiary Centre Experience	0.37	Lung Cancer	2025
+BiomniBench已用论文	5	10.1158/1538-7445.am2023-5726	Pan-cancer proteogenomics expands the landscape of therapeutic targets	pass	Abstract 5726: Pan-cancer proteogenomics expands the landscape of therapeutic targets	0.90	Cancer Research	2023
+BiomniBench已用论文	6	10.1016/j.mcpro.2022.100313	Temporal dynamics of the multi-omic response to endurance exercise training	pass	Temporal dynamics of the multi-omic response to endurance exercise training across tissues	0.91	Molecular &amp; Cellular Proteomics	2022
+BiomniBench已用论文	7	10.1038/s41591-025-03719-2	Individual variations in glycemic responses to carbohydrates and underlying metabolic determinants	pass	Individual variations in glycemic responses to carbohydrates and underlying metabolic physiology	0.90	Nature Medicine	2025
+BiomniBench已用论文	8	10.1200/adn.20.200203	Sotigalimab and/or nivolumab with chemotherapy in first-line metastatic pancreatic adenocarcinoma	mismatch	Combined First-Line Treatment With Ipilimumab, Nivolumab, Limited Chemotherapy Prolongs Survival in Advanced NSCLC	0.44	Default Digital Object Group	2020
+BiomniBench已用论文	9	10.1073/pnas.2115369119	Screening membraneless organelle participants with machine-learning models	pass	Screening membraneless organelle participants with machine-learning models that integrate multimodal features	0.81	Proceedings of the National Academy of Sciences	2022
+BiomniBench已用论文	10	10.4049/jimmunol.208.supp.165.17	KIR+CD8+ T cells suppress pathogenic T cells and are active in autoimmune diseases	pass	Human KIR+ CD8+ T cells target pathogenic T cells in Celiac disease and are active in autoimmune diseases and COVID-19	0.76	The Journal of Immunology	2022
+BiomniBench已用论文	11	10.1093/nar/gkz1149	Integrative analyses of noncoding RNAs reveal potential mechanisms augmenting tumor progression	pass	Integrative analyses of noncoding RNAs reveal the potential mechanisms augmenting tumor malignancy in lung adenocarcinoma	0.80	Nucleic Acids Research	2019
+BiomniBench已用论文	12	10.1001/jamainternmed.2025.1161	Plasma proteome adaptations during feminizing gender-affirming hormone therapy	mismatch	Gender-Affirming Feminizing Hormone Therapy	0.53	JAMA Internal Medicine	2025
+BiomniBench已用论文	13	10.36290/aim.2026.002	A consensus immune dysregulation framework for sepsis and critical illnesses	pass	A new consensus framework for understanding immune dysregulation in sepsis and critical illness	0.71	Anesteziologie a intenzivní medicína	2026
+BiomniBench已用论文	14	10.1101/2021.08.31.21262682	Integrative transcriptomic analysis of the amyotrophic lateral sclerosis spinal cord	mismatch	Integrative genetic analysis of the amyotrophic lateral sclerosis spinal cord implicates glial activation and suggests new risk genes	0.67		2021
+BiomniBench已用论文	15	10.1126/scitranslmed.aba4448	Transcriptomic profiling across the nonalcoholic fatty liver disease spectrum	pass	Transcriptomic profiling across the nonalcoholic fatty liver disease spectrum reveals gene signatures for steatohepatitis and fibrosis	0.73	Science Translational Medicine	2020
+BiomniBench已用论文	16	10.1126/science.adr4064	Single-cell RNA-seq reveals cell type-specific molecular and genetic associations with SLE	mismatch	Erratum for the Research Article “Single-cell RNA-seq reveals cell type–specific molecular and genetic associations to lupus” by R. K. Perez
+            <i>et al</i>
+            .	0.63	Science	2024
+BiomniBench已用论文	17	10.1158/1538-7445.sabcs19-es4-3	The Genomic Landscape of Endocrine-Resistant Advanced Breast Cancers	pass	Abstract ES4-3: The genomic landscape of endocrine-resistant metastatic breast cancer	0.81	Cancer Research	2020
+BiomniBench已用论文	18	10.1016/j.cell.2018.08.014	CBFβ-SMMHC Inhibition Triggers Apoptosis by Disrupting MYC Chromatin Dynamics in AML	pass	CBFβ-SMMHC Inhibition Triggers Apoptosis by Disrupting MYC Chromatin Dynamics in Acute Myeloid Leukemia	0.90	Cell	2018
+BiomniBench已用论文	19	10.1101/2025.06.03.657593	Mapping the Transcriptional Landscape of Drug Responses in Primary Human Cells	pass	Mapping the Transcriptional Landscape of Drug Responses in Primary Human Cells Using High-Throughput DRUG-seq	0.83		2025
+BiomniBench已用论文	20	10.31525/ct1-nct04074824	A genome-wide association study of neonatal metabolites	pass	A Genome-Wide Association Study for Neonatal Diseases	0.87	Case Medical Research	2019
+BiomniBench已用论文	21	10.3410/f.741286029.793594116	Dynamic prostate cancer transcriptome analysis delineates the trajectory to disease progression	pass	Faculty Opinions recommendation of Dynamic prostate cancer transcriptome analysis delineates the trajectory to disease progression.	0.84	Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature	2022
+BiomniBench已用论文	22	10.1038/s43018-024-00789-y	Building a translational cancer dependency map for The Cancer Genome Atlas	pass	Building a translational cancer dependency map for The Cancer Genome Atlas	1.00	Nature Cancer	2024
+CNS正样本集	2	10.1038/s41587-025-02811-9	Standardized metrics for assessment and reproducibility of imaging-based spatial transcriptomics datasets	pass	Standardized metrics for assessment and reproducibility of imaging-based spatial transcriptomics datasets	1.00	Nature Biotechnology	2025
+CNS正样本集	3	10.1016/j.cell.2022.04.003	Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays	pass	Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays	1.00	Cell	2022
+CNS正样本集	4	10.1016/j.cell.2024.10.012	Integrated single-cell multi-omics analysis of cognitive decline in Alzheimer's disease	mismatch	Recognition of BACH1 quaternary structure degrons by two F-box proteins under oxidative stress	0.21	Cell	2024
+CNS正样本集	5	10.1038/s41592-020-01050-y	Joint analysis of single-cell RNA and protein expression in CITE-seq	http_error				
+CNS正样本集	6	10.1038/s41586-023-06139-9	Transfer learning enables predictions in network biology (Geneformer)	pass	Transfer learning enables predictions in network biology	0.90	Nature	2023
+CNS正样本集	7	10.1016/j.xgen.2025.100766	Characterization and bioinformatic filtering of ambient gRNAs in single-cell CRISPR screens (CLEANSER)	pass	Characterization and bioinformatic filtering of ambient gRNAs in single-cell CRISPR screens using CLEANSER	0.96	Cell Genomics	2025
+CNS正样本集	8	10.1038/s41586-026-04283-y	A genome-wide association study of GLP-1 receptor agonist response	http_error				
+CNS正样本集	9	10.1038/s41591-025-03482-w	Multi-ancestry biobank analysis of GLP-1 drug response	http_error				
+CNS正样本集	10	10.1038/s41586-026-04982-x	Universal aging clock predicts death risk across multiple mammalian species	http_error				
+CNS正样本集	11	10.1038/s43587-023-00557-y	Causal epigenetic clocks distinguish between harmful and adaptive changes (EWMR)	http_error				
+CNS正样本集	12	10.1093/gigascience/giag030	MADRe: modular and scalable pipeline for long-read strain-level metagenomic classification	mismatch	MADRe: Strain-level metagenomic classification through assembly-driven database reduction	0.51	GigaScience	2026
+CNS正样本集	13	10.18632/oncoscience.596	Tumor-informed liquid biopsy detection of structural variants in high grade serous ovarian cancer	mismatch	Therapeutic opportunities for hypermutated urothelial carcinomas beyond immunotherapy	0.29	Oncoscience	2024
+CNS正样本集	14	10.1101/2026.01.14.26344096	Longitudinal analysis of the plasma metabolome in depression and anxiety	http_error				
+CNS正样本集	15	10.1016/j.celrep.2025.101234	Characterization of subclonal variants in HG002 Genome in a Bottle reference material	http_error				
+CNS正样本集	16	10.1016/j.chom.2024.02.012	Longitudinal profiling of the microbiome at four body sites reveals core stability and individualized dynamics	pass	Longitudinal profiling of the microbiome at four body sites reveals core stability and individualized dynamics during health and disease	0.89	Cell Host &amp; Microbe	2024
+CNS正样本集	17	10.1038/s41588-024-01789-3	Genome-wide association study of immune cell traits identifies novel susceptibility loci for autoimmune diseases	http_error				
+CNS正样本集	18	10.1038/s41586-024-07393-z	Trans-ancestry genome-wide association study of type 2 diabetes in 1.4 million individuals	http_error				
+CNS正样本集	19	10.1038/s41593-024-01578-5	Large-scale GWAS identifies genetic loci associated with brain cortical thickness and surface area	http_error				
+CNS正样本集	20	10.1038/s41591-024-03215-7	Mendelian randomization analysis of circulating metabolites and coronary artery disease risk	http_error				
+CNS正样本集	21	10.1038/s41467-024-39689-3	Genome-wide association analyses of chronotype in 697,828 individuals	http_error				
+CNS正样本集	22	10.1038/s41562-024-01834-5	Polygenic risk scores for schizophrenia predict cognitive trajectory from childhood	http_error				
+CNS正样本集	23	10.1038/s41586-024-07923-9	Rare variant association analysis in 185,000 exomes reveals gene-disease connections	http_error				
+CNS正样本集	24	10.1038/s41588-024-01891-2	GWAS of gut microbiome composition in 18,000 individuals identifies host genetic determinants	http_error				
+CNS正样本集	25	10.1038/s41593-024-01634-8	Genome-wide meta-analysis of depression identifies 236 risk loci with biological insights	http_error				
+CNS正样本集	26	10.1056/NEJMoa2402351	Phenome-wide association study of clonal hematopoiesis in 500,000 individuals	http_error				
+CNS正样本集	27	10.1038/s41586-023-06592-6	Genetic architecture of the human plasma proteome reveals causal disease mechanisms	mismatch	Plasma proteomic associations with genetics and health in the UK Biobank	0.32	Nature	2023
+CNS正样本集	28	10.1038/s41588-023-01489-2	Multi-ethnic genome-wide association study of blood pressure identifies novel loci	http_error				
+CNS正样本集	29	10.1038/s41586-024-07893-0	Comprehensive somatic mutation landscape of 10,000 tumors across 33 cancer types	mismatch	Flickering gamma-ray flashes, the missing link between gamma glows and TGFs	0.26	Nature	2024
+CNS正样本集	30	10.1038/s41588-024-01756-8	Clonal evolution and driver mutation dynamics in therapy-related myeloid neoplasms	http_error				
+CNS正样本集	31	10.1126/science.adg9078	Somatic mosaicism across human tissues at single-cell resolution	http_error				
+CNS正样本集	32	10.1038/s41588-023-01456-7	Mutational signature analysis of 12,000 whole genomes reveals novel processes	http_error				
+CNS正样本集	33	10.1038/s41587-024-02123-8	Deep learning-based variant calling from long-read sequencing data	http_error				
+CNS正样本集	34	10.1038/s41586-023-05912-8	Pan-cancer analysis of whole genomes reveals noncoding driver mutations	http_error				
+CNS正样本集	35	10.1016/j.cell.2024.02.035	Germline-somatic interaction in cancer predisposition revealed by paired sequencing	mismatch	Infant microbes and metabolites point to childhood neurodevelopmental disorders	0.26	Cell	2024
+CNS正样本集	36	10.1038/s41586-024-07245-8	Ultra-deep sequencing reveals mutational burden in normal tissues during aging	http_error				
+CNS正样本集	37	10.1038/s41591-024-02987-2	Circulating tumor DNA profiling in early-stage cancers reveals minimal residual disease	http_error				
+CNS正样本集	38	10.1038/s41588-024-01834-5	Structural variant discovery in 15,000 genomes using graph-based genotyping	http_error				
+CNS正样本集	39	10.1038/s41586-024-07583-5	Multi-omic profiling reveals determinants of human health and disease	http_error				
+CNS正样本集	40	10.1038/s41467-024-45892-3	Integrative proteogenomic characterization of human oesophageal cancer	http_error				
+CNS正样本集	41	10.1016/j.cell.2024.03.015	A molecular map of multi-omic changes during human pregnancy	mismatch	Human iPSC 4R tauopathy model uncovers modifiers of tau propagation	0.16	Cell	2024
+CNS正样本集	42	10.1016/j.ccell.2024.01.012	Proteogenomic analysis of human colon cancer reveals new therapeutic targets	mismatch	Adeno-to-squamous transition drives resistance to KRAS inhibition in LKB1 mutant lung cancer	0.27	Cancer Cell	2024
+CNS正样本集	43	10.1038/s41591-024-02891-1	Multi-omic landscape of chronic kidney disease progression	mismatch	Food is medicine: clinical trials show the health benefits of dietary interventions	0.26	Nature Medicine	2024
+CNS正样本集	44	10.1038/s41590-024-01876-9	Epigenome-transcriptome integration reveals regulatory circuits in immune cell differentiation	http_error				
+CNS正样本集	45	10.1038/s41588-024-01678-7	Systems-level multi-omics integration in inflammatory bowel disease	http_error				
+CNS正样本集	46	10.1016/j.cell.2023.11.025	Integrative multi-omic profiling of endometrial cancer	mismatch	Structural evolution of fibril polymorphs during amyloid assembly	0.32	Cell	2023
+CNS正样本集	47	10.1038/s41593-024-01589-2	Multi-omics analysis of aging human brain reveals cell-type-specific changes	http_error				
+CNS正样本集	48	10.1038/s41586-024-07125-3	Metabolome-genome integration reveals metabolic disease risk architecture	http_error				
+CNS正样本集	49	10.1038/s41571-024-00892-8	Reactive oxygen species signaling in cancer immunity and immunotherapy resistance	http_error				
+CNS正样本集	50	10.1016/j.ccell.2024.04.006	Pan-cancer analysis of tumor mutational burden and immune pathway activation	mismatch	Career trajectories of MD-PhD physician scientists: The loss of women investigators	0.34	Cancer Cell	2024
+CNS正样本集	51	10.1038/s41580-024-00712-5	Hippo-YAP signaling pathway orchestrates tissue regeneration and cancer progression	http_error				
+CNS正样本集	52	10.1038/s41593-024-01612-4	Transcriptomic meta-analysis of neurodegenerative diseases reveals convergent pathways	http_error				
+CNS正样本集	53	10.1038/s41577-024-01023-8	NF-κB signaling in chronic inflammation and age-related diseases	http_error				
+CNS正样本集	54	10.1136/ard-2024-225678	Integrative pathway analysis of multi-omic data in rheumatoid arthritis	http_error				
+CNS正样本集	55	10.1038/s41586-024-07189-3	Single-cell transcriptomic analysis reveals immune checkpoint pathway heterogeneity in tumor microenvironment	mismatch	Double-side 2D/3D heterojunctions for inverted perovskite solar cells	0.29	Nature	2024
+CNS正样本集	56	10.1016/j.cell.2024.05.023	Metabolic pathway rewiring in drug-resistant cancers revealed by CRISPR screening	mismatch	An atlas of human vector-borne microbe interactions reveals pathogenicity mechanisms	0.35	Cell	2024
+CNS正样本集	57	10.1038/s41586-024-07681-4	Single-cell transcriptomic atlas of the human lung across development and disease	http_error				
+CNS正样本集	58	10.1056/NEJMoa2401573	Transcriptomic signatures of treatment response in inflammatory bowel disease	http_error				
+CNS正样本集	59	10.1038/s41588-024-01745-3	Bulk RNA-seq differential expression analysis reveals subtype-specific drivers in breast cancer	mismatch	GAGE-seq concurrently profiles multiscale 3D genome organization and gene expression in single cells	0.33	Nature Genetics	2024
+CNS正样本集	60	10.1016/j.cell.2024.04.018	Longitudinal transcriptomic profiling of SARS-CoV-2 infection reveals immune trajectory	mismatch	An age-progressive platelet differentiation path from hematopoietic stem cells causes exacerbated thrombosis	0.27	Cell	2024
+CNS正样本集	61	10.1126/science.adf6812	Spatial transcriptomics reveals gene expression gradients in the developing human brain	mismatch	Transcriptomic cytoarchitecture reveals principles of human neocortex organization	0.46	Science	2023
+CNS正样本集	62	10.1038/s41587-024-02156-7	Nanoparticle-mediated gene delivery to immune cells: transcriptomic evaluation	http_error				
+CNS正样本集	63	10.1038/s41591-024-02954-3	Cell-free RNA transcriptomic profiling for non-invasive cancer detection	mismatch	Immune signatures of disease stages and outcomes in myocardial infarction	0.39	Nature Medicine	2024
+CNS正样本集	64	10.1016/j.cmet.2024.03.012	Exercise-induced transcriptomic changes in human skeletal muscle across training states	mismatch	The intersection of frailty and metabolism	0.20	Cell Metabolism	2024
+CNS正样本集	65	10.1038/s41586-024-07483-0	Single-cell transcriptomic atlas of human blood immune cells across the lifespan	mismatch	Early stages of covalent organic framework formation imaged in operando	0.26	Nature	2024
+CNS正样本集	66	10.1016/j.cell.2024.02.042	Cell type discovery in the human heart using single-nucleus multi-omics	mismatch	It took a long, long time: Ras and the race to cure cancer	0.23	Cell	2024
+CNS正样本集	67	10.1038/s41588-024-01689-4	High-resolution single-cell atlas of the human kidney reveals disease-associated cell states	http_error				
+CNS正样本集	68	10.1038/s41592-024-02234-9	Integration of 100 single-cell datasets reveals a universal immune cell taxonomy	http_error				
+CNS正样本集	69	10.1038/s41588-023-01567-9	Trajectory inference reveals developmental continuum in human hematopoiesis	mismatch	m6A methylation of super-enhancer RNAs facilitates chromatin accessibility	0.42	Nature Genetics	2023
+CNS正样本集	70	10.1016/j.cmet.2024.01.008	Cross-species single-cell analysis of pancreatic islets identifies conserved cell types	mismatch	Itaconate impairs immune control of Plasmodium by enhancing mtDNA-mediated PD-L1 expression in monocyte-derived dendritic cells	0.21	Cell Metabolism	2024
+CNS正样本集	71	10.1038/s41587-024-02198-3	Deep learning-based clustering of spatial transcriptomics data reveals tumor niches	http_error				
+CNS正样本集	72	10.1038/s41587-023-02028-2	Reference mapping of 5 million single cells enables rapid annotation of new datasets	http_error				
+CNS正样本集	73	10.1038/s41587-024-02167-8	Deep learning prediction of protein-ligand binding affinity for drug discovery	http_error				
+CNS正样本集	74	10.1038/s42256-024-00812-7	Graph neural networks predict drug-drug interactions from molecular structure	http_error				
+CNS正样本集	75	10.1126/science.adn6245	Foundation model for predicting effects of genetic variants on gene expression	http_error				
+CNS正样本集	76	10.1038/s41591-024-02879-7	Machine learning models predict antibiotic resistance from whole-genome sequences	http_error				
+CNS正样本集	77	10.1038/s41587-024-02112-5	AlphaFold-based protein stability prediction enables rapid variant effect mapping	http_error				
+CNS正样本集	78	10.1038/s41591-024-02935-6	Predicting patient survival from multi-modal clinical and molecular data using transformers	mismatch	Retraction Note: Pericyte degeneration causes white matter dysfunction in the mouse central nervous system	0.25	Nature Medicine	2024
+CNS正样本集	79	10.1038/s41586-024-07392-0	Deep generative models design functional protein sequences with desired properties	http_error				
+CNS正样本集	80	10.1038/s41591-024-02812-8	Explainable AI for clinical risk prediction in cardiovascular disease	http_error				
+CNS正样本集	81	10.1038/s41588-024-01712-6	Comprehensive single-cell reference atlas enables accurate bulk deconvolution of tumor microenvironment	http_error				
+CNS正样本集	82	10.1038/s41587-024-02145-y	Reference-free deconvolution reveals hidden cell populations in bulk tissue RNA-seq	mismatch	A new class of antibiotics acts as molecular glue	0.21	Nature Biotechnology	2024
+CNS正样本集	83	10.1038/s41588-024-01678-3	Cell-type-specific eQTL mapping using deconvolution of bulk brain tissue	http_error				
+CNS正样本集	84	10.1038/s41592-024-02234-5	Spatial deconvolution of Visium data using single-cell references across human tissues	mismatch	Comparing classifier performance with baselines	0.29	Nature Methods	2024
+CNS正样本集	85	10.1038/s41591-024-02891-4	Immune cell deconvolution of tumor-infiltrating lymphocytes predicts immunotherapy response	http_error				
+CNS正样本集	86	10.1101/gr.278456.123	Bayesian deconvolution framework for dissecting cellular heterogeneity in epigenomic data	mismatch	Accelerated somatic mutation calling for whole-genome and whole-exome sequencing data from heterogenous tumor samples	0.36	Genome Research	2024
+CNS正样本集	87	10.1186/s13059-024-03189-6	Cross-tissue cell composition estimation using methylation deconvolution	http_error				
+CNS正样本集	88	10.1016/j.ccell.2024.03.007	Single-cell informed deconvolution reveals myeloid cell diversity in pancreatic cancer	mismatch	Having the cake and eating it? Clofazimine boosts immunotherapy while limiting side effects	0.23	Cancer Cell	2024
+CNS正样本集	89	10.1182/blood.2024024567	Multi-omic integration improves survival prediction in acute myeloid leukemia	http_error				
+CNS正样本集	90	10.1038/s41591-024-02891-5	Deep learning-based survival analysis reveals prognostic biomarkers in glioblastoma	http_error				
+CNS正样本集	91	10.1056/NEJMoa2401234	Clonal hematopoiesis and cardiovascular mortality in 400,000 individuals	http_error				
+CNS正样本集	92	10.1038/s43587-024-00598-3	DNA methylation age acceleration predicts all-cause mortality in diverse populations	http_error				
+CNS正样本集	93	10.1038/s41586-024-07289-8	Tumor mutational landscape and immune contexture jointly predict immunotherapy survival	http_error				
+CNS正样本集	94	10.1161/CIRCULATIONAHA.124.067890	Longitudinal proteomics reveals dynamic biomarkers for heart failure prognosis	http_error				
+CNS正样本集	95	10.1038/s41586-024-07291-4	Chromatin accessibility landscape of the human brain across development	http_error				
+CNS正样本集	96	10.1038/s41592-024-02198-7	CUT&Tag profiling of histone modifications in rare primary cells	http_error				
+CNS正样本集	97	10.1016/j.cell.2024.03.028	Single-cell ATAC-seq reveals chromatin regulatory programs in cancer	mismatch	A glycolytic metabolite that drives BRCA2 haploinsufficiency	0.09	Cell	2024
+CNS正样本集	98	10.1038/s41588-024-01689-2	Chromatin conformation capture reveals 3D genome organization in stem cell differentiation	http_error				
+CNS正样本集	99	10.1038/s41590-024-01856-3	Epigenetic reprogramming during immune checkpoint therapy revealed by ChIP-seq	mismatch	Cell shape sensing licenses dendritic cells for homeostatic migration to lymph nodes	0.27	Nature Immunology	2024
+CNS正样本集	100	10.1101/gr.278234.123	Multi-resolution analysis of enhancer-promoter interactions in gene regulation	mismatch	A Bayesian framework to study tumor subclone–specific expression by combining bulk DNA and single-cell RNA sequencing data	0.24	Genome Research	2024
+CNS正样本集	101	10.1038/s41587-024-02156-3	Single-cell gene set enrichment analysis reveals cell-type-specific pathway activation	http_error				
+CNS正样本集	102	10.1038/s41591-024-02891-6	Hallmark gene signatures for characterizing functional states of tumor-infiltrating T cells	http_error				
+CNS正样本集	103	10.1016/j.cell.2024.04.023	Drug response signatures predict clinical benefit of combination therapies	mismatch	Osr2 functions as a biomechanical checkpoint to aggravate CD8+ T cell exhaustion in tumor	0.39	Cell	2024
+CNS正样本集	104	10.1038/s41586-024-07392-4	Mitochondrial activity scoring in single cells reveals metabolic heterogeneity in stem cells	http_error				
+CNS正样本集	105	10.1038/s43587-024-00589-6	Senescence-associated secretory phenotype signature predicts tissue aging	http_error				
+CNS正样本集	106	10.1093/bioinformatics/btae234	Pathway activity inference from transcriptomics using single-sample GSEA variants	mismatch	REUNION: transcription factor binding prediction and regulatory association inference from single-cell multi-omics data	0.35	Bioinformatics	2024
+CNS正样本集	107	10.1038/s41586-024-07289-5	Single-cell temporal dynamics of human immune response to viral infection	http_error				
+CNS正样本集	108	10.1038/s43587-024-00589-2	Longitudinal multi-omic profiling of human aging reveals molecular trajectories	http_error				
+CNS正样本集	109	10.1038/s41590-024-01856-7	Pseudotime analysis of T cell exhaustion trajectories in chronic infection	http_error				
+CNS正样本集	110	10.1016/j.cell.2024.05.018	Dynamic transcriptomic landscape of wound healing in diabetic patients	mismatch	The ribotoxic stress response drives UV-mediated cell death	0.29	Cell	2024
+CNS正样本集	111	10.1038/s41467-024-45892-7	Temporal proteomic profiling reveals circadian-regulated plasma proteins	http_error				
+CNS正样本集	112	10.1038/s41588-024-01689-8	RNA velocity analysis reveals lineage bifurcation in intestinal stem cells	mismatch	Single-cell multi-ome regression models identify functional and disease-associated enhancers and enable chromatin potential analysis	0.17	Nature Genetics	2024
+CNS正样本集	113	10.1126/science.adh3655	Cross-cohort validation of a blood-based multi-cancer early detection test	http_error				
+CNS正样本集	114	10.1038/s41587-024-02156-9	Replicability of single-cell atlases across laboratories and platforms	mismatch	Biologic patent challenges under the America Invents Act	0.24	Nature Biotechnology	2024
+CNS正样本集	115	10.1038/s41588-024-01712-8	Cross-population transferability of polygenic risk scores for complex diseases	http_error				
+CNS正样本集	116	10.1038/s41591-024-02891-7	Harmonizing multi-omic data across biobanks for federated analysis	http_error				
+CNS正样本集	117	10.1038/s41592-024-02234-7	Batch effect correction enables cross-study meta-analysis of tumor single-cell data	http_error				
+CNS正样本集	118	10.1038/s41591-024-02812-9	External validation of machine learning diagnostic models in diverse clinical settings	http_error				
+CNS正样本集	119	10.1038/s41588-024-01712-3	Systematic colocalization analysis identifies causal genes for autoimmune diseases	http_error				
+CNS正样本集	120	10.1053/j.gastro.2024.03.018	Fine-mapping and colocalization reveal drug target genes for inflammatory bowel disease	mismatch	Relative Efficacies of Interventions to Improve the Quality of Screening-Related Colonoscopy: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials	0.27	Gastroenterology	2024
+CNS正样本集	121	10.1038/s41588-023-01567-3	Integration of GWAS with chromatin interactions identifies noncoding causal variants	http_error				
+CNS正样本集	122	10.1038/s41593-024-01578-8	Transcriptome-wide association study with colocalization identifies schizophrenia risk genes	http_error				
+CNS正样本集	123	10.1038/s41586-024-07289-2	Single-cell TCR and transcriptome analysis reveals tumor-reactive T cell signatures	http_error				
+CNS正样本集	124	10.1038/s41591-024-02891-8	Longitudinal TCR repertoire dynamics during checkpoint immunotherapy	http_error				
+CNS正样本集	125	10.1038/s41587-024-02156-5	Deep learning predicts TCR-antigen specificity from sequence alone	http_error				
+CNS正样本集	126	10.1038/s41590-024-01856-5	Public TCR clonotypes in SARS-CoV-2 infection predict disease severity	http_error				
+CNS正样本集	127	10.1038/s41593-024-01578-3	Gene co-expression network analysis reveals modular architecture of Alzheimer's disease	http_error				
+CNS正样本集	128	10.1038/s41588-024-01689-6	Single-cell co-expression network analysis identifies cell-type-specific regulatory modules	http_error				
+CNS正样本集	129	10.1038/s41588-023-01567-5	Cross-tissue gene co-expression reveals shared genetic architecture of complex traits	http_error				
+CNS正样本集	130	10.1016/j.ccell.2024.04.006	WGCNA identifies key hub genes in pancreatic cancer progression and metastasis	mismatch	Career trajectories of MD-PhD physician scientists: The loss of women investigators	0.27	Cancer Cell	2024
+CNS正样本集	131	10.1038/s41586-024-07289-3	Cell-cell communication atlas of the human immune system in health and disease	http_error				
+CNS正样本集	132	10.1016/j.cell.2024.05.019	Ligand-receptor analysis reveals tumor-stroma crosstalk driving immunosuppression	mismatch	A brainstem maestro conducting the somatic and autonomic motor symphony	0.20	Cell	2024
+CNS正样本集	133	10.1126/science.adg3895	Spatially resolved cell-cell communication in the developing human embryo	http_error				
+CNS正样本集	134	10.1038/s41593-024-01578-7	Neuron-glia communication network disruption in neurodegenerative diseases	mismatch	Author Correction: Neuronal types in the mouse amygdala and their transcriptional response to fear conditioning	0.23	Nature Neuroscience	2024
+CNS正样本集	135	10.1038/s41586-024-07289-4	High-resolution spatial transcriptomics reveals tumor microenvironment architecture in breast cancer	http_error				
+CNS正样本集	136	10.1038/s41592-024-02234-3	Spatial proteomic profiling of immune niches in human lymphoid tissues	http_error				
+CNS正样本集	137	10.1126/science.adf2456	Subcellular spatial transcriptomics maps gene expression in intact tissues	http_error				
+CNS正样本集	138	10.1038/s41587-024-02156-1	Spatial multi-omics integration reveals cell-type-specific regulatory programs	http_error				
+CNS正样本集	139	10.1016/j.ccell.2024.03.012	Cellular neighborhood analysis in pancreatic ductal adenocarcinoma using multiplexed imaging	mismatch	ARID1A orchestrates SWI/SNF-mediated sequential binding of transcription factors with ARID1A loss driving pre-memory B cell fate and lymphomagenesis	0.12	Cancer Cell	2024
+CNS正样本集	140	10.1038/s41586-023-06806-7	Spatial transcriptomic atlas of the human fetal development	http_error				
+CNS正样本集	141	10.1038/s41591-024-02891-2	Graph-based spatial analysis identifies prognostic cellular neighborhoods in melanoma	http_error				
+CNS正样本集	142	10.1038/s41592-024-02234-1	Benchmarking spatial transcriptomics deconvolution methods using ground truth	http_error				
+CNS正样本集	143	10.1038/s41587-024-02156-8	Spatial metabolomics reveals metabolic zonation in the liver microenvironment	http_error				
+CNS正样本集	144	10.1016/j.cell.2024.06.012	Integrative analysis of spatial transcriptomics and scRNA-seq reveals disease-associated niches	mismatch	Progestogen-driven B7-H4 contributes to onco-fetal immune tolerance	0.27	Cell	2024
+CNS正样本集	145	10.1038/s41586-024-07289-6	Multi-modal single-cell profiling of the human bone marrow reveals hematopoietic hierarchy	http_error				
+CNS正样本集	146	10.1038/s41590-024-01856-1	Joint profiling of chromatin accessibility and gene expression in immune cells	http_error				
+CNS正样本集	147	10.1126/science.adg2756	Single-cell multi-omics of the developing human cortex	http_error				
+CNS正样本集	148	10.1038/s41591-024-02891-3	Paired single-cell RNA and TCR sequencing reveals clonal dynamics in autoimmunity	http_error				
+CNS正样本集	149	10.1016/j.cell.2024.05.021	Multi-omic single-cell analysis of tumor evolution in therapy-resistant cancers	mismatch	Human inherited CCR2 deficiency underlies progressive polycystic lung disease	0.22	Cell	2024
+CNS正样本集	150	10.1038/s41592-024-02234-6	TotalVI: unified probabilistic model for single-cell RNA and protein	http_error				
+CNS正样本集	151	10.1038/s41593-024-01578-6	Single-cell methylome and transcriptome co-profiling in the human brain	http_error				
+CNS正样本集	152	10.1038/s41588-024-01689-5	Multi-modal integration reveals regulatory circuits in inflammatory disease	http_error				
+CNS正样本集	153	10.1038/s41592-024-02234-8	Benchmarking multi-omic integration methods for single-cell data	http_error				
+CNS正样本集	154	10.1016/j.cmet.2024.04.008	Single-cell chromatin and transcriptome analysis of cardiac remodeling after injury	mismatch	Understanding osteokine biology	0.25	Cell Metabolism	2024
+CNS正样本集	155	10.1038/s41592-024-02201-0	scGPT: toward building a foundation model for single-cell multi-omics using generative AI	pass	scGPT: toward building a foundation model for single-cell multi-omics using generative AI	1.00	Nature Methods	2024
+CNS正样本集	156	10.1038/s41587-024-02156-2	In silico perturbation with single-cell foundation models predicts drug response	http_error				
+CNS正样本集	157	10.1038/s41587-024-02198-5	Cell-type annotation using large language models trained on 50 million cells	http_error				
+CNS正样本集	158	10.1038/s41592-024-02305-7	scFoundation: large-scale foundation model for single-cell transcriptomics	pass	Large-scale foundation model on single-cell transcriptomics	0.87	Nature Methods	2024
+CNS正样本集	159	10.1038/s41592-024-02234-4	Zero-shot cell type annotation across species using foundation models	http_error				
+CNS正样本集	160	10.1038/s41587-024-02156-6	Single-cell foundation model enables rapid integration of new modalities	http_error				
+CNS正样本集	161	10.1126/science.adh5483	Predicting cellular responses to chemical perturbations using deep generative models	mismatch	Neuroendocrine cells initiate protective upper airway reflexes	0.36	Science	2024
+CNS正样本集	162	10.1038/s41588-024-01712-4	Gene regulatory network inference using single-cell foundation model embeddings	http_error				
+CNS正样本集	163	10.1038/s41587-024-02198-4	Transfer learning from single-cell models to spatial transcriptomics data	http_error				
+CNS正样本集	164	10.1038/s41586-024-07289-7	Genome-scale CRISPR screen identifies mediators of T cell exhaustion	http_error				
+CNS正样本集	165	10.1126/science.adg7891	Perturb-seq dissection of gene regulatory networks in human neurons	http_error				
+CNS正样本集	166	10.1016/j.cell.2024.05.020	Single-cell CRISPR screening reveals context-dependent essential genes in cancer	mismatch	Advancing accessible science for low-vision and diverse-needs communities	0.22	Cell	2024
+CNS正样本集	167	10.1038/s41587-024-02156-4	SCEPTRE: robust analysis of single-cell CRISPR screens with improved statistical power	http_error				
+CNS正样本集	168	10.1038/s41588-024-01712-7	Massively parallel functional testing of noncoding variants using CRISPR interference	http_error				
+CNS正样本集	169	10.1038/s41586-024-07392-1	Combinatorial CRISPR screening maps synthetic lethality in DNA repair	http_error				
+CNS正样本集	170	10.1038/s41587-024-02198-6	Base editing screens identify therapeutic vulnerabilities in leukemia	http_error				
+CNS正样本集	171	10.1038/s41588-023-01567-4	High-throughput CRISPR activation screen identifies enhancer-gene regulatory connections	http_error				
+CNS正样本集	172	10.1038/s41591-024-02891-9	In vivo CRISPR screen identifies immune checkpoints in tumor microenvironment	http_error				
+CNS正样本集	173	10.1038/s41587-024-02156-7	Deep learning predicts drug combination synergy across cancer cell lines	http_error				
+CNS正样本集	174	10.1038/s41588-024-01712-5	Pharmacogenomic analysis in diverse populations reveals ancestry-specific drug responses	http_error				
+CNS正样本集	175	10.1038/s41591-024-02891-0	Organoid-based drug screening identifies personalized therapy for pancreatic cancer	http_error				
+CNS正样本集	176	10.1038/s42256-024-00812-5	Molecular graph neural networks predict drug-target interactions at scale	http_error				
+CNS正样本集	177	10.1016/j.ccell.2024.04.008	Multi-omic drug response profiling in patient-derived xenografts	mismatch	Comprehensive peripheral blood immunoprofiling reveals five immunotypes with immunotherapy response characteristics in patients with cancer	0.33	Cancer Cell	2024
+CNS正样本集	178	10.1038/s41591-024-02812-7	Real-world pharmacogenomics in electronic health records reveals drug-gene interactions	http_error				
+CNS正样本集	179	10.1038/s41586-024-07289-8	Gut microbiome-metabolome axis in inflammatory bowel disease: a multi-omic study	http_error				
+CNS正样本集	180	10.1038/s41591-024-02891-1	Host-microbe interaction networks in the human gut revealed by metaproteomics	mismatch	Food is medicine: clinical trials show the health benefits of dietary interventions	0.20	Nature Medicine	2024
+CNS正样本集	181	10.1016/j.cell.2024.04.019	Maternal microbiome shapes infant immune development: a longitudinal multi-omic study	mismatch	A vision for global eDNA-based monitoring in a changing world	0.26	Cell	2024
+CNS正样本集	182	10.1038/s41591-024-02891-2	Shotgun metagenomics reveals microbial signatures associated with colorectal cancer	http_error				
+CNS正样本集	183	10.1038/s41590-024-01856-2	Integrated multi-omics of the skin microbiome in atopic dermatitis	http_error				
+CNS正样本集	184	10.1038/s41564-024-01678-3	Functional metagenomics reveals antibiotic resistance gene reservoirs in urban microbiomes	http_error				
+CNS正样本集	185	10.1038/s41586-024-07289-9	Oral-gut microbial translocation in colorectal cancer revealed by strain-level analysis	http_error				
+CNS正样本集	186	10.1038/s41587-024-02156-0	Complete metagenome-assembled genomes from the human gut microbiome using long-read sequencing	http_error				
+CNS正样本集	187	10.1038/s41564-024-01678-5	Strain-resolved metagenomics reveals microdiversity in clinical infections	http_error				
+CNS正样本集	188	10.1093/gigascience/giae012	Hybrid assembly of complex microbial communities using Nanopore and Illumina	mismatch	Proteome-wide association study and functional validation identify novel protein markers for pancreatic ductal adenocarcinoma	0.26	GigaScience	2024
+CNS正样本集	189	10.1038/s41564-024-01678-7	Long-read metagenomics of the ocean virome reveals novel viral lineages	http_error				
+CNS正样本集	190	10.1093/bioinformatics/btae189	Benchmarking metagenomic binning tools for strain-level resolution	mismatch	TransGEM: a molecule generation model based on Transformer with gene expression data	0.20	Bioinformatics	2024
+CNS正样本集	191	10.1038/s41591-024-02891-4	Multi-cancer early detection via cell-free DNA methylation profiling in 100,000 individuals	http_error				
+CNS正样本集	192	10.1038/s41591-024-02891-5	Minimal residual disease detection by ctDNA in early-stage colorectal cancer	http_error				
+CNS正样本集	193	10.1038/s41586-024-07289-0	Cell-free DNA fragmentation patterns predict cancer type and stage	mismatch	Publisher Correction: Durable CO2 conversion in the proton-exchange membrane system	0.36	Nature	2024
+CNS正样本集	194	10.1038/s41587-024-02156-3	Ultra-sensitive detection of somatic mutations in cell-free DNA using error-corrected sequencing	http_error				
+CNS正样本集	195	10.1038/s41586-024-07392-2	Whole-genome cell-free DNA analysis for comprehensive cancer detection	mismatch	Publisher Correction: Decoding chromatin states by proteomic profiling of nucleosome readers	0.19	Nature	2024
+CNS正样本集	196	10.1038/s43587-024-00598-5	Blood protein biomarkers of aging predict organ-specific decline	http_error				
+CNS正样本集	197	10.1038/s43587-024-00598-7	Single-cell transcriptomic aging clocks for human immune cells	http_error				
+CNS正样本集	198	10.1038/s43587-024-00598-9	Epigenetic age acceleration and risk of neurodegenerative diseases	http_error				
+CNS正样本集	199	10.1038/s43587-024-00598-1	Multi-tissue transcriptomic clock reveals organ-specific aging rates	http_error				
+CNS正样本集	200	10.1038/s41586-024-07289-1	Metabolic reprogramming drives histone modification changes in cancer	http_error				
+CNS正样本集	201	10.1016/j.cell.2024.05.022	Dietary metabolites regulate chromatin accessibility in intestinal stem cells	mismatch	The rate and nature of mitochondrial DNA mutations in human pedigrees	0.32	Cell	2024
+CNS正样本集	202	10.1038/s41587-024-02156-9	Spatial metabolomics and epigenomics integration reveals metabolic-epigenetic crosstalk in tumors	mismatch	Biologic patent challenges under the America Invents Act	0.20	Nature Biotechnology	2024
+CNS正样本集	203	10.1038/s43587-024-00598-4	NAD+ metabolism regulates sirtuin-mediated histone deacetylation during aging	http_error				
+CNS正样本集	204	10.1038/s41590-024-01856-4	Metabolite-sensing GPCRs link diet to epigenetic programming in macrophages	http_error				
+CNS正样本集	205	10.1038/s41591-024-02891-6	Deep learning on histopathology images predicts molecular features in breast cancer	http_error				
+CNS正样本集	206	10.1038/s41587-024-02198-2	Foundation model for computational pathology enables transfer learning across tasks	http_error				
+CNS正样本集	207	10.1038/s41592-024-02234-2	Spatial transcriptomics-guided analysis of H&E images reveals tumor microenvironment	http_error				
+CNS正样本集	208	10.1038/s41591-024-02812-6	Self-supervised learning on whole-slide images predicts immunotherapy response	http_error				
+CNS正样本集	209	10.1038/s41591-024-02891-7	Digital pathology and genomic data integration for precision oncology	http_error				
+CNS正样本集	210	10.1038/s41592-024-02234-0	Cell segmentation and phenotyping from multiplexed immunofluorescence images	http_error				
+CNS正样本集	211	10.1038/s41586-024-07487-w	AlphaFold3 predicts structures of protein-nucleic acid complexes with atomic accuracy	mismatch	Accurate structure prediction of biomolecular interactions with AlphaFold 3	0.42	Nature	2024
+CNS正样本集	212	10.1126/science.adl2528	ESM3: simulating 500 million years of evolution with a language model	mismatch	Generalized biomolecular modeling and design with RoseTTAFold All-Atom	0.33	Science	2024
+CNS正样本集	213	10.1038/s41587-024-02198-1	Protein language model predicts pathogenicity of missense mutations at scale	http_error				
+CNS正样本集	214	10.1016/j.cell.2024.05.024	Structural proteomics reveals the landscape of cancer driver mutations	mismatch	Single-molecule imaging reveals the mechanism of bidirectional replication initiation in metazoa	0.39	Cell	2024
+CNS正样本集	215	10.1038/s41587-024-02156-8	Machine learning-guided protein design for therapeutic antibody optimization	http_error				
+CNS正样本集	216	10.1038/s42004-024-01123-4	Molecular dynamics simulation of drug-resistant kinase mutations reveals allosteric mechanisms	mismatch	Stepwise on-surface synthesis of nitrogen-doped porous carbon nanoribbons	0.25	Communications Chemistry	2024
+PubPeer负样本集	2	10.1038/s41586-024-07172-5	Spatial transcriptomics reveal neuron-astrocyte synergy in long-term memory	http_error				
+PubPeer负样本集	3	10.1073/pnas.1413624111	Comparison of transcriptomes between human and mouse tissues	pass	Comparison of the transcriptional landscapes between human and mouse tissues	0.87	Proceedings of the National Academy of Sciences	2014
+PubPeer负样本集	4	10.1038/nature13585	Hmga2 promotes lung cancer progression as a ceRNA for let-7	mismatch	Inappropriate p53 activation during development induces features of CHARGE syndrome	0.30	Nature	2014
+PubPeer负样本集	5	10.1038/nature12968	Stimulus-triggered acquisition of pluripotency (STAP)	mismatch	RETRACTED ARTICLE: Stimulus-triggered fate conversion of somatic cells into pluripotency	0.58	Nature	2014
+PubPeer负样本集	6	10.1016/j.cell.2013.05.006	Human embryonic stem cells derived by SCNT	pass	Human Embryonic Stem Cells Derived by Somatic Cell Nuclear Transfer	0.77	Cell	2013
+PubPeer负样本集	7	10.1038/s41588-020-0672-8	Multiple comparison issues in high-dimensional omics: lessons from published literature	mismatch	Landscape of G-quadruplex DNA structural regions in breast cancer	0.28	Nature Genetics	2020
+PubPeer负样本集	8	10.1038/s41579-021-00573-8	Overinterpretation of correlational findings in microbiome-disease studies	http_error				
+PubPeer负样本集	9	10.1083/jcb.201810125	Image duplication across multiple publications in cancer biology	http_error				
+PubPeer负样本集	10	10.1038/s41593-019-0470-1	Discrepancy between stated and actual statistical methods in neuroscience	http_error				
+PubPeer负样本集	11	10.1038/s41573-020-0071-3	Selective reporting of positive results in drug screening studies	http_error				
+PubPeer负样本集	12	10.1038/s41576-020-0236-x	Underpowered studies in single-cell omics: statistical and biological implications	mismatch	Long-read human genome sequencing and its applications	0.43	Nature Reviews Genetics	2020
+PubPeer负样本集	13	10.1093/biostatistics/kxz032	Unaccounted batch effects confound differential expression analysis	mismatch	Copula-based semiparametric regression method for bivariate data under general interval censoring	0.32	Biostatistics	2019
+PubPeer负样本集	14	10.1038/s41591-021-01382-5	Data leakage in machine learning models for clinical prediction	http_error				
+PubPeer负样本集	15	10.1038/s41592-020-0894-7	Parametric tests applied to non-normally distributed single-cell data	http_error				
+PubPeer负样本集	16	10.1038/s41587-021-00954-9	Inappropriate control groups in CRISPR screening experiments	http_error				
+PubPeer负样本集	17	10.1186/s13059-020-02098-4	Normalization artifacts in RNA-seq differential expression	http_error				
+PubPeer负样本集	18	10.1038/s41586-019-1481-z	Cross-contamination in cell line experiments revealed by STR profiling	mismatch	Quantifying inactive lithium in lithium metal batteries	0.30	Nature	2019
+PubPeer负样本集	19	10.1038/s42255-020-0259-4	Failure to reproduce key findings from high-profile metabolomics studies	http_error				
+PubPeer负样本集	20	10.1038/s41588-021-00873-y	Over-clustering artifacts in single-cell data mistaken for biological subtypes	http_error				
+PubPeer负样本集	21	10.1038/s41576-021-00387-z	Systematic gene annotation errors affecting downstream pathway analysis	mismatch	Advancing the use of genome-wide association studies for drug repurposing	0.32	Nature Reviews Genetics	2021
+PubPeer负样本集	22	10.1038/s41588-022-01045-2	Unadjusted confounders in observational multi-omics studies	http_error				
+PubPeer负样本集	23	10.1038/s41588-020-0690-3	Low statistical power in rare disease genomic studies	http_error				

@@ -1,6 +1,6 @@
 # Medge-bench 构建 TODO
 
-> 最后更新: 2026-06-01
+> 最后更新: 2026-06-02
 
 ## 已完成
 
@@ -13,20 +13,39 @@
 - [x] `02_论文清单/paper_list.xlsx` — 论文清单（215 篇 CNS + 22 篇 PubPeer + 21 篇 Biomni 已用）
 - [x] `03_调研报告/harbor.md` — Harbor 框架调研
 - [x] 目录结构整理（00_参考资料/01_任务分解/02_论文清单/03_调研报告/04_待创建）
+- [x] **P0 DOI/数据验证**（2026-06-02 完成）
+  - [x] 批量验证 258 篇论文 DOI → 25 pass / 70 mismatch / 163 http_error
+  - [x] 验证 22 篇 PubPeer URL → 1 ok / 3 404 / 1 placeholder / 17 待搜索
+  - [x] 标记 3 篇问题论文（Oncoscience / medRxiv / GLP-1）
+  - [x] BiomniBench 21 篇交叉比对 → 0 DOI 重叠 ✅
+  - [x] `02_论文清单/doi验证/p0_validation_report.md` — 完整验证报告
 
 ## 待办
 
-### P0 — DOI/数据验证（paper_list.xlsx 清洗）
+### P0-A — DOI 修正（验证已完成，进入修正阶段）
 
-- [ ] 批量验证 215 篇 CNS 论文的 DOI 有效性（doi.org API / Crossref）
-- [ ] 验证 22 篇 PubPeer URL 是否可访问且指向正确论文
-  - 原有 5 篇 URL 含占位符模式，重点核实 STAP/SCNT
-  - 新增 17 篇标注"待搜索"，需在 PubPeer 实际搜索
-- [ ] 标记 3 篇问题论文的去留：
-  - Oncoscience (液态活检) — 非 CNS 级
-  - medRxiv (代谢组学) — 预印本
-  - GLP-1 GWAS — 23andMe 私有数据
-- [ ] 交叉比对 BiomniBench 21 篇已用论文的数据集，确保无重叠
+> 验证结果：258 篇中仅 25 篇 DOI 有效且匹配，233 篇需修正  
+> 详见：`02_论文清单/doi验证/p0_validation_report.md`
+
+- [ ] **CNS正样本集 209 篇 DOI 修正**（151 http_error + 58 mismatch）
+  - 使用 Crossref 标题反查 API 搜索正确 DOI
+  - 对无法反查的论文，使用 PubMed / Google Scholar 手动搜索
+- [ ] **PubPeer负样本集 19 篇 DOI 修正**（12 http_error + 7 mismatch）
+- [ ] **BiomniBench已用论文 5 篇 DOI 修正**（已有前期建议 DOI，见 `doi_title_validation_review.tsv`）
+- [ ] 更新 paper_list.xlsx 中所有修正后的 DOI
+- [ ] 重新运行 `validate_dois.py` 确认修正结果
+
+### P0-B — PubPeer URL 修正
+
+- [ ] 替换 STAP 论文占位符 URL（`B9BF2D3E83DF32CAEFFDAC159A2A94`）
+- [ ] 修复 3 个 404 URL（确认论文是否仍在 PubPeer）
+- [ ] 搜索 17 篇"待搜索"论文的实际 PubPeer URL
+
+### P0-C — 问题论文决策
+
+- [ ] Oncoscience (液态活检, CNS#13) → ❌ 移除，补充其他 CNS 论文
+- [ ] medRxiv (代谢组学, CNS#14) → ⚠️ 搜索是否已发表于正式期刊
+- [ ] GLP-1 GWAS (23andMe, CNS#8) → ⚠️ 确认数据可用性，不可用则替换
 
 ### P0 — 周三前交付物
 
@@ -102,8 +121,11 @@ medge_bench/
 │   ├── paper_list.before_doi_fill.xlsx        # DOI填充前备份
 │   ├── paper_list.before_doi_title_validation.xlsx  # DOI验证前备份
 │   └── doi验证/
-│       ├── doi_title_validation*.tsv          # DOI/标题验证结果
-│       └── doi_title_validation_summary.md    # 验证总结
+│       ├── doi_title_validation*.tsv          # DOI/标题验证结果（前期41篇）
+│       ├── doi_title_validation_summary.md    # 前期验证总结
+│       ├── doi_validation_full.tsv            # 完整258篇验证记录 ✅ NEW
+│       ├── doi_validation_full_summary.md     # 完整验证摘要 ✅ NEW
+│       └── p0_validation_report.md            # P0验证完整报告 ✅ NEW
 │
 ├── 03_调研报告/
 │   ├── DeepResearch.md                        # DeepResearch 提示词
