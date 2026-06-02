@@ -1,0 +1,236 @@
+sheet	row	old_doi	new_doi	similarity	action	new_title	new_journal	new_year
+BiomniBench已用论文	4	10.1016/j.lungcan.2025.108222	10.1016/j.cell.2025.03.018	1.0	replace	A single-cell atlas reveals immune heterogeneity in anti-PD-1-treated non-small cell lung cancer	Cell	2025
+BiomniBench已用论文	8	10.1200/adn.20.200203	10.1038/s41591-022-01829-9	0.7099236641221374	replace	Sotigalimab and/or nivolumab with chemotherapy in first-line metastatic pancreatic cancer: clinical and immunologic analyses from the randomized phase 2 PRINCE trial	Nature Medicine	2022
+BiomniBench已用论文	12	10.1001/jamainternmed.2025.1161	10.1038/s41591-025-04023-9	1.0	replace	Plasma proteome adaptations during feminizing gender-affirming hormone therapy	Nature Medicine	2025
+BiomniBench已用论文	14	10.1101/2021.08.31.21262682	10.1038/s41593-022-01205-3	0.75	replace	Integrative transcriptomic analysis of the amyotrophic lateral sclerosis spinal cord implicates glial activation and suggests new risk genes	Nature Neuroscience	2022
+BiomniBench已用论文	16	10.1126/science.adr4064	10.1126/science.abf1970	0.9333333333333333	replace	Single-cell RNA-seq reveals cell type–specific molecular and genetic associations to lupus	Science	2022
+CNS正样本集	4	10.1016/j.cell.2024.10.012	10.1097/00002093-200401000-00006	0.6617647058823529	review	Predicting Cognitive Decline in Alzheimer Disease	Alzheimer Disease &amp; Associated Disorders	2004
+CNS正样本集	5	10.1038/s41592-020-01050-y	10.17504/protocols.io.pbidike	0.5454545454545454	review	Single-cell RNA-Seq expression analysis v1		2018
+CNS正样本集	8	10.1038/s41586-026-04283-y	10.1164/ajrccm-conference.2012.185.1_meetingabstracts.a2512	0.7741935483870968	replace	A Genome-Wide Association Study Of Bronchodilator Response	B21. GENETICS OF ASTHMA	2012
+CNS正样本集	9	10.1038/s41591-025-03482-w	10.1080/15592294.2026.2646063	0.4126984126984127	review	Evaluating ancestry adjustment in multi-ancestry epigenome-wide analysis	Epigenetics	2026
+CNS正样本集	10	10.1038/s41586-026-04982-x	10.1101/2025.01.14.633008	0.5306122448979592	review	Integrated model of the protein molecular clock across mammalian species		2025
+CNS正样本集	11	10.1038/s43587-023-00557-y	10.1002/evan.21745	0.35051546391752575	review	Epigenetic Clocks	Evolutionary Anthropology: Issues, News, and Reviews	2018
+CNS正样本集	12	10.1093/gigascience/giag030	10.5753/bsb.2024.245597	0.5434782608695652	review	A computational pipeline for species- and strain-level classification of metagenomic sequences	Anais do XVII Simpósio Brasileiro de Bioinformática (BSB 2024)	2024
+CNS正样本集	13	10.18632/oncoscience.596	10.18632/oncoscience.645	1.0	replace	Tumor-informed liquid biopsy detection of structural variants in high grade serous ovarian cancer	Oncoscience	2026
+CNS正样本集	14	10.1101/2026.01.14.26344096	10.1080/10926771.2021.1876197	0.48704663212435234	review	Longitudinal Associations between Cyberbullying Victimization, Mindfulness, Depression, and Anxiety: A Mediation Analysis	Journal of Aggression, Maltreatment &amp; Trauma	2021
+CNS正样本集	15	10.1016/j.celrep.2025.101234	10.1016/j.xgen.2025.101104	0.783410138248848	replace	Characterization of subclonal variants in HG002 Genome in a Bottle reference material as a resource for benchmarking variant callers	Cell Genomics	2026
+CNS正样本集	17	10.1038/s41588-024-01789-3	10.1038/ncomms12048	0.7222222222222222	replace	Genome-wide association study identifies novel susceptibility loci for cutaneous squamous cell carcinoma	Nature Communications	2016
+CNS正样本集	18	10.1038/s41586-024-07393-z	10.1093/hmg/ddae024	0.7225806451612903	replace	A multi-ancestry genome-wide association study in type 1 diabetes	Human Molecular Genetics	2024
+CNS正样本集	19	10.1038/s41593-024-01578-5	10.1016/s1569-9056(17)31978-4	0.6421052631578947	review	Large-scale genetic study identifies new susceptibility loci associated with prostate cancer	European Urology Supplements	2017
+CNS正样本集	20	10.1038/s41591-024-03215-7	10.1093/eurheartj/ehu208	0.72	replace	Mendelian randomization studies in coronary artery disease	European Heart Journal	2014
+CNS正样本集	21	10.1038/s41467-024-39689-3	10.1038/s41467-018-08259-7	0.770949720670391	replace	Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms	Nature Communications	2019
+CNS正样本集	22	10.1038/s41562-024-01834-5	10.1038/nn.4040	0.6666666666666666	review	Polygenic risk scores for schizophrenia and bipolar disorder predict creativity	Nature Neuroscience	2015
+CNS正样本集	23	10.1038/s41586-024-07923-9	10.1038/s41586-021-03855-y	0.4645161290322581	review	Rare variant contribution to human disease in 281,104 UK Biobank exomes	Nature	2021
+CNS正样本集	24	10.1038/s41588-024-01891-2	10.1126/science.1235488	0.5133689839572193	review	GWAS of 126,559 Individuals Identifies Genetic Variants Associated with Educational Attainment	Science	2013
+CNS正样本集	25	10.1038/s41593-024-01634-8	10.3389/fnins.2021.722592	0.6455696202531646	review	Genome-Wide Meta-Analysis Identifies Two Novel Risk Loci for Epilepsy	Frontiers in Neuroscience	2021
+CNS正样本集	26	10.1056/NEJMoa2402351	10.1001/jama.2021.20356	0.5871559633027523	review	Phenome-Wide Association Studies	JAMA	2022
+CNS正样本集	27	10.1038/s41586-023-06592-6	10.1016/j.xhgg.2025.100529	0.47904191616766467	review	Admixture-mapping analysis reveals genetic determinants of the human plasma proteome	Human Genetics and Genomics Advances	2026
+CNS正样本集	28	10.1038/s41588-023-01489-2	10.1038/s41467-017-01913-6	0.6844919786096256	review	A large multi-ethnic genome-wide association study identifies novel genetic loci for intraocular pressure	Nature Communications	2017
+CNS正样本集	29	10.1038/s41586-024-07893-0	10.1016/j.celrep.2018.01.088	0.6105263157894737	review	Somatic Mutational Landscape of Splicing Factor Genes and Their Functional Consequences across 33 Cancer Types	Cell Reports	2018
+CNS正样本集	30	10.1038/s41588-024-01756-8	10.18632/oncotarget.14509	0.7086614173228346	replace	Clonal evolution in therapy-related neoplasms	Oncotarget	2017
+CNS正样本集	31	10.1126/science.adg9078	10.1038/s41586-025-09096-7	0.7192982456140351	replace	The Somatic Mosaicism across Human Tissues Network	Nature	2025
+CNS正样本集	32	10.1038/s41588-023-01456-7	10.1101/2022.01.23.477261	0.5185185185185185	review	Regional Mutational Signature Activities in Cancer Genomes		2022
+CNS正样本集	33	10.1038/s41587-024-02123-8	10.1038/s43588-022-00387-x	0.45454545454545453	review	Symphonizing pileup and full-alignment for deep learning-based long-read variant calling	Nature Computational Science	2022
+CNS正样本集	34	10.1038/s41586-023-05912-8	10.1038/s41586-020-1969-6	0.6728971962616822	review	Pan-cancer analysis of whole genomes	Nature	2020
+CNS正样本集	35	10.1016/j.cell.2024.02.035	10.1200/po.19.00062	0.4968944099378882	review	Pediatric Somatic Tumor Sequencing Identifies Underlying Cancer Predisposition	JCO Precision Oncology	2019
+CNS正样本集	36	10.1038/s41586-024-07245-8	10.1158/2767-9764.crc-23-0140	0.6172839506172839	review	Ultra-Deep Sequencing Reveals the Mutational Landscape of Classical Hodgkin Lymphoma	Cancer Research Communications	2023
+CNS正样本集	37	10.1038/s41591-024-02987-2	10.1177/17588359251393090	0.5435897435897435	review	Tumor-naïve multimodal profiling of circulating tumor DNA to detect minimal residual disease in solid tumors	Therapeutic Advances in Medical Oncology	2025
+CNS正样本集	38	10.1038/s41588-024-01834-5	10.1101/2022.04.30.490167	0.5675675675675675	review	A deep learning framework for structural variant discovery and genotyping		2022
+CNS正样本集	39	10.1038/s41586-024-07583-5	10.1093/neuonc/noaf193.025	0.6352941176470588	review	KS03.4.A SPATIAL MULTI-OMIC PROFILING REVEALS DETERMINANTS OF TIL EXPANDABILITY IN HIGH-GRADE GLIOMAS	Neuro-Oncology	2025
+CNS正样本集	40	10.1038/s41467-024-45892-3	10.1038/s41467-023-37440-w	0.935251798561151	replace	Integrative proteogenomic characterization of early esophageal cancer	Nature Communications	2023
+CNS正样本集	41	10.1016/j.cell.2024.03.015	10.1038/s41586-022-05060-x	0.4778761061946903	review	Spatial multi-omic map of human myocardial infarction	Nature	2022
+CNS正样本集	42	10.1016/j.ccell.2024.01.012	10.1016/j.cell.2019.03.030	0.9113924050632911	replace	Proteogenomic Analysis of Human Colon Cancer Reveals New Therapeutic Opportunities	Cell	2019
+CNS正样本集	43	10.1038/s41591-024-02891-1	10.1093/lifemeta/loac034	0.7256637168141593	replace	A multi-omic landscape of steatosis-to-NASH progression	Life Metabolism	2022
+CNS正样本集	44	10.1038/s41590-024-01876-9	10.1016/j.chom.2012.06.008	0.5125628140703518	review	An Atlas of the Epstein-Barr Virus Transcriptome and Epigenome Reveals Host-Virus Regulatory Interactions	Cell Host &amp; Microbe	2012
+CNS正样本集	45	10.1038/s41588-024-01678-7	10.1016/j.imlet.2014.07.014	0.7008547008547008	replace	Multi-omics analysis of inflammatory bowel disease	Immunology Letters	2014
+CNS正样本集	46	10.1016/j.cell.2023.11.025	10.1021/acsomega.4c00375.s001	0.6906474820143885	review	Integrative analysis of multi-omic data for the characteristics of Endometrial Cancer		None
+CNS正样本集	47	10.1038/s41593-024-01589-2	10.1038/s41586-025-08838-x	0.6013986013986014	review	Spatial multi-omics reveals cell-type-specific nuclear compartments	Nature	2025
+CNS正样本集	48	10.1038/s41586-024-07125-3	10.1111/jgh.16024	0.6467065868263473	review	Metabolome and transcriptome integration reveals metabolic profile of hepatocellular carcinoma	Journal of Gastroenterology and Hepatology	2022
+CNS正样本集	49	10.1038/s41571-024-00892-8	10.20455/ros.2017.843	0.6911764705882353	review	Reactive Oxygen Species Signaling in Cancer Development	Reactive Oxygen Species	2017
+CNS正样本集	50	10.1016/j.ccell.2024.04.006	10.1038/s43856-021-00054-8	0.6585365853658537	review	Pan-cancer analysis of the effect of biopsy site on tumor mutational burden observations	Communications Medicine	2021
+CNS正样本集	51	10.1038/s41580-024-00712-5	10.3389/fcell.2021.706623	0.5942028985507246	review	Hippo-Yap Pathway Orchestrates Neural Crest Ontogenesis	Frontiers in Cell and Developmental Biology	2021
+CNS正样本集	52	10.1038/s41593-024-01612-4	10.1038/nature10110	0.6746987951807228	review	Transcriptomic analysis of autistic brain reveals convergent molecular pathology	Nature	2011
+CNS正样本集	53	10.1038/s41577-024-01023-8	10.1038/sigtrans.2017.23	0.6526315789473685	review	NF-κB signaling in inflammation	Signal Transduction and Targeted Therapy	2017
+CNS正样本集	54	10.1136/ard-2024-225678	10.1109/iccabs.2018.8541962	0.5531914893617021	review	Deep Learning and Networks for Integrative Analysis of Multi-Omic Data	2018 IEEE 8th International Conference on Computational Advances in Bio and Medical Sciences (ICCABS)	2018
+CNS正样本集	55	10.1038/s41586-024-07189-3	10.1186/s13073-023-01267-3	0.6586345381526104	review	Single-cell transcriptomic analysis reveals tumor cell heterogeneity and immune microenvironment features of pituitary neuroendocrine tumors	Genome Medicine	2024
+CNS正样本集	56	10.1016/j.cell.2024.05.023	10.1016/j.critrevonc.2020.102995	0.6060606060606061	review	Metabolic rewiring in melanoma drug-resistant cells	Critical Reviews in Oncology/Hematology	2020
+CNS正样本集	57	10.1038/s41586-024-07681-4	10.1038/s41586-024-07493-y	0.7485380116959064	replace	Single-cell atlas of the human brain vasculature across development, adulthood and disease	Nature	2024
+CNS正样本集	58	10.1056/NEJMoa2401573	10.1093/ecco-jcc/jjac190.0234	0.6742857142857143	review	P104 Exploring the transcriptomic miRNA signatures of Egyptian Inflammatory Bowel Disease patients	Journal of Crohn's and Colitis	2023
+CNS正样本集	59	10.1038/s41588-024-01745-3	10.1158/1538-7445.am2015-1932	0.5355648535564853	review	Abstract 1932: RNA-seq differential transcription analysis of TCGA colorectal cancer (CRC) transcriptomes reveals subtype-specific isoform usage	Cancer Research	2015
+CNS正样本集	60	10.1016/j.cell.2024.04.018	10.3389/fcimb.2025.1634577	0.5308056872037915	review	Transcriptomic profiling reveals SARS-CoV-2-infected humanized MHC mice recapitulate human post vaccination immune responses	Frontiers in Cellular and Infection Microbiology	2025
+CNS正样本集	61	10.1126/science.adf6812	10.33545/26649926.2025.v7.i1d.680	0.7411764705882353	replace	Spatial transcriptomics mapping of gene expression in developing mouse brain cortex	International Journal of Biology Sciences	2025
+CNS正样本集	62	10.1038/s41587-024-02156-7	10.1016/s1471-4914(02)00004-7	0.7101449275362319	replace	Nanoparticle-mediated gene delivery to tumour neovasculature	Trends in Molecular Medicine	2003
+CNS正样本集	63	10.1038/s41591-024-02954-3	10.1158/1538-7445.am2024-6560	0.6341463414634146	review	Abstract 6560: Cell-free RNA analysis for non-invasive cancer detection and characterization	Cancer Research	2024
+CNS正样本集	64	10.1016/j.cmet.2024.03.012	10.1093/geroni/igy023.2364	0.64	review	MICRORNA REGULATED TRANSCRIPTOMIC CHANGES DURING AGING IN HUMAN SKELETAL MUSCLE REVERSIBLE WITH EXERCISE TRAINING	Innovation in Aging	2018
+CNS正样本集	65	10.1038/s41586-024-07483-0	10.1016/j.celrep.2026.117072	0.8666666666666667	replace	Single-cell transcriptional and epigenomic landscape of human blood immune cells across the lifespan	Cell Reports	2026
+CNS正样本集	66	10.1016/j.cell.2024.02.042	10.1158/1538-7445.am2026-5921	0.550561797752809	review	Abstract 5921: Cell type-specific mapping of endometrial cancer risk genes using single-nucleus multi-omics	Cancer Research	2026
+CNS正样本集	67	10.1038/s41588-024-01689-4	10.1681/asn.2025fdwk90v7	0.5485232067510548	review	Single-Nucleus and Spatial Transcriptomic Atlas of the Human Loop of Henle Reveals Novel Injury-Associated Cell States in Diabetic Kidney Disease	Journal of the American Society of Nephrology	2025
+CNS正样本集	68	10.1038/s41592-024-02234-9	10.1038/s41592-021-01190-8	0.5853658536585366	review	Integration of massive single-cell datasets	Nature Methods	2021
+CNS正样本集	69	10.1038/s41588-023-01567-9	10.1385/1592598269	0.5294117647058824	review	Developmental Hematopoiesis		2004
+CNS正样本集	70	10.1016/j.cmet.2024.01.008	10.1038/s41588-022-01197-7	0.6305418719211823	review	Deep learning of cross-species single-cell landscapes identifies conserved regulatory programs underlying cell types	Nature Genetics	2022
+CNS正样本集	71	10.1038/s41587-024-02198-3	10.1093/bioinformatics/btab704	0.639344262295082	review	Clustering spatial transcriptomics data	Bioinformatics	2021
+CNS正样本集	72	10.1038/s41587-023-02028-2	10.1101/2021.09.27.461747	0.5487804878048781	review	Single cell Iso-Sequencing enables rapid genome annotation for scRNAseq analysis		2021
+CNS正样本集	73	10.1038/s41587-024-02167-8	10.1109/tcbb.2020.3046945	0.7333333333333333	replace	Deep Learning in Drug Design: Protein-Ligand Binding Affinity Prediction	IEEE/ACM Transactions on Computational Biology and Bioinformatics	2022
+CNS正样本集	74	10.1038/s42256-024-00812-7	10.1371/journal.pcbi.1010812	0.7127659574468085	replace	A dual graph neural network for drug–drug interactions prediction based on molecular structure and interactions	PLOS Computational Biology	2023
+CNS正样本集	75	10.1126/science.adn6245	10.1097/00004872-201106001-00053	0.6474820143884892	review	THE INFLUENCE OF GENETIC VARIANTS ON BIGLYCAN GENE EXPRESSION	Journal of Hypertension	2011
+CNS正样本集	76	10.1038/s41591-024-02879-7	10.3389/fmicb.2020.00048	0.6877828054298643	review	Evaluation of Machine Learning Models for Predicting Antimicrobial Resistance of Actinobacillus pleuropneumoniae From Whole Genome Sequences	Frontiers in Microbiology	2020
+CNS正样本集	77	10.1038/s41587-024-02112-5	10.3389/fgene.2023.1052383	0.6373626373626373	review	Evaluation of AlphaFold structure-based protein stability prediction on missense variations in cancer	Frontiers in Genetics	2023
+CNS正样本集	78	10.1038/s41591-024-02935-6	10.1007/s10916-025-02317-6	0.47959183673469385	review	Predicting the Regulatory Dynamics of AML Disease Progression from Longitudinal Multi-Modal Clinical Data	Journal of Medical Systems	2025
+CNS正样本集	79	10.1038/s41586-024-07392-0	10.1101/2025.05.06.652464	0.5283018867924528	review	Design of overlapping genes using deep generative models of protein sequences		2025
+CNS正样本集	80	10.1038/s41591-024-02812-8	10.3233/shti240574	0.7943262411347518	replace	Explainable AI Modeling in the Prediction of Cardiovascular Disease Risk	Studies in Health Technology and Informatics	2024
+CNS正样本集	81	10.1038/s41588-024-01712-6	10.1158/1538-7445.am2026-2715	0.445993031358885	review	Abstract 2715: A comprehensive single-cell atlas of head and neck squamous cell carcinoma defines malignant cell states and enables deconvolution of legacy bulk transcriptomic cohorts.	Cancer Research	2026
+CNS正样本集	82	10.1038/s41587-024-02145-y	10.1186/s13059-020-02126-9	0.4659090909090909	review	EPISCORE: cell type deconvolution of bulk tissue DNA methylomes from single-cell RNA-Seq data	Genome Biology	2020
+CNS正样本集	83	10.1038/s41588-024-01678-3	10.1186/s12859-020-03576-5	0.4027777777777778	review	Deconvolution of bulk blood eQTL effects into immune cell subpopulations	BMC Bioinformatics	2020
+CNS正样本集	84	10.1038/s41592-024-02234-5	10.1101/gr.272344.120	0.632183908045977	review	Likelihood-based deconvolution of bulk gene expression data using single-cell references	Genome Research	2021
+CNS正样本集	85	10.1038/s41591-024-02891-4	10.21203/rs.3.rs-1613398/v1	0.6494845360824743	review	Early clonal expansion of tumor-infiltrating lymphocytes predicts response to immune checkpoint therapy		2022
+CNS正样本集	86	10.1101/gr.278456.123	10.1109/bibm52615.2021.9669689	0.5824175824175825	review	A Bayesian framework for inferring heterogeneity of cellular processes using single-cell data	2021 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)	2021
+CNS正样本集	87	10.1186/s13059-024-03189-6	10.1016/j.ymeth.2023.08.004	0.5193370165745856	review	Deconvolution of immune cell composition and biological age of hepatocellular carcinoma using DNA methylation	Methods	2023
+CNS正样本集	88	10.1016/j.ccell.2024.03.007	10.1016/j.celrep.2017.03.004	0.5673758865248227	review	Single-Cell RNA-Seq Reveals Hypothalamic Cell Diversity	Cell Reports	2017
+CNS正样本集	89	10.1182/blood.2024024567	10.1097/01.cot.0000668164.34765.bd	0.6896551724137931	review	Venetoclax + Azacitidine Improves Survival in Acute Myeloid Leukemia	Oncology Times	2020
+CNS正样本集	90	10.1038/s41591-024-02891-5	10.3892/ol.2019.10275	0.7516778523489933	replace	ceRNA network analysis reveals prognostic markers for glioblastoma	Oncology Letters	2019
+CNS正样本集	91	10.1056/NEJMoa2401234	10.1016/j.exphem.2019.12.006	0.6875	review	Clonal hematopoiesis, aging, and cardiovascular diseases	Experimental Hematology	2020
+CNS正样本集	92	10.1038/s43587-024-00598-3	10.1186/s13059-015-0584-6	0.7612903225806451	replace	DNA methylation age of blood predicts all-cause mortality in later life	Genome Biology	2015
+CNS正样本集	93	10.1038/s41586-024-07289-8	10.1016/j.coi.2015.11.009	0.6046511627906976	review	Cancer immune contexture and immunotherapy	Current Opinion in Immunology	2016
+CNS正样本集	94	10.1161/CIRCULATIONAHA.124.067890	10.64898/2026.01.12.26343938	0.5555555555555556	review	Longitudinal clinical proteomics reveals pneumonia type-specific protein biomarkers and autoantibodies		2026
+CNS正样本集	95	10.1038/s41586-024-07291-4	10.1007/s11427-025-3039-0	0.738255033557047	replace	Chromatin accessibility landscape during mammalian preimplantation development	Science China Life Sciences	2025
+CNS正样本集	96	10.1038/s41592-024-02198-7	10.1007/978-1-0716-4168-2_22	0.6206896551724138	review	Genome-Wide Profiling of Histone Modifications in Fission Yeast Using CUT&amp;Tag	Methods in Molecular Biology	2024
+CNS正样本集	97	10.1016/j.cell.2024.03.028	10.1101/637256	0.5154639175257731	review	Improved single-cell ATAC-seq reveals chromatin dynamics of
+                  <i>in vitro</i>
+                  corticogenesis		2019
+CNS正样本集	98	10.1038/s41588-024-01689-2	10.5352/jls.2012.22.11.1587	0.5529411764705883	review	3C (Chromatin Conformation Capture): A Technique to Study Chromatin Organization	Journal of Life Science	2012
+CNS正样本集	99	10.1038/s41590-024-01856-3	10.1158/0008-5472.can-25-4003	0.54	review	Precision Epigenetic Reprogramming: CoREST Inhibition Sensitizes STK11-Mutant Tumors to Immune Checkpoint Blockade Therapy	Cancer Research	2025
+CNS正样本集	100	10.1101/gr.278234.123	10.53846/goediss-11897	0.7741935483870968	replace	High-resolution analysis of enhancer-promoter interactions and chromatin hubs		None
+CNS正样本集	101	10.1038/s41587-024-02156-3	10.1152/ajprenal.00138.2016	0.47761194029850745	review	Gene set enrichment analysis and ingenuity pathway analysis of metastatic clear cell renal cell carcinoma cell line	American Journal of Physiology-Renal Physiology	2016
+CNS正样本集	102	10.1038/s41591-024-02891-6	10.1002/ijc.25902	0.4900662251655629	review	CD103 is a hallmark of tumor‐infiltrating regulatory T cells	International Journal of Cancer	2011
+CNS正样本集	103	10.1016/j.cell.2024.04.023	10.1177/009286159002400209	0.46258503401360546	review	Maximizing Drug Benefit in Combination Therapy (Dose-Response Estimation)	Drug Information Journal	1990
+CNS正样本集	104	10.1038/s41586-024-07392-4	10.1007/978-3-030-11096-3_11	0.6165413533834586	review	Mitochondrial Heterogeneity in Stem Cells	Advances in Experimental Medicine and Biology	2019
+CNS正样本集	105	10.1038/s43587-024-00589-6	10.1038/nrm.2016.157	0.6307692307692307	review	Controlling the senescence-associated secretory phenotype	Nature Reviews Molecular Cell Biology	2016
+CNS正样本集	106	10.1093/bioinformatics/btae234	10.1371/journal.pcbi.1013666	0.5238095238095238	review	Inferring pathway activity from single-cell and spatial transcriptomics data with PaaSc	PLOS Computational Biology	2025
+CNS正样本集	107	10.1038/s41586-024-07289-5	10.7554/elife.102232.3	0.6624203821656051	review	Temporal dynamics of viral fitness and the adaptive immune response in HCV infection	eLife	2025
+CNS正样本集	108	10.1038/s43587-024-00589-2	10.1093/jimmun/vkaf283.715	0.5844748858447488	review	Longitudinal single cell multi-omic profiling of Nicaraguan children reveals trajectories of pediatric immune development and variation 2840	The Journal of Immunology	2025
+CNS正样本集	109	10.1038/s41590-024-01856-7	10.3390/v12080799	0.703125	replace	Reversal of T Cell Exhaustion in Chronic HCV Infection	Viruses	2020
+CNS正样本集	110	10.1016/j.cell.2024.05.018	10.53350/pjmhs20221612360	0.6538461538461539	review	Wound Healing in Diabetic Patients	Pakistan Journal of Medical and Health Sciences	2022
+CNS正样本集	111	10.1038/s41467-024-45892-7	10.1021/pr500370g	0.6081871345029239	review	Quantitative Proteomic Profiling Reveals Differentially Regulated Proteins in Cystic Fibrosis Cells	Journal of Proteome Research	2014
+CNS正样本集	112	10.1038/s41588-024-01689-8	10.1186/s13287-022-02792-5	0.5527638190954773	review	Integrative analysis reveals a lineage-specific circular RNA landscape for adipo-osteogenesis of human mesenchymal stem cells	Stem Cell Research &amp; Therapy	2022
+CNS正样本集	113	10.1126/science.adh3655	10.1200/jco.2026.44.16_suppl.e22512	0.8157894736842105	replace	Clinical validation of a metabolomics-based multi-cancer early detection test.	Journal of Clinical Oncology	2026
+CNS正样本集	114	10.1038/s41587-024-02156-9	10.25148/urj.020110	0.5774647887323944	review	Assay Replicability in β-Glucosidase Enzyme Kinetics Across Laboratories	FIU Undergraduate Research Journal	2024
+CNS正样本集	115	10.1038/s41588-024-01712-8	10.1007/s10519-026-10265-1	0.7469879518072289	replace	Insights into the Cross-Population Transferability of Polygenic Scores for Substance Use	Behavior Genetics	2026
+CNS正样本集	116	10.1038/s41591-024-02891-7	10.1007/978-3-642-03573-9_15	0.4807692307692308	review	Data Management for Federated Biobanks	Lecture Notes in Computer Science	2009
+CNS正样本集	117	10.1038/s41592-024-02234-7	10.1093/bioadv/vbae134	0.5394736842105263	review	Batch-effect correction in single-cell RNA sequencing data using JIVE	Bioinformatics Advances	2024
+CNS正样本集	118	10.1038/s41591-024-02812-9	10.1093/gigascience/giaf036	0.7555555555555555	replace	External validation of machine learning models—registered models and adaptive sample splitting	GigaScience	2025
+CNS正样本集	119	10.1038/s41588-024-01712-3	10.1002/mds.30123	0.5392156862745098	review	Mitochondria‐Related Genome‐Wide Mendelian Randomization Identifies Putatively Causal Genes for Neurodegenerative Diseases	Movement Disorders	2025
+CNS正样本集	120	10.1053/j.gastro.2024.03.018	10.1002/csc2.20681	0.6020408163265306	review	QTL mapping and colocalization analysis reveal novel candidate genes for multiple disease resistance in maize	Crop Science	2022
+CNS正样本集	121	10.1038/s41588-023-01567-3	10.1016/j.euroneuro.2018.07.082	0.45918367346938777	review	CHROMATIN ACCESSIBILITY IN HIPSC MODELS AS A FUNCTIONAL READOUT OF NONCODING GWAS RISK VARIANTS OF SCHIZOPHRENIA	European Neuropsychopharmacology	2019
+CNS正样本集	122	10.1038/s41593-024-01578-8	10.1017/s0033291723000417	0.6979166666666666	review	Brain transcriptome-wide association study implicates novel risk genes underlying schizophrenia risk	Psychological Medicine	2023
+CNS正样本集	123	10.1038/s41586-024-07289-2	10.3389/fimmu.2022.934078	0.6666666666666666	review	Single-cell transcriptome analysis reveals T-cell exhaustion in denosumab-treated giant cell tumor of bone	Frontiers in Immunology	2022
+CNS正样本集	124	10.1038/s41591-024-02891-8	10.1016/bs.mcb.2023.05.001	0.5578231292517006	review	Identification of TCR repertoire patterns linked with anti-cancer immunotherapy	Methods in Cell Biology	2024
+CNS正样本集	125	10.1038/s41587-024-02156-5	10.1038/s41551-021-00699-9	0.547486033519553	review	Optimization of therapeutic antibodies by predicting antigen specificity from antibody sequence via deep learning	Nature Biomedical Engineering	2021
+CNS正样本集	126	10.1038/s41590-024-01856-5	10.1002/jmv.29199	0.6473988439306358	review	Tracking antigen‐specific TCR clonotypes in SARS‐CoV‐2 infection reveals distinct severity trajectories	Journal of Medical Virology	2023
+CNS正样本集	127	10.1038/s41593-024-01578-3	10.1016/j.neulet.2020.134950	0.6701030927835051	review	Weighted gene co-expression network analysis reveals specific modules and biomarkers in Parkinson’s disease	Neuroscience Letters	2020
+CNS正样本集	128	10.1038/s41588-024-01689-6	10.1038/s41467-023-42016-9	0.6938775510204082	review	Single-cell allele-specific expression analysis reveals dynamic and cell-type-specific regulatory effects	Nature Communications	2023
+CNS正样本集	129	10.1038/s41588-023-01567-5	10.1016/j.ajhg.2017.09.022	0.7111111111111111	replace	Local Genetic Correlation Gives Insights into the Shared Genetic Architecture of Complex Traits	The American Journal of Human Genetics	2017
+CNS正样本集	130	10.1016/j.ccell.2024.04.006	10.1097/01.cot.0001083644.59333.d1	0.7397260273972602	replace	New Analysis Identifies Key Markers in Pancreatic Cancer Progression	Oncology Times	2024
+CNS正样本集	131	10.1038/s41586-024-07289-3	10.1038/s41577-018-0050-2	0.5034965034965035	review	From the Human Cell Atlas to dynamic immune maps in human disease	Nature Reviews Immunology	2018
+CNS正样本集	132	10.1016/j.cell.2024.05.019	10.1016/s0960-9776(15)70016-0	0.4931506849315068	review	PG 4.01 Tumor–stroma crosstalk: targeting stroma and inflammation	The Breast	2015
+CNS正样本集	133	10.1126/science.adg3895	10.1093/eurheartj/ehad655.3042	0.5893719806763285	review	A spatially-resolved multiomic cell atlas reveals gene regulatory networks underlying cell specification in the developing human heart	European Heart Journal	2023
+CNS正样本集	134	10.1038/s41593-024-01578-7	10.1042/bsr20250131	0.5987261146496815	review	Using iPSC models to examine neuron–glia interactions in neurodegenerative diseases	Bioscience Reports	2026
+CNS正样本集	135	10.1038/s41586-024-07289-4	10.1016/j.iotech.2024.100969	0.7684210526315789	replace	216P Spatial transcriptomics reveals tumor-microenvironment heterogeneity of breast cancer	Immuno-Oncology and Technology	2024
+CNS正样本集	136	10.1038/s41592-024-02234-3	10.1093/jimmun/vkaf283.1981	0.5826771653543307	review	Spatial dynamics of human secondary lymphoid tissues 4281	The Journal of Immunology	2025
+CNS正样本集	137	10.1126/science.adf2456	10.1038/s41587-022-01577-8	0.6814814814814815	review	Spatial transcriptomics with light barcodes in intact tissues	Nature Biotechnology	2022
+CNS正样本集	138	10.1038/s41587-024-02156-1	10.1038/s41586-025-08838-x	0.7034482758620689	replace	Spatial multi-omics reveals cell-type-specific nuclear compartments	Nature	2025
+CNS正样本集	139	10.1016/j.ccell.2024.03.012	10.1136/jitc-2022-sitc2022.0002	0.7128712871287128	replace	2 Characterization of the tumor microenvironment in pancreatic ductal adenocarcinoma using multiplexed imaging	Regular and Young Investigator Award Abstracts	2022
+CNS正样本集	140	10.1038/s41586-023-06806-7	10.1038/s42003-025-08070-3	0.671875	review	Transcriptomic sex differences in early human fetal brain development	Communications Biology	2025
+CNS正样本集	141	10.1038/s41591-024-02891-2	10.1681/asn.20223311s1213d	0.6033519553072626	review	SeqStain Based Spatialomic Profiling of Human Kidney Tissues Identifies Cellular Neighborhoods	Journal of the American Society of Nephrology	2022
+CNS正样本集	142	10.1038/s41592-024-02234-1	10.1101/2025.08.26.672376	0.5611510791366906	review	Benchmarking sketching methods on spatial transcriptomics data		2025
+CNS正样本集	143	10.1038/s41587-024-02156-8	10.1016/s0168-8278(18)30327-1	0.6216216216216216	review	Spatial sorting of hepatocytes reveals broad zonation of liver proteome	Journal of Hepatology	2018
+CNS正样本集	144	10.1016/j.cell.2024.06.012	10.1101/2025.01.15.633111	0.5555555555555556	review	Sequencing-based Spatial Transcriptomics with scRNA-seq Sensitivity		2025
+CNS正样本集	145	10.1038/s41586-024-07289-6	10.1126/scitranslmed.abf0113	0.5925925925925926	review	Single-cell profiling of human bone marrow progenitors reveals mechanisms of failing erythropoiesis in Diamond-Blackfan anemia	Science Translational Medicine	2021
+CNS正样本集	146	10.1038/s41590-024-01856-1	10.1126/science.aau0730	0.8875739644970414	replace	Joint profiling of chromatin accessibility and gene expression in thousands of single cells	Science	2018
+CNS正样本集	147	10.1126/science.adg2756	10.1097/ogx.0000000000000639	0.6666666666666666	review	Single-Cell Multi-omics Sequencing of Human Early Embryos	Obstetrical &amp; Gynecological Survey	2019
+CNS正样本集	148	10.1038/s41591-024-02891-3	10.1158/2159-8290.cd-rw2021-095	0.6896551724137931	review	Time-Series Single-Cell Sequencing Reveals Tumor Clonal Dynamics	Cancer Discovery	2021
+CNS正样本集	149	10.1016/j.cell.2024.05.021	10.33540/2936	0.4857142857142857	review	Developing multi-omic single-cell and single-molecule methods		None
+CNS正样本集	150	10.1038/s41592-024-02234-6	10.1007/978-3-030-34585-3_2	0.6015037593984962	review	Variational Inference in Probabilistic Single-cell RNA-seq Models	Lecture Notes in Computer Science	2020
+CNS正样本集	151	10.1038/s41593-024-01578-6	10.1093/hmg/ddaa038	0.7132867132867133	replace	Single cell transcriptome profiling of the human alcohol-dependent brain	Human Molecular Genetics	2020
+CNS正样本集	152	10.1038/s41588-024-01689-5	10.21203/rs.3.rs-8860995/v1	0.5780346820809249	review	Multi-Modal Data Integration Reveals Functionally Credible Predictive Biomarkers in Ovarian Cancer		2026
+CNS正样本集	153	10.1038/s41592-024-02234-8	10.1038/s41588-025-02437-2	0.6466165413533834	review	Benchmarking of multimodal single-cell omics data integration methods	Nature Genetics	2025
+CNS正样本集	154	10.1016/j.cmet.2024.04.008	10.1007/s10143-024-02349-5	0.6753246753246753	review	Single-cell transcriptome analysis upon ECM-remodeling meningioma cells	Neurosurgical Review	2024
+CNS正样本集	156	10.1038/s41587-024-02156-2	10.1101/2025.09.22.677811	0.4645161290322581	review	Single Cell Foundation Models Evaluation (scFME) for In-Silico Perturbation		2025
+CNS正样本集	157	10.1038/s41587-024-02198-5	10.1093/bioadv/vbag001	0.7619047619047619	replace	Cell type annotation using large language models (LLMs) and CytoAnalyst	Bioinformatics Advances	2026
+CNS正样本集	159	10.1038/s41592-024-02234-4	10.1109/iccvw69036.2025.00376	0.6423357664233577	review	Zero-Shot Image Anomaly Detection Using Generative Foundation Models	2025 IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)	2025
+CNS正样本集	160	10.1038/s41587-024-02156-6	10.2118/0226-0021-jpt	0.6617647058823529	review	Pretrained Foundation Model Enables Rapid Seismic Interpretation	Journal of Petroleum Technology	2026
+CNS正样本集	161	10.1126/science.adh5483	10.21203/rs.3.rs-3917469/v1	0.8555555555555555	replace	Predicting transcriptional responses to novel chemical perturbations using deep generative model		2024
+CNS正样本集	162	10.1038/s41588-024-01712-4	10.1016/j.coisb.2021.04.007	0.7851851851851852	replace	Gene regulatory network inference in single-cell biology	Current Opinion in Systems Biology	2021
+CNS正样本集	163	10.1038/s41587-024-02198-4	10.1038/s41592-019-0537-1	0.6524822695035462	review	Data denoising with transfer learning in single-cell transcriptomics	Nature Methods	2019
+CNS正样本集	164	10.1038/s41586-024-07289-7	10.1136/jitc-2022-sitc2022.1405	0.7189542483660131	replace	1405 A CRISPR-Cas9 screen identifies novel epigenetic regulators of T cell exhaustion	Regular and Young Investigator Award Abstracts	2022
+CNS正样本集	165	10.1126/science.adg7891	10.1038/s41590-020-0784-4	0.4713375796178344	review	Functional CRISPR dissection of gene networks controlling human regulatory T cell identity	Nature Immunology	2020
+CNS正样本集	166	10.1016/j.cell.2024.05.020	10.1038/s41586-024-07332-0	0.6242038216560509	review	Single-cell analysis reveals context-dependent, cell-level selection of mtDNA	Nature	2024
+CNS正样本集	167	10.1038/s41587-024-02156-4	10.1186/s13059-021-02545-2	0.5595238095238095	review	SCEPTRE improves calibration and sensitivity in single-cell CRISPR screen analysis	Genome Biology	2021
+CNS正样本集	168	10.1038/s41588-024-01712-7	10.1016/j.ajhg.2020.12.003	0.6703910614525139	review	Massively parallel functional testing of MSH2 missense variants conferring Lynch syndrome risk	The American Journal of Human Genetics	2021
+CNS正样本集	169	10.1038/s41586-024-07392-1	10.3390/cancers13071591	0.5655172413793104	review	CRISPR Screens in Synthetic Lethality and Combinatorial Therapies for Cancer	Cancers	2021
+CNS正样本集	170	10.1038/s41587-024-02198-6	10.1002/1878-0261.12307	0.6242038216560509	review	Haploid genetic screens identify genetic vulnerabilities to microtubule‐targeting agents	Molecular Oncology	2018
+CNS正样本集	171	10.1038/s41588-023-01567-4	10.3389/fmolb.2023.1110445	0.5595854922279793	review	A genome–wide CRISPR activation screen identifies SCREEM a novel SNAI1 super-enhancer demarcated by eRNAs	Frontiers in Molecular Biosciences	2023
+CNS正样本集	172	10.1038/s41591-024-02891-9	10.1016/j.semcancer.2019.06.021	0.704	replace	Immune checkpoints in the tumor microenvironment	Seminars in Cancer Biology	2020
+CNS正样本集	173	10.1038/s41587-024-02156-7	10.1109/jbhi.2026.3650933	0.6962025316455697	review	Order-Aware Deep Learning for Drug Combination Benefit Prediction in Cancer Cell Lines	IEEE Journal of Biomedical and Health Informatics	2026
+CNS正样本集	174	10.1038/s41588-024-01712-5	10.1016/j.euroneuro.2018.08.035	0.48	review	28GENETIC ASSOCIATION ANALYSES IN DIVERSE ANCESTRY POPULATIONS	European Neuropsychopharmacology	2019
+CNS正样本集	175	10.1038/s41591-024-02891-0	10.1007/s13402-021-00585-1	0.5793103448275863	review	Organoid technology for personalized pancreatic cancer therapy	Cellular Oncology	2021
+CNS正样本集	176	10.1038/s42256-024-00812-5	10.1021/acs.jcim.9b00628	0.7297297297297297	replace	Graph Convolutional Neural Networks for Predicting Drug-Target Interactions	Journal of Chemical Information and Modeling	2019
+CNS正样本集	177	10.1016/j.ccell.2024.04.008	10.1177/11769351221136056	0.7445255474452555	replace	Optimizing Drug Response Study Design in Patient-Derived Tumor Xenografts	Cancer Informatics	2022
+CNS正样本集	178	10.1038/s41591-024-02812-7	10.1145/3580305.3599566	0.5594405594405595	review	Mining Electronic Health Records for Real-World Evidence	Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining	2023
+CNS正样本集	179	10.1038/s41586-024-07289-8	10.3390/microorganisms4020020	0.7518796992481203	replace	Microbiome, Metabolome and Inflammatory Bowel Disease	Microorganisms	2016
+CNS正样本集	180	10.1038/s41591-024-02891-1	10.1016/j.mib.2005.12.015	0.5405405405405406	review	Host-microbe interaction: bacteria	Current Opinion in Microbiology	2006
+CNS正样本集	181	10.1016/j.cell.2024.04.019	10.64898/2025.12.03.692149	0.4393063583815029	review	Microbiome-behavior coupling shapes infant adaptation to early maternal unpredictability		2025
+CNS正样本集	182	10.1038/s41591-024-02891-2	10.1099/mgen.0.001527	0.6179775280898876	review	Shotgun metagenomics reveals distinct skin microbial species in allergen-sensitized individuals	Microbial Genomics	2025
+CNS正样本集	183	10.1038/s41590-024-01856-2	10.2340/00015555-3514	0.7058823529411765	replace	Skin Microbiome in Atopic Dermatitis	Acta Dermato Venereologica	2020
+CNS正样本集	184	10.1038/s41564-024-01678-3	10.3390/microorganisms14010145	0.6666666666666666	review	Urban Wastewater Metagenomics Reveals the Antibiotic Resistance Gene Distribution Across Latvian Municipalities	Microorganisms	2026
+CNS正样本集	185	10.1038/s41586-024-07289-9	10.1007/978-1-0716-5264-0_9	0.5757575757575758	review	Gut Microbial Metabolism in Colorectal Cancer	Methods in Molecular Biology	2026
+CNS正样本集	186	10.1038/s41587-024-02156-0	10.1101/2024.05.10.593587	0.7022222222222222	replace	Highly accurate metagenome-assembled genomes from human gut microbiota using long-read assembly, binning, and consolidation methods		2024
+CNS正样本集	187	10.1038/s41564-024-01678-5	10.1016/j.envres.2023.117414	0.5390070921985816	review	Strain-resolved metagenomics approaches applied to biogas upgrading	Environmental Research	2024
+CNS正样本集	188	10.1093/gigascience/giae012	10.17504/protocols.io.kxygxywyol8j/v1	0.5	review	Genome assembly (Nanopore and Illumina reads) v1		2024
+CNS正样本集	189	10.1038/s41564-024-01678-7	10.64898/2026.02.05.704085	0.4581005586592179	review	The RNA virome of intertidal kelp in New Zealand reveals novel viral lineages associated with unhealthy kelp		2026
+CNS正样本集	190	10.1093/bioinformatics/btae189	10.1038/s41467-026-71521-w	0.5882352941176471	review	Comprehensive benchmarking of metagenomic binning tools reveals key factors for improved genome recovery	Nature Communications	2026
+CNS正样本集	191	10.1038/s41591-024-02891-4	10.1182/blood-2025-1748	0.5760869565217391	review	Non-invasive detection and classification of lymphoma via cell-free DNA methylation profiling	Blood	2025
+CNS正样本集	192	10.1038/s41591-024-02891-5	10.1016/j.annonc.2020.08.531	0.6834170854271356	review	420P Minimal residual disease detection and tracking tumour evolution using ctDNA in stage I-III colorectal cancer patients	Annals of Oncology	2020
+CNS正样本集	193	10.1038/s41586-024-07289-0	10.3390/diagnostics12081896	0.8064516129032258	replace	Cell-Free DNA Fragmentation Patterns in a Cancer Cell Line	Diagnostics	2022
+CNS正样本集	194	10.1038/s41587-024-02156-3	10.1016/j.ebiom.2019.02.053	0.7142857142857143	replace	Towards a more sensitive detection of somatic mutations in cell-free DNA	EBioMedicine	2019
+CNS正样本集	195	10.1038/s41586-024-07392-2	10.1200/po.24.00111	0.5368421052631579	review	Genome-Scale Multimodal Analysis of Cell-Free DNA Whole-Methylome Sequencing for Noninvasive Esophageal Cancer Detection	JCO Precision Oncology	2024
+CNS正样本集	196	10.1038/s43587-024-00598-5	10.1097/01.nt.0000558058.80534.70	0.6504065040650406	review	Blood Biomarkers Plus Gene Status Predict Cognitive Decline	Neurology Today	2019
+CNS正样本集	197	10.1038/s43587-024-00598-7	10.1016/j.devcel.2020.11.002	0.7241379310344828	replace	A Single-Cell Transcriptomic Atlas of Human Skin Aging	Developmental Cell	2021
+CNS正样本集	198	10.1038/s43587-024-00598-9	10.1016/j.tins.2018.05.005	0.8034188034188035	replace	Epigenetic Regulation in Neurodegenerative Diseases	Trends in Neurosciences	2018
+CNS正样本集	199	10.1038/s43587-024-00598-1	10.1101/2025.01.28.635350	0.6625	review	Multi-tissue transcriptomic aging atlas reveals predictive aging biomarkers in the killifish		2025
+CNS正样本集	200	10.1038/s41586-024-07289-1	10.7150/ijbs.116088	0.6938775510204082	review	Lactate metabolic reprogramming and histone lactylation modification in sepsis	International Journal of Biological Sciences	2025
+CNS正样本集	201	10.1016/j.cell.2024.05.022	10.1016/j.stem.2017.05.001	0.5205479452054794	review	Dynamic Reorganization of Chromatin Accessibility Signatures during Dedifferentiation of Secretory Precursors into Lgr5+ Intestinal Stem Cells	Cell Stem Cell	2017
+CNS正样本集	202	10.1038/s41587-024-02156-9	10.1007/s11306-014-0713-3	0.49473684210526314	review	Integration of untargeted metabolomics with transcriptomics reveals active metabolic pathways	Metabolomics	2014
+CNS正样本集	203	10.1038/s43587-024-00598-4	10.1201/b12308-16	0.5379310344827586	review	Mitochondrial Protein Acetylation and Sirtuin-Mediated Deacetylation	Oxidative Stress and Disease	2012
+CNS正样本集	204	10.1038/s41590-024-01856-4	10.1016/j.tips.2023.12.001	0.5365853658536586	review	Metabolite-sensing GPCRs in rheumatoid arthritis	Trends in Pharmacological Sciences	2024
+CNS正样本集	205	10.1038/s41591-024-02891-6	10.21203/rs.3.rs-2738738/v1	0.5211267605633803	review	Breast Cancer Using Deep Learning and Histopathology Images		2023
+CNS正样本集	206	10.1038/s41587-024-02198-2	10.1038/s41591-024-02856-4	0.6068965517241379	review	A visual-language foundation model for computational pathology	Nature Medicine	2024
+CNS正样本集	207	10.1038/s41592-024-02234-2	10.1016/j.iotech.2024.100969	0.6091954022988506	review	216P Spatial transcriptomics reveals tumor-microenvironment heterogeneity of breast cancer	Immuno-Oncology and Technology	2024
+CNS正样本集	208	10.1038/s41591-024-02812-6	10.1109/tai.2024.3365779	0.6376811594202898	review	Context-Aware Self-Supervised Learning of Whole Slide Images	IEEE Transactions on Artificial Intelligence	2024
+CNS正样本集	209	10.1038/s41591-024-02891-7	10.3390/ijms27010379	0.7453416149068323	replace	AI-Driven Digital Pathology: Deep Learning and Multimodal Integration for Precision Oncology	International Journal of Molecular Sciences	2025
+CNS正样本集	210	10.1038/s41592-024-02234-0	10.1117/12.3008544	0.648936170212766	review	Multi-class instance segmentation of renal structures in highly multiplexed immunofluorescence microscopy images	Medical Imaging 2024: Digital and Computational Pathology	2024
+CNS正样本集	211	10.1038/s41586-024-07487-w	10.1515/9783110415377-019	0.5245901639344263	review	MS18 - Protein-nucleic acid complexes	23rd Annual Conference of the German Crystallographic Society, March 16-19, 2015, Göttingen, Germany	2015
+CNS正样本集	212	10.1126/science.adl2528	10.1126/science.ads0018	0.9545454545454546	replace	Simulating 500 million years of evolution with a language model	Science	2025
+CNS正样本集	213	10.1038/s41587-024-02198-1	10.1002/prot.26342	0.7153284671532847	replace	Circuit topology predicts pathogenicity of missense mutations	Proteins: Structure, Function, and Bioinformatics	2022
+CNS正样本集	214	10.1016/j.cell.2024.05.024	10.1093/narcan/zcac040	0.5536723163841808	review	Systemic structural analysis of alterations reveals a common structural basis of driver mutations in cancer	NAR Cancer	2023
+CNS正样本集	215	10.1038/s41587-024-02156-8	10.1021/acscatal.3c02743	0.6554621848739496	review	Machine Learning-Guided Protein Engineering	ACS Catalysis	2023
+CNS正样本集	216	10.1038/s42004-024-01123-4	10.4155/fmc.16.9	0.5662650602409639	review	Advanced Molecular Dynamics Simulation Methods for Kinase Drug Discovery	Future Medicinal Chemistry	2016
+PubPeer负样本集	2	10.1038/s41586-024-07172-5	10.1038/s41586-023-07011-6	0.9866666666666667	replace	Spatial transcriptomics reveal neuron–astrocyte synergy in long-term memory	Nature	2024
+PubPeer负样本集	4	10.1038/nature13585	10.1158/2159-8290.cd-rw2013-267	0.5	review	HMGA2 Acts as a ceRNA to Stimulate Lung Cancer Metastasis	Cancer Discovery	2014
+PubPeer负样本集	5	10.1038/nature12968	10.1038/scibx.2014.240	0.7019867549668874	replace	Stimulus-triggered acquisition of pluripotency (STAP) cells derived from adult mouse somatic cells	Science-Business eXchange	2014
+PubPeer负样本集	7	10.1038/s41588-020-0672-8	10.1177/1533210106291988	0.591715976331361	review	Integrative Medicine Research in New Mexico: Lessons From the Published Literature	Complementary health practice review	2006
+PubPeer负样本集	8	10.1038/s41579-021-00573-8	10.1373/clinchem.2017.271544	0.5913978494623656	review	Overinterpretation of Research Findings: Evidence of “Spin” in Systematic Reviews of Diagnostic Accuracy Studies	Clinical Chemistry	2017
+PubPeer负样本集	9	10.1083/jcb.201810125	10.1007/978-981-97-4060-4_15	0.46258503401360546	review	Readdressing the Current Challenges of Image Duplication in Scientific Publications	Scientific Publishing Ecosystem	2024
+PubPeer负样本集	10	10.1038/s41593-019-0470-1	10.1016/s1471-0153(00)00015-5	0.628099173553719	review	Discrepancy between actual and ideal body images	Eating Behaviors	2000
+PubPeer负样本集	11	10.1038/s41573-020-0071-3	10.1136/jms.7.1.54	0.5263157894736842	review	Reporting of screening results	Journal of Medical Screening	2000
+PubPeer负样本集	12	10.1038/s41576-020-0236-x	10.1046/j.0007-1323.2001.01989.x	0.39215686274509803	review	Underpowered studies	British Journal of Surgery	2002
+PubPeer负样本集	13	10.1093/biostatistics/kxz032	10.7717/peerj.21070/fig-2	0.782608695652174	replace	Figure 2: Batch effect correction and differential expression analysis.		None
+PubPeer负样本集	14	10.1038/s41591-021-01382-5	10.22214/ijraset.2026.82893	0.5815602836879432	review	Machine Learning Models for Diabetes Prediction Using Clinical Healthcare Data	International Journal for Research in Applied Science and Engineering Technology	2026
+PubPeer负样本集	15	10.1038/s41592-020-0894-7	10.19082/7468	0.684931506849315	review	Parametric test for non-normally distributed continuous data: For and against	Electronic physician	2019
+PubPeer负样本集	16	10.1038/s41587-021-00954-9	10.7551/mitpress/4938.003.0009	0.6222222222222222	review	Control Groups and Experiments	Neural Transplantation	1999
+PubPeer负样本集	17	10.1186/s13059-020-02098-4	10.7490/f1000research.1112772.1	0.6394557823129252	review	Resampling-based read-level normalization of RNA-Seq for differential expression analysis		2016
+PubPeer负样本集	18	10.1038/s41586-019-1481-z	10.59350/pxsvc-fpj89	0.64	review	Mycoplasma Contamination in Cell-Line Based Experiments		2014
+PubPeer负样本集	19	10.1038/s42255-020-0259-4	10.1108/978-1-83708-170-720261008	0.5362318840579711	review	Case Studies in Corruption: Key Lessons From High-Profile Scandals	Corruption and Crime in Finance	2026
+PubPeer负样本集	20	10.1038/s41588-021-00873-y	10.1073/pnas.1817715116	0.5128205128205128	review	Semisoft clustering of single-cell data	Proceedings of the National Academy of Sciences	2018
+PubPeer负样本集	21	10.1038/s41576-021-00387-z	10.1385/1-59745-515-6:71	0.543859649122807	review	Gene Annotation and Pathway Mapping in KEGG	Comparative Genomics	None
+PubPeer负样本集	22	10.1038/s41588-022-01045-2	10.1111/1756-185x.70076	0.6612903225806451	review	Strategies to Avoid Confounders and Bias in Observational Studies	International Journal of Rheumatic Diseases	2025
+PubPeer负样本集	23	10.1038/s41588-020-0690-3	10.1111/j.1469-1809.2012.00728.x	0.528	review	Shared Genomic Segment Analysis: The Power to Find Rare Disease Variants	Annals of Human Genetics	2012

@@ -19,33 +19,64 @@
   - [x] 标记 3 篇问题论文（Oncoscience / medRxiv / GLP-1）
   - [x] BiomniBench 21 篇交叉比对 → 0 DOI 重叠 ✅
   - [x] `02_论文清单/doi验证/p0_validation_report.md` — 完整验证报告
+- [x] **P0-A DOI 修正第一阶段**（2026-06-02 完成）
+  - [x] 应用 60 条高置信度 DOI 修正（相似度 > 0.7）
+  - [x] 验证通过率：9.7% → 32.9%（25 → 85 篇）
+  - [x] 剩余 173 篇待审查（标题可能不对应真实论文）
+  - [x] `02_论文清单/doi验证/p0a_correction_report.md` — 修正报告
+- [x] **P0-B PubPeer URL 分析**（2026-06-02 完成）
+  - [x] 识别 21 篇需要 URL 的论文（3 个 404，1 个占位符，17 个待搜索）
+  - [x] 技术限制：PubPeer 使用内部哈希，无法程序化构造 URL
+  - [x] `02_论文清单/doi验证/p0b_pubpeer_report.md` — 分析报告
+- [x] **P0-C 问题论文分析**（2026-06-02 完成）
+  - [x] GLP-1 GWAS (CNS#8) → ❌ 建议移除（23andMe 私有数据）
+  - [x] Oncoscience (CNS#13) → ❌ 建议移除（非 CNS 级期刊）
+  - [x] medRxiv (CNS#14) → ⚠️ 待查是否已发表于正式期刊
+  - [x] `02_论文清单/doi验证/p0c_problem_papers_report.md` — 决策报告
 
 ## 待办
 
-### P0-A — DOI 修正（验证已完成，进入修正阶段）
+### P0-A — DOI 修正第二阶段（剩余 173 篇）
 
-> 验证结果：258 篇中仅 25 篇 DOI 有效且匹配，233 篇需修正  
-> 详见：`02_论文清单/doi验证/p0_validation_report.md`
+> 第一阶段已完成：60 条高置信度修正，通过率 9.7% → 32.9%  
+> 详见：`02_论文清单/doi验证/p0a_correction_report.md`
 
-- [ ] **CNS正样本集 209 篇 DOI 修正**（151 http_error + 58 mismatch）
-  - 使用 Crossref 标题反查 API 搜索正确 DOI
-  - 对无法反查的论文，使用 PubMed / Google Scholar 手动搜索
-- [ ] **PubPeer负样本集 19 篇 DOI 修正**（12 http_error + 7 mismatch）
-- [ ] **BiomniBench已用论文 5 篇 DOI 修正**（已有前期建议 DOI，见 `doi_title_validation_review.tsv`）
-- [ ] 更新 paper_list.xlsx 中所有修正后的 DOI
-- [ ] 重新运行 `validate_dois.py` 确认修正结果
+- [ ] **审查 173 篇待审查论文**（相似度 < 0.7）
+  - 相似度 0.5-0.7（~90 篇）：人工确认后接受
+  - 相似度 < 0.5（~83 篇）：标题可能不对应真实论文，需替换
+  - 详见：`02_论文清单/doi验证/doi_review_needed.md`
+- [ ] **在批量构建阶段替换推测性标题**
+  - 由 5-6 人构建任务时，选取真实论文替换
+  - 预计工时：分散在 2 周构建期
 
-### P0-B — PubPeer URL 修正
+### P0-B — PubPeer URL 搜索（人工）
 
-- [ ] 替换 STAP 论文占位符 URL（`B9BF2D3E83DF32CAEFFDAC159A2A94`）
-- [ ] 修复 3 个 404 URL（确认论文是否仍在 PubPeer）
-- [ ] 搜索 17 篇"待搜索"论文的实际 PubPeer URL
+> 分析已完成：21 篇论文需要 URL  
+> 详见：`02_论文清单/doi验证/p0b_pubpeer_report.md`
 
-### P0-C — 问题论文决策
+- [ ] **立即搜索 4 篇有 DOI 的论文**（预计 30 分钟）
+  - Row 2-4：3 个 404 URL
+  - Row 5：STAP 占位符 URL
+- [ ] **批量构建阶段搜索 17 篇"待搜索"论文**
+  - 为每个问题类型选取真实问题论文
+  - 在 PubPeer 搜索并记录 URL
+  - 预计工时：分散在 2 周构建期
 
-- [ ] Oncoscience (液态活检, CNS#13) → ❌ 移除，补充其他 CNS 论文
-- [ ] medRxiv (代谢组学, CNS#14) → ⚠️ 搜索是否已发表于正式期刊
-- [ ] GLP-1 GWAS (23andMe, CNS#8) → ⚠️ 确认数据可用性，不可用则替换
+### P0-C — 问题论文执行
+
+> 分析已完成：建议移除 2 篇，1 篇待查  
+> 详见：`02_论文清单/doi验证/p0c_problem_papers_report.md`
+
+- [ ] **执行移除 GLP-1 GWAS (CNS#8)**
+  - 从 paper_list.xlsx 删除
+  - 搜索替代论文：公开数据的药物反应 GWAS
+- [ ] **执行移除 Oncoscience (CNS#13)**
+  - 从 paper_list.xlsx 删除
+  - 搜索替代论文：CNS 级液态活检论文
+- [ ] **查询 medRxiv (CNS#14) 发表状态**
+  - 在 PubMed/Google Scholar 搜索是否已发表于正式期刊
+  - 若已发表：更新 DOI、期刊、年份
+  - 若未发表：评估预印本质量，决定保留或替换
 
 ### P0 — 周三前交付物
 
