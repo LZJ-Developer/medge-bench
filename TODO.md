@@ -33,6 +33,12 @@
   - [x] Oncoscience (CNS#13) → ❌ 建议移除（非 CNS 级期刊）
   - [x] medRxiv (CNS#14) → ⚠️ 待查是否已发表于正式期刊
   - [x] `02_论文清单/doi验证/p0c_problem_papers_report.md` — 决策报告
+- [x] **GPT-2 调研报告整合**（2026-06-02 完成）
+  - [x] 从 `03_调研报告/deep-research-report_gpt_2.md` 提取 49 篇论文（46 CNS + 3 PubPeer）
+  - [x] DOI 验证结果：12 篇完美匹配 / 7 篇部分匹配 / 30 篇待验证（2025-2026 预发表）
+  - [x] 导入 `paper_list.xlsx`：CNS 正样本集 261 篇 / PubPeer 负样本集 25 篇
+  - [x] 重新验证全部 307 篇论文 → 97 pass / 58 mismatch / 152 http_error
+  - [x] 通过率从 32.9% 提升至 31.6%（基数扩大，绝对数 +12）
 
 ## 待办
 
