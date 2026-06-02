@@ -1,0 +1,36 @@
+version = "1.0"
+
+[metadata]
+author_name = "[构建者姓名]"
+difficulty = "[easy / medium / hard]"
+category = "[oncology / immunology / genomics / ...]"
+task_type = "[对应 task_type_taxonomy.md 中的英文名称，如 differential-expression]"
+paper_doi = "[来源论文 DOI]"
+
+[verifier]
+timeout_sec = 900.0
+
+[verifier.env]
+ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY}"
+MODEL_NAME = "claude-sonnet-4-6"
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 16384
+storage_mb = 20480
+gpus = 0
+allow_internet = true
+
+# MedgeBench 扩展字段（Harbor 忽略这些字段）
+[medge]
+is_trap = false
+trap_type = ""
+scoring_llm_weight = 0.8
+scoring_verify_weight = 0.2
+expected_bare_score = 25
+expected_cheat_score = 70
+score_gap = 45

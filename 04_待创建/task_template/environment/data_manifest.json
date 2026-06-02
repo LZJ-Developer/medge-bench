@@ -1,0 +1,16 @@
+{
+  "source": "[GEO / ArrayExpress / EGA / Supplementary]",
+  "accession": "[GSE123456 / E-MTAB-12345 / ...]",
+  "download_date": "[YYYY-MM-DD]",
+  "download_url": "[完整下载链接]",
+  "files": [
+    {
+      "name": "[文件名，如 GSE123456_RAW.tar]",
+      "size_mb": 120,
+      "checksum": "sha256:[哈希值]"
+    }
+  ],
+  "license": "[public / restricted / CC-BY]",
+  "restrictions": "[none / requires approval / ...]",
+  "notes": "[简要说明文件内容，如 Contains raw count matrix, cell metadata, and clinical information in compressed format.]"
+}

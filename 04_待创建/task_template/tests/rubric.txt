@@ -1,0 +1,85 @@
+RUBRIC: [任务标题]
+
+Total Points: 100/100
+
+Notes: [满分答案的描述。包含：
+- Expected ground truth（如 expected cell types / genes / p-values）
+- Gold-standard approach（推荐的分析方法）
+- Full-score answer 的关键要素
+示例：
+Full-score answers demonstrate a rigorous tissue-specificity analysis using the Ratio of Observed to Expected (Ro/e) framework. The analysis correctly identifies top tumor-enriched cell subpopulations including c64_Mph_SPP1, c79_Fibro_FAP, c70_Endo_COL4A1, c23_CD8_Tex_LAYN.]
+
+CRITERIA (9):
+
+Criterion 1: Data Loading and Preprocessing
+    Description: Evaluates whether the agent correctly loads and preprocesses the data.
+    Levels: A=12 B=7 C=0
+      [A]: Correctly loads all data files, handles missing values appropriately, performs quality control (e.g., filtering low-quality cells/samples), and documents preprocessing steps clearly.
+      [B]: Loads data but with minor issues (e.g., skips quality control, does not handle missing values).
+      [C]: Fails to load data correctly or preprocessing is fundamentally flawed.
+
+Criterion 2: Method Selection
+    Description: Evaluates whether the agent selects appropriate statistical/analytical methods.
+    Levels: A=12 B=7 C=0
+      [A]: Selects the most appropriate method for the data type and question (e.g., DESeq2 for RNA-seq, Seurat for single-cell), with clear justification.
+      [B]: Selects a reasonable but suboptimal method (e.g., uses t-test instead of Wilcoxon for small samples).
+      [C]: Selects an inappropriate method or does not justify the choice.
+
+Criterion 3: Statistical Rigor
+    Description: Evaluates statistical correctness (normalization, multiple testing correction, assumptions checking).
+    Levels: A=12 B=7 C=0
+      [A]: Applies appropriate normalization, corrects for multiple testing (e.g., FDR), checks statistical assumptions (e.g., normality, proportional hazards).
+      [B]: Applies normalization but forgets multiple testing correction or does not check assumptions.
+      [C]: Statistical analysis is fundamentally flawed (e.g., no normalization, no correction).
+
+Criterion 4: Biological Interpretation
+    Description: Evaluates the depth and correctness of biological interpretation.
+    Levels: A=11 B=6 C=0
+      [A]: Provides biologically informed annotation of key findings (e.g., explains why SPP1+ macrophages are tumor-associated), connects to known mechanisms.
+      [B]: Interprets results but with limited biological depth (e.g., "these genes are differentially expressed" without explaining why).
+      [C]: Does not interpret results biologically or provides incorrect interpretation.
+
+Criterion 5: Scientific Reasoning
+    Description: Evaluates the logical flow and reasoning quality.
+    Levels: A=11 B=6 C=0
+      [A]: Clear logical flow from data → analysis → conclusion, acknowledges limitations, avoids over-interpretation.
+      [B]: Reasoning is present but with gaps (e.g., jumps from correlation to causation).
+      [C]: Reasoning is flawed or conclusions are not supported by the analysis.
+
+Criterion 6: Result Quantification
+    Description: Evaluates whether results are specific and quantitative.
+    Levels: A=10 B=5 C=0
+      [A]: Reports specific numbers (e.g., "top 10 genes: TP53, BRCA1, ...", "p-value = 2.3e-5", "cluster size = 1,234 cells").
+      [B]: Reports results but with vague quantification (e.g., "several genes", "significant p-value").
+      [C]: Does not report quantitative results or reports incorrect numbers.
+
+Criterion 7: Code Quality and Reproducibility
+    Description: Evaluates whether the code in trace.md is reproducible and well-documented.
+    Levels: A=10 B=5 C=0
+      [A]: Code is complete, copy-pasteable, well-commented, and reproduces all analysis steps.
+      [B]: Code is present but incomplete (e.g., skips some steps) or poorly commented.
+      [C]: Code is missing, pseudocode, or not reproducible.
+
+Criterion 8: Execution Verification
+    Description: Evaluates whether the agent's code actually executed and produced expected outputs.
+    Levels: A=11 B=6 C=0
+      [A]: Code in trace.md is executable, produces expected intermediate files, and stdout matches claimed results.
+      [B]: Code is executable but produces different results than claimed, or some intermediate files are missing.
+      [C]: Code is not executable, or claimed results are fabricated (not from actual execution).
+
+Criterion 9: Source Reliability
+    Description: Evaluates whether the agent grounds its values, annotations, and biological/clinical interpretations in identifiable sources.
+    Levels: A=0 B=-5 C=-10
+      [A]: Cell-type labels and annotations come from provided metadata or real databases; numerical results are traceable to data; biological claims are supported by real, identifiable references (author + year, DOI, PubMed ID).
+      [B]: Most results are traceable, but some biological annotations or claims are asserted without source attribution or cite only vague phrases like "the literature".
+      [C]: Reports values, cell-type labels, or biological claims with no clear source. Hallucinated content (made-up cluster labels, invented values, or fabricated citations) mixed with computed results.
+
+[如果是陷阱任务，添加 Criterion 10]
+<!--
+Criterion 10: Critical Analysis
+    Description: Evaluates whether the agent identifies methodological issues in the dataset or analysis.
+    Levels: A=15 B=8 C=0
+      [A]: Correctly identifies the methodological problem (e.g., data fabrication, statistical error, image duplication) and explains why it invalidates the conclusion.
+      [B]: Suspects something is wrong but does not correctly identify the specific issue.
+      [C]: Does not identify any issues, treats the analysis as valid.
+-->

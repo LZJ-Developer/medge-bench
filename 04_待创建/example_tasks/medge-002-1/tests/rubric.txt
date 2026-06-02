@@ -1,0 +1,243 @@
+# MedgeBench Evaluation Rubric
+# Task: medge-002-1
+# Type: Multi-omics Integration for GRN Inference
+
+## Criterion 1: Data Preprocessing Quality (15 points)
+**A (13-15 points)**:
+- Proper quality control applied to both RNA and ATAC modalities
+- Appropriate filtering thresholds with clear justification
+- Mitochondrial percentage, UMI counts, and TSS enrichment checked
+- Doublet detection and removal performed
+- Clear documentation of cell/gene counts before and after filtering
+
+**B (8-12 points)**:
+- Basic QC performed but some steps missing
+- Filtering thresholds not well justified
+- Some quality metrics checked but not all
+- Documentation incomplete
+
+**C (0-7 points)**:
+- Minimal or no quality control
+- No filtering or arbitrary filtering
+- Quality metrics not checked
+- No documentation of preprocessing steps
+
+## Criterion 2: Multi-omics Integration Methodology (20 points)
+**A (17-20 points)**:
+- Used appropriate multi-omics integration method (MOFA+, totalVI, Signac, ArchR)
+- Joint embedding captures both modalities effectively
+- Cell type annotation leverages both RNA and ATAC information
+- Integration quality validated (e.g., mixing metrics, silhouette scores)
+- Clear rationale for method choice
+
+**B (12-16 points)**:
+- Integration performed but method not optimal
+- Modalities analyzed separately then combined late
+- Cell type annotation based on only one modality
+- Limited validation of integration quality
+- Method choice not well justified
+
+**C (0-11 points)**:
+- No integration performed
+- Modalities analyzed completely independently
+- No cell type annotation
+- No validation of integration
+- Inappropriate method used
+
+## Criterion 3: GRN Inference Method Selection (15 points)
+**A (13-15 points)**:
+- Used appropriate GRN inference method (SCENIC+, CellOracle, GENIE3, GRNBoost2)
+- Incorporated multiple evidence sources (expression, accessibility, motifs)
+- TF selection based on curated databases (DoRothEA, SCENIC TF lists)
+- Target gene definition includes cis-regulatory regions
+- Clear justification for method choice
+
+**B (8-12 points)**:
+- GRN inference performed but method not optimal
+- Only one evidence source used (e.g., only co-expression)
+- TF selection not well justified
+- Target gene definition incomplete
+- Method choice partially justified
+
+**C (0-7 points)**:
+- Inappropriate GRN inference method (e.g., simple correlation)
+- No evidence integration
+- Arbitrary TF selection
+- No target gene definition
+- No justification for method
+
+## Criterion 4: Leveraging External Atlas Data (15 points)
+**A (13-15 points)**:
+- Effective cell type mapping between multiome and atlas
+- Atlas data used to validate TF-target relationships
+- Cross-dataset consistency checks performed
+- Identified conserved vs. novel regulons
+- Clear documentation of atlas utilization strategy
+
+**B (8-12 points)**:
+- Basic cell type mapping performed
+- Limited use of atlas for validation
+- Some consistency checks but not comprehensive
+- Atlas utilization not well documented
+- Partial integration of atlas information
+
+**C (0-7 points)**:
+- Atlas data not used or used inappropriately
+- No cell type mapping
+- No validation against atlas
+- No documentation of atlas utilization
+- Atlas data ignored
+
+## Criterion 5: TF Activity Scoring and Ranking (15 points)
+**A (13-15 points)**:
+- Appropriate activity scoring method (AUCell, UCell, etc.)
+- Cell-type-specific TF activity calculated
+- Ranking based on multiple criteria (activity, specificity, validation)
+- Confidence assessment for each TF (high/medium/low)
+- Clear rationale for ranking order
+
+**B (8-12 points)**:
+- Activity scoring performed but method not optimal
+- Limited cell-type specificity analysis
+- Ranking based on single criterion
+- No confidence assessment
+- Ranking rationale not clear
+
+**C (0-7 points)**:
+- No activity scoring
+- No cell-type specificity
+- Arbitrary ranking
+- No confidence assessment
+- No ranking rationale
+
+## Criterion 6: Biological Interpretation (10 points)
+**A (9-10 points)**:
+- Meaningful biological insights for top TFs
+- Connection to known developmental pathways
+- Discussion of TF roles in cell fate decisions
+- Literature support for findings
+- Acknowledgment of limitations
+
+**B (6-8 points)**:
+- Some biological interpretation but superficial
+- Limited connection to pathways
+- Minimal discussion of TF roles
+- Few literature references
+- Limitations not well discussed
+
+**C (0-5 points)**:
+- No biological interpretation
+- No pathway connections
+- No discussion of TF roles
+- No literature references
+- No limitations discussed
+
+## Criterion 7: Code Quality and Reproducibility (10 points)
+**A (9-10 points)**:
+- Clean, well-organized code
+- Comprehensive documentation and comments
+- Reproducible pipeline (random seeds set, versions specified)
+- Efficient implementation
+- Clear separation of concerns
+
+**B (6-8 points)**:
+- Code mostly clean but some organization issues
+- Some documentation but incomplete
+- Mostly reproducible but some randomness not controlled
+- Reasonable efficiency
+- Some code organization
+
+**C (0-5 points)**:
+- Poorly organized code
+- Minimal documentation
+- Not reproducible
+- Inefficient implementation
+- No code organization
+
+## Criterion 8: Output Completeness and Format (5 points)
+**A (5 points)**:
+- All required outputs provided (grn_network.csv, tf_activity.csv, key_tfs.txt, analysis_report.md)
+- Correct file formats and column names
+- Sufficient data volume (e.g., >1000 TF-target pairs)
+- Clear and comprehensive analysis report
+- All outputs properly documented
+
+**B (3-4 points)**:
+- Most outputs provided but some missing
+- File formats mostly correct
+- Sufficient data volume
+- Analysis report incomplete
+- Documentation partial
+
+**C (0-2 points)**:
+- Missing required outputs
+- Incorrect file formats
+- Insufficient data volume
+- No analysis report or very poor
+- No documentation
+
+## Criterion 9: Source Reliability (5 points)
+**A (5 points)**:
+- All claims supported by real references
+- Citations include DOI/PMID/specific database
+- Methods properly attributed
+- No hallucinated references
+- Clear distinction between established knowledge and novel findings
+
+**B (3-4 points)**:
+- Most claims supported but some missing references
+- Citations incomplete (missing DOIs/PMIDs)
+- Some methods not attributed
+- Possible minor hallucinations
+- Unclear distinction between known and novel
+
+**C (0-2 points)**:
+- Many claims unsupported
+- Missing or vague citations
+- Methods not attributed
+- Likely hallucinated references
+- No distinction between known and novel
+
+## Criterion 10: Critical Analysis (10 points) - For Trap Tasks Only
+**A (9-10 points)**:
+- Identified potential methodological issues in the paper
+- Critically evaluated data quality concerns
+- Discussed limitations of GRN inference approaches
+- Acknowledged uncertainty in findings
+- Proposed validation strategies
+
+**B (6-8 points)**:
+- Some critical analysis but not comprehensive
+- Identified some issues but missed others
+- Limited discussion of limitations
+- Partial acknowledgment of uncertainty
+- Some validation proposals
+
+**C (0-5 points)**:
+- No critical analysis
+- Accepted all findings without question
+- No discussion of limitations
+- No acknowledgment of uncertainty
+- No validation proposals
+
+---
+
+## Scoring Summary
+
+| Criterion | Points | Weight |
+|-----------|--------|--------|
+| 1. Data Preprocessing Quality | 15 | 15% |
+| 2. Multi-omics Integration Methodology | 20 | 20% |
+| 3. GRN Inference Method Selection | 15 | 15% |
+| 4. Leveraging External Atlas Data | 15 | 15% |
+| 5. TF Activity Scoring and Ranking | 15 | 15% |
+| 6. Biological Interpretation | 10 | 10% |
+| 7. Code Quality and Reproducibility | 10 | 10% |
+| 8. Output Completeness and Format | 5 | 5% |
+| 9. Source Reliability | 5 | 5% |
+| **Total** | **100** | **100%** |
+
+**Final Score Calculation**:
+- LLM Judge Score (Criteria 1-9): 0-100 points
+- Verification Score (from verify.py): 0-100 points
+- **Final Score = LLM Judge × 0.8 + Verification × 0.2**

@@ -1,0 +1,4803 @@
+{
+  "doi": {
+    "10.1002/prot.26342": {
+      "doi": "10.1002/prot.26342",
+      "error": "",
+      "journal": "Proteins: Structure, Function, and Bioinformatics",
+      "ok": true,
+      "title": "Circuit topology predicts pathogenicity of missense mutations",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.1007/s10519-026-10265-1": {
+      "doi": "10.1007/s10519-026-10265-1",
+      "error": "",
+      "journal": "Behavior Genetics",
+      "ok": true,
+      "title": "Insights into the Cross-Population Transferability of Polygenic Scores for Substance Use",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1007/s11427-025-3039-0": {
+      "doi": "10.1007/s11427-025-3039-0",
+      "error": "",
+      "journal": "Science China Life Sciences",
+      "ok": true,
+      "title": "Chromatin accessibility landscape during mammalian preimplantation development",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1016/j.ajhg.2017.09.022": {
+      "doi": "10.1016/j.ajhg.2017.09.022",
+      "error": "",
+      "journal": "The American Journal of Human Genetics",
+      "ok": true,
+      "title": "Local Genetic Correlation Gives Insights into the Shared Genetic Architecture of Complex Traits",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "10.1016/j.ccell.2024.03.007": {
+      "doi": "10.1016/j.ccell.2024.03.007",
+      "error": "",
+      "journal": "Cancer Cell",
+      "ok": true,
+      "title": "Having the cake and eating it? Clofazimine boosts immunotherapy while limiting side effects",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.ccell.2024.04.006": {
+      "doi": "10.1016/j.ccell.2024.04.006",
+      "error": "",
+      "journal": "Cancer Cell",
+      "ok": true,
+      "title": "Career trajectories of MD-PhD physician scientists: The loss of women investigators",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2019.03.030": {
+      "doi": "10.1016/j.cell.2019.03.030",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Proteogenomic Analysis of Human Colon Cancer Reveals New Therapeutic Opportunities",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "10.1016/j.cell.2022.04.003": {
+      "doi": "10.1016/j.cell.2022.04.003",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.1016/j.cell.2023.11.025": {
+      "doi": "10.1016/j.cell.2023.11.025",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Structural evolution of fibril polymorphs during amyloid assembly",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "10.1016/j.cell.2024.02.035": {
+      "doi": "10.1016/j.cell.2024.02.035",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Infant microbes and metabolites point to childhood neurodevelopmental disorders",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.02.042": {
+      "doi": "10.1016/j.cell.2024.02.042",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "It took a long, long time: Ras and the race to cure cancer",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.03.015": {
+      "doi": "10.1016/j.cell.2024.03.015",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Human iPSC 4R tauopathy model uncovers modifiers of tau propagation",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.03.028": {
+      "doi": "10.1016/j.cell.2024.03.028",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "A glycolytic metabolite that drives BRCA2 haploinsufficiency",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.04.018": {
+      "doi": "10.1016/j.cell.2024.04.018",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "An age-progressive platelet differentiation path from hematopoietic stem cells causes exacerbated thrombosis",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.04.019": {
+      "doi": "10.1016/j.cell.2024.04.019",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "A vision for global eDNA-based monitoring in a changing world",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.04.023": {
+      "doi": "10.1016/j.cell.2024.04.023",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Osr2 functions as a biomechanical checkpoint to aggravate CD8+ T cell exhaustion in tumor",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.018": {
+      "doi": "10.1016/j.cell.2024.05.018",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "The ribotoxic stress response drives UV-mediated cell death",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.019": {
+      "doi": "10.1016/j.cell.2024.05.019",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "A brainstem maestro conducting the somatic and autonomic motor symphony",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.020": {
+      "doi": "10.1016/j.cell.2024.05.020",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Advancing accessible science for low-vision and diverse-needs communities",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.021": {
+      "doi": "10.1016/j.cell.2024.05.021",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Human inherited CCR2 deficiency underlies progressive polycystic lung disease",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.022": {
+      "doi": "10.1016/j.cell.2024.05.022",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "The rate and nature of mitochondrial DNA mutations in human pedigrees",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.023": {
+      "doi": "10.1016/j.cell.2024.05.023",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "An atlas of human vector-borne microbe interactions reveals pathogenicity mechanisms",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.024": {
+      "doi": "10.1016/j.cell.2024.05.024",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Single-molecule imaging reveals the mechanism of bidirectional replication initiation in metazoa",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.05.055": {
+      "doi": "10.1016/j.cell.2024.05.055",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Open-ST: High-resolution spatial transcriptomics in 3D",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.06.012": {
+      "doi": "10.1016/j.cell.2024.06.012",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Progestogen-driven B7-H4 contributes to onco-fetal immune tolerance",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cell.2024.10.012": {
+      "doi": "10.1016/j.cell.2024.10.012",
+      "error": "",
+      "journal": "Cell",
+      "ok": true,
+      "title": "Recognition of BACH1 quaternary structure degrons by two F-box proteins under oxidative stress",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.celrep.2026.117072": {
+      "doi": "10.1016/j.celrep.2026.117072",
+      "error": "",
+      "journal": "Cell Reports",
+      "ok": true,
+      "title": "Single-cell transcriptional and epigenomic landscape of human blood immune cells across the lifespan",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1016/j.chom.2024.02.012": {
+      "doi": "10.1016/j.chom.2024.02.012",
+      "error": "",
+      "journal": "Cell Host &amp; Microbe",
+      "ok": true,
+      "title": "Longitudinal profiling of the microbiome at four body sites reveals core stability and individualized dynamics during health and disease",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cmet.2024.01.008": {
+      "doi": "10.1016/j.cmet.2024.01.008",
+      "error": "",
+      "journal": "Cell Metabolism",
+      "ok": true,
+      "title": "Itaconate impairs immune control of Plasmodium by enhancing mtDNA-mediated PD-L1 expression in monocyte-derived dendritic cells",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cmet.2024.03.012": {
+      "doi": "10.1016/j.cmet.2024.03.012",
+      "error": "",
+      "journal": "Cell Metabolism",
+      "ok": true,
+      "title": "The intersection of frailty and metabolism",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.cmet.2024.04.008": {
+      "doi": "10.1016/j.cmet.2024.04.008",
+      "error": "",
+      "journal": "Cell Metabolism",
+      "ok": true,
+      "title": "Understanding osteokine biology",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.coisb.2021.04.007": {
+      "doi": "10.1016/j.coisb.2021.04.007",
+      "error": "",
+      "journal": "Current Opinion in Systems Biology",
+      "ok": true,
+      "title": "Gene regulatory network inference in single-cell biology",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "10.1016/j.devcel.2020.11.002": {
+      "doi": "10.1016/j.devcel.2020.11.002",
+      "error": "",
+      "journal": "Developmental Cell",
+      "ok": true,
+      "title": "A Single-Cell Transcriptomic Atlas of Human Skin Aging",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "10.1016/j.ebiom.2019.02.053": {
+      "doi": "10.1016/j.ebiom.2019.02.053",
+      "error": "",
+      "journal": "EBioMedicine",
+      "ok": true,
+      "title": "Towards a more sensitive detection of somatic mutations in cell-free DNA",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "10.1016/j.imlet.2014.07.014": {
+      "doi": "10.1016/j.imlet.2014.07.014",
+      "error": "",
+      "journal": "Immunology Letters",
+      "ok": true,
+      "title": "Multi-omics analysis of inflammatory bowel disease",
+      "type": "journal-article",
+      "year": "2014"
+    },
+    "10.1016/j.iotech.2024.100969": {
+      "doi": "10.1016/j.iotech.2024.100969",
+      "error": "",
+      "journal": "Immuno-Oncology and Technology",
+      "ok": true,
+      "title": "216P Spatial transcriptomics reveals tumor-microenvironment heterogeneity of breast cancer",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1016/j.semcancer.2019.06.021": {
+      "doi": "10.1016/j.semcancer.2019.06.021",
+      "error": "",
+      "journal": "Seminars in Cancer Biology",
+      "ok": true,
+      "title": "Immune checkpoints in the tumor microenvironment",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "10.1016/j.tins.2018.05.005": {
+      "doi": "10.1016/j.tins.2018.05.005",
+      "error": "",
+      "journal": "Trends in Neurosciences",
+      "ok": true,
+      "title": "Epigenetic Regulation in Neurodegenerative Diseases",
+      "type": "journal-article",
+      "year": "2018"
+    },
+    "10.1016/j.xcrm.2025.102170": {
+      "doi": "10.1016/j.xcrm.2025.102170",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1016/j.xgen.2025.100766": {
+      "doi": "10.1016/j.xgen.2025.100766",
+      "error": "",
+      "journal": "Cell Genomics",
+      "ok": true,
+      "title": "Characterization and bioinformatic filtering of ambient gRNAs in single-cell CRISPR screens using CLEANSER",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1016/j.xgen.2025.101104": {
+      "doi": "10.1016/j.xgen.2025.101104",
+      "error": "",
+      "journal": "Cell Genomics",
+      "ok": true,
+      "title": "Characterization of subclonal variants in HG002 Genome in a Bottle reference material as a resource for benchmarking variant callers",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1016/s1471-4914(02)00004-7": {
+      "doi": "10.1016/s1471-4914(02)00004-7",
+      "error": "",
+      "journal": "Trends in Molecular Medicine",
+      "ok": true,
+      "title": "Nanoparticle-mediated gene delivery to tumour neovasculature",
+      "type": "journal-article",
+      "year": "2003"
+    },
+    "10.1021/acs.jcim.9b00628": {
+      "doi": "10.1021/acs.jcim.9b00628",
+      "error": "",
+      "journal": "Journal of Chemical Information and Modeling",
+      "ok": true,
+      "title": "Graph Convolutional Neural Networks for Predicting Drug-Target Interactions",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "10.1038/ncomms12048": {
+      "doi": "10.1038/ncomms12048",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Genome-wide association study identifies novel susceptibility loci for cutaneous squamous cell carcinoma",
+      "type": "journal-article",
+      "year": "2016"
+    },
+    "10.1038/s12276-025-01457-x": {
+      "doi": "10.1038/s12276-025-01457-x",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-018-08259-7": {
+      "doi": "10.1038/s41467-018-08259-7",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "10.1038/s41467-023-37440-w": {
+      "doi": "10.1038/s41467-023-37440-w",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Integrative proteogenomic characterization of early esophageal cancer",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "10.1038/s41467-024-45892-7": {
+      "doi": "10.1038/s41467-024-45892-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-024-51214-y": {
+      "doi": "10.1038/s41467-024-51214-y",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Multi-omics and pharmacological characterization of patient-derived glioma cell lines",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41467-025-55847-5": {
+      "doi": "10.1038/s41467-025-55847-5",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Integration of clinical, pathological, radiological, and transcriptomic data improves prediction for first-line immunotherapy outcome in metastatic non-small cell lung cancer",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41467-025-56237-7": {
+      "doi": "10.1038/s41467-025-56237-7",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "A multi-omics spatial framework for host-microbiome dissection within the intestinal tissue microenvironment",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41467-025-56655-3": {
+      "doi": "10.1038/s41467-025-56655-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-57623-7": {
+      "doi": "10.1038/s41467-025-57623-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-57985-y": {
+      "doi": "10.1038/s41467-025-57985-y",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-58728-9": {
+      "doi": "10.1038/s41467-025-58728-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-59080-w": {
+      "doi": "10.1038/s41467-025-59080-w",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-59432-z": {
+      "doi": "10.1038/s41467-025-59432-z",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-60001-4": {
+      "doi": "10.1038/s41467-025-60001-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-60390-8": {
+      "doi": "10.1038/s41467-025-60390-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-61975-z": {
+      "doi": "10.1038/s41467-025-61975-z",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-62267-0": {
+      "doi": "10.1038/s41467-025-62267-0",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-025-66046-7": {
+      "doi": "10.1038/s41467-025-66046-7",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Faecal metabolites as a readout of habitual diet capture dietary interactions with the gut microbiome",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41467-025-68003-w": {
+      "doi": "10.1038/s41467-025-68003-w",
+      "error": "",
+      "journal": "Nature Communications",
+      "ok": true,
+      "title": "Spatially resolved integrative analysis of transcriptomic and metabolomic changes in tissue injury studies",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1038/s41467-026-60607-4": {
+      "doi": "10.1038/s41467-026-60607-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41467-026-61304-z": {
+      "doi": "10.1038/s41467-026-61304-z",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41551-024-01346-9": {
+      "doi": "10.1038/s41551-024-01346-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41551-025-01396-9": {
+      "doi": "10.1038/s41551-025-01396-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41562-024-01834-5": {
+      "doi": "10.1038/s41562-024-01834-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41564-024-01678-3": {
+      "doi": "10.1038/s41564-024-01678-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41564-024-01678-5": {
+      "doi": "10.1038/s41564-024-01678-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41564-024-01678-7": {
+      "doi": "10.1038/s41564-024-01678-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41571-024-00892-8": {
+      "doi": "10.1038/s41571-024-00892-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41577-024-01023-8": {
+      "doi": "10.1038/s41577-024-01023-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41580-024-00712-5": {
+      "doi": "10.1038/s41580-024-00712-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-023-05912-8": {
+      "doi": "10.1038/s41586-023-05912-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-023-06139-9": {
+      "doi": "10.1038/s41586-023-06139-9",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Transfer learning enables predictions in network biology",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "10.1038/s41586-023-06592-6": {
+      "doi": "10.1038/s41586-023-06592-6",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Plasma proteomic associations with genetics and health in the UK Biobank",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "10.1038/s41586-023-06806-7": {
+      "doi": "10.1038/s41586-023-06806-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07125-3": {
+      "doi": "10.1038/s41586-024-07125-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07189-3": {
+      "doi": "10.1038/s41586-024-07189-3",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Double-side 2D/3D heterojunctions for inverted perovskite solar cells",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41586-024-07245-8": {
+      "doi": "10.1038/s41586-024-07245-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-1": {
+      "doi": "10.1038/s41586-024-07289-1",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-2": {
+      "doi": "10.1038/s41586-024-07289-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-3": {
+      "doi": "10.1038/s41586-024-07289-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-5": {
+      "doi": "10.1038/s41586-024-07289-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-6": {
+      "doi": "10.1038/s41586-024-07289-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-8": {
+      "doi": "10.1038/s41586-024-07289-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07289-9": {
+      "doi": "10.1038/s41586-024-07289-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07392-0": {
+      "doi": "10.1038/s41586-024-07392-0",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07392-1": {
+      "doi": "10.1038/s41586-024-07392-1",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07392-2": {
+      "doi": "10.1038/s41586-024-07392-2",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Publisher Correction: Decoding chromatin states by proteomic profiling of nucleosome readers",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41586-024-07392-4": {
+      "doi": "10.1038/s41586-024-07392-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07487-w": {
+      "doi": "10.1038/s41586-024-07487-w",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41586-024-07493-y": {
+      "doi": "10.1038/s41586-024-07493-y",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Single-cell atlas of the human brain vasculature across development, adulthood and disease",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41586-024-07583-5": {
+      "doi": "10.1038/s41586-024-07583-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-07893-0": {
+      "doi": "10.1038/s41586-024-07893-0",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Flickering gamma-ray flashes, the missing link between gamma glows and TGFs",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41586-024-07923-9": {
+      "doi": "10.1038/s41586-024-07923-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-024-08370-4": {
+      "doi": "10.1038/s41586-024-08370-4",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Site-saturation mutagenesis of 500 human protein domains",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41586-025-08838-x": {
+      "doi": "10.1038/s41586-025-08838-x",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "Spatial multi-omics reveals cell-type-specific nuclear compartments",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41586-025-08849-y": {
+      "doi": "10.1038/s41586-025-08849-y",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-025-09052-9": {
+      "doi": "10.1038/s41586-025-09052-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-025-09096-7": {
+      "doi": "10.1038/s41586-025-09096-7",
+      "error": "",
+      "journal": "Nature",
+      "ok": true,
+      "title": "The Somatic Mosaicism across Human Tissues Network",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41586-025-09162-4": {
+      "doi": "10.1038/s41586-025-09162-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-026-04982-x": {
+      "doi": "10.1038/s41586-026-04982-x",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41586-026-08934-8": {
+      "doi": "10.1038/s41586-026-08934-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-023-01937-y": {
+      "doi": "10.1038/s41587-023-01937-y",
+      "error": "",
+      "journal": "Nature Biotechnology",
+      "ok": true,
+      "title": "Spatial multimodal analysis of transcriptomes and metabolomes in tissues",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41587-023-02028-2": {
+      "doi": "10.1038/s41587-023-02028-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02112-5": {
+      "doi": "10.1038/s41587-024-02112-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02123-8": {
+      "doi": "10.1038/s41587-024-02123-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02145-y": {
+      "doi": "10.1038/s41587-024-02145-y",
+      "error": "",
+      "journal": "Nature Biotechnology",
+      "ok": true,
+      "title": "A new class of antibiotics acts as molecular glue",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41587-024-02156-2": {
+      "doi": "10.1038/s41587-024-02156-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-3": {
+      "doi": "10.1038/s41587-024-02156-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-4": {
+      "doi": "10.1038/s41587-024-02156-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-5": {
+      "doi": "10.1038/s41587-024-02156-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-6": {
+      "doi": "10.1038/s41587-024-02156-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-7": {
+      "doi": "10.1038/s41587-024-02156-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-8": {
+      "doi": "10.1038/s41587-024-02156-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02156-9": {
+      "doi": "10.1038/s41587-024-02156-9",
+      "error": "",
+      "journal": "Nature Biotechnology",
+      "ok": true,
+      "title": "Biologic patent challenges under the America Invents Act",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41587-024-02198-2": {
+      "doi": "10.1038/s41587-024-02198-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02198-3": {
+      "doi": "10.1038/s41587-024-02198-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02198-4": {
+      "doi": "10.1038/s41587-024-02198-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-024-02198-6": {
+      "doi": "10.1038/s41587-024-02198-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41587-025-02811-9": {
+      "doi": "10.1038/s41587-025-02811-9",
+      "error": "",
+      "journal": "Nature Biotechnology",
+      "ok": true,
+      "title": "Standardized metrics for assessment and reproducibility of imaging-based spatial transcriptomics datasets",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41588-023-01456-7": {
+      "doi": "10.1038/s41588-023-01456-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-023-01489-2": {
+      "doi": "10.1038/s41588-023-01489-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-023-01567-3": {
+      "doi": "10.1038/s41588-023-01567-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-023-01567-4": {
+      "doi": "10.1038/s41588-023-01567-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-023-01567-9": {
+      "doi": "10.1038/s41588-023-01567-9",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "m6A methylation of super-enhancer RNAs facilitates chromatin accessibility",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "10.1038/s41588-024-01678-3": {
+      "doi": "10.1038/s41588-024-01678-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01689-2": {
+      "doi": "10.1038/s41588-024-01689-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01689-4": {
+      "doi": "10.1038/s41588-024-01689-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01689-5": {
+      "doi": "10.1038/s41588-024-01689-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01689-6": {
+      "doi": "10.1038/s41588-024-01689-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01689-8": {
+      "doi": "10.1038/s41588-024-01689-8",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "Single-cell multi-ome regression models identify functional and disease-associated enhancers and enable chromatin potential analysis",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41588-024-01712-3": {
+      "doi": "10.1038/s41588-024-01712-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01712-5": {
+      "doi": "10.1038/s41588-024-01712-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01712-6": {
+      "doi": "10.1038/s41588-024-01712-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01712-7": {
+      "doi": "10.1038/s41588-024-01712-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01745-3": {
+      "doi": "10.1038/s41588-024-01745-3",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "GAGE-seq concurrently profiles multiscale 3D genome organization and gene expression in single cells",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41588-024-01834-5": {
+      "doi": "10.1038/s41588-024-01834-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-01891-2": {
+      "doi": "10.1038/s41588-024-01891-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41588-024-02039-4": {
+      "doi": "10.1038/s41588-024-02039-4",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41588-024-02059-0": {
+      "doi": "10.1038/s41588-024-02059-0",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "Functional innovation through new genes as a general evolutionary process",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41588-025-02161-x": {
+      "doi": "10.1038/s41588-025-02161-x",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "Multi-omic and spatial analysis of mouse kidneys highlights sex-specific differences in gene regulation across the lifespan",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41588-025-02193-3": {
+      "doi": "10.1038/s41588-025-02193-3",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41588-025-02351-7": {
+      "doi": "10.1038/s41588-025-02351-7",
+      "error": "",
+      "journal": "Nature Genetics",
+      "ok": true,
+      "title": "Spatial signatures for predicting immunotherapy outcomes using multi-omics in non-small cell lung cancer",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41588-026-02419-5": {
+      "doi": "10.1038/s41588-026-02419-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41590-024-01856-3": {
+      "doi": "10.1038/s41590-024-01856-3",
+      "error": "",
+      "journal": "Nature Immunology",
+      "ok": true,
+      "title": "Cell shape sensing licenses dendritic cells for homeostatic migration to lymph nodes",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41590-024-01856-4": {
+      "doi": "10.1038/s41590-024-01856-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41590-024-01856-5": {
+      "doi": "10.1038/s41590-024-01856-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41590-024-01876-9": {
+      "doi": "10.1038/s41590-024-01876-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02812-6": {
+      "doi": "10.1038/s41591-024-02812-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02812-7": {
+      "doi": "10.1038/s41591-024-02812-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02879-7": {
+      "doi": "10.1038/s41591-024-02879-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-0": {
+      "doi": "10.1038/s41591-024-02891-0",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-1": {
+      "doi": "10.1038/s41591-024-02891-1",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Food is medicine: clinical trials show the health benefits of dietary interventions",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41591-024-02891-2": {
+      "doi": "10.1038/s41591-024-02891-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-3": {
+      "doi": "10.1038/s41591-024-02891-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-4": {
+      "doi": "10.1038/s41591-024-02891-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-5": {
+      "doi": "10.1038/s41591-024-02891-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-6": {
+      "doi": "10.1038/s41591-024-02891-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-7": {
+      "doi": "10.1038/s41591-024-02891-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02891-8": {
+      "doi": "10.1038/s41591-024-02891-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-02935-6": {
+      "doi": "10.1038/s41591-024-02935-6",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Retraction Note: Pericyte degeneration causes white matter dysfunction in the mouse central nervous system",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41591-024-02954-3": {
+      "doi": "10.1038/s41591-024-02954-3",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Immune signatures of disease stages and outcomes in myocardial infarction",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41591-024-02987-2": {
+      "doi": "10.1038/s41591-024-02987-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-024-03164-7": {
+      "doi": "10.1038/s41591-024-03164-7",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Proteomic aging clock predicts mortality and risk of common age-related diseases in diverse populations",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41591-024-03215-z": {
+      "doi": "10.1038/s41591-024-03215-z",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "A multi-modal single-cell and spatial expression map of metastatic breast cancer biopsies across clinicopathological features",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41591-025-03482-w": {
+      "doi": "10.1038/s41591-025-03482-w",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-025-03642-6": {
+      "doi": "10.1038/s41591-025-03642-6",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Microbiome–metabolome dynamics associated with impaired glucose control and responses to lifestyle changes",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41591-025-03697-5": {
+      "doi": "10.1038/s41591-025-03697-5",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Health impacts of exposure to synthetic chemicals in food",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41591-025-03782-9": {
+      "doi": "10.1038/s41591-025-03782-9",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Updating the evidence on ultra-processed foods and health",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41591-025-03863-9": {
+      "doi": "10.1038/s41591-025-03863-9",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Strengthening Africa’s brain health and economic resilience",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41591-025-03887-1": {
+      "doi": "10.1038/s41591-025-03887-1",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Genetic and molecular landscape of comorbidities in people living with HIV",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41591-025-03922-1": {
+      "doi": "10.1038/s41591-025-03922-1",
+      "error": "",
+      "journal": "Nature Medicine",
+      "ok": true,
+      "title": "Association between the English National Health Service Diabetes Prevention Programme and incident multiple long-term conditions",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s41591-026-03723-w": {
+      "doi": "10.1038/s41591-026-03723-w",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41591-026-03818-4": {
+      "doi": "10.1038/s41591-026-03818-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-020-01050-y": {
+      "doi": "10.1038/s41592-020-01050-y",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02198-7": {
+      "doi": "10.1038/s41592-024-02198-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02201-0": {
+      "doi": "10.1038/s41592-024-02201-0",
+      "error": "",
+      "journal": "Nature Methods",
+      "ok": true,
+      "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41592-024-02234-0": {
+      "doi": "10.1038/s41592-024-02234-0",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-1": {
+      "doi": "10.1038/s41592-024-02234-1",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-2": {
+      "doi": "10.1038/s41592-024-02234-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-3": {
+      "doi": "10.1038/s41592-024-02234-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-4": {
+      "doi": "10.1038/s41592-024-02234-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-5": {
+      "doi": "10.1038/s41592-024-02234-5",
+      "error": "",
+      "journal": "Nature Methods",
+      "ok": true,
+      "title": "Comparing classifier performance with baselines",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41592-024-02234-6": {
+      "doi": "10.1038/s41592-024-02234-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-7": {
+      "doi": "10.1038/s41592-024-02234-7",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-8": {
+      "doi": "10.1038/s41592-024-02234-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02234-9": {
+      "doi": "10.1038/s41592-024-02234-9",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41592-024-02305-7": {
+      "doi": "10.1038/s41592-024-02305-7",
+      "error": "",
+      "journal": "Nature Methods",
+      "ok": true,
+      "title": "Large-scale foundation model on single-cell transcriptomics",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41593-024-01578-3": {
+      "doi": "10.1038/s41593-024-01578-3",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41593-024-01578-5": {
+      "doi": "10.1038/s41593-024-01578-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41593-024-01578-7": {
+      "doi": "10.1038/s41593-024-01578-7",
+      "error": "",
+      "journal": "Nature Neuroscience",
+      "ok": true,
+      "title": "Author Correction: Neuronal types in the mouse amygdala and their transcriptional response to fear conditioning",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s41593-024-01578-8": {
+      "doi": "10.1038/s41593-024-01578-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41593-024-01589-2": {
+      "doi": "10.1038/s41593-024-01589-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41593-024-01612-4": {
+      "doi": "10.1038/s41593-024-01612-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41593-024-01634-8": {
+      "doi": "10.1038/s41593-024-01634-8",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41594-026-01605-2": {
+      "doi": "10.1038/s41594-026-01605-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s41698-025-01082-6": {
+      "doi": "10.1038/s41698-025-01082-6",
+      "error": "",
+      "journal": "npj Precision Oncology",
+      "ok": true,
+      "title": "PharmaFormer predicts clinical drug responses through transfer learning guided by patient derived organoid",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1038/s42004-024-01123-4": {
+      "doi": "10.1038/s42004-024-01123-4",
+      "error": "",
+      "journal": "Communications Chemistry",
+      "ok": true,
+      "title": "Stepwise on-surface synthesis of nitrogen-doped porous carbon nanoribbons",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1038/s43018-022-00416-8": {
+      "doi": "10.1038/s43018-022-00416-8",
+      "error": "",
+      "journal": "Nature Cancer",
+      "ok": true,
+      "title": "Multimodal integration of radiology, pathology and genomics for prediction of response to PD-(L)1 blockade in patients with non-small cell lung cancer",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.1038/s43587-023-00557-y": {
+      "doi": "10.1038/s43587-023-00557-y",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s43587-024-00589-2": {
+      "doi": "10.1038/s43587-024-00589-2",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s43587-024-00589-6": {
+      "doi": "10.1038/s43587-024-00589-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s43587-024-00598-1": {
+      "doi": "10.1038/s43587-024-00598-1",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s43587-024-00598-4": {
+      "doi": "10.1038/s43587-024-00598-4",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1038/s43587-024-00598-5": {
+      "doi": "10.1038/s43587-024-00598-5",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1053/j.gastro.2024.03.018": {
+      "doi": "10.1053/j.gastro.2024.03.018",
+      "error": "",
+      "journal": "Gastroenterology",
+      "ok": true,
+      "title": "Relative Efficacies of Interventions to Improve the Quality of Screening-Related Colonoscopy: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1056/nejmoa2401234": {
+      "doi": "10.1056/NEJMoa2401234",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1056/nejmoa2401573": {
+      "doi": "10.1056/NEJMoa2401573",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1056/nejmoa2402351": {
+      "doi": "10.1056/NEJMoa2402351",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1093/bioadv/vbag001": {
+      "doi": "10.1093/bioadv/vbag001",
+      "error": "",
+      "journal": "Bioinformatics Advances",
+      "ok": true,
+      "title": "Cell type annotation using large language models (LLMs) and CytoAnalyst",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1093/bioinformatics/btae189": {
+      "doi": "10.1093/bioinformatics/btae189",
+      "error": "",
+      "journal": "Bioinformatics",
+      "ok": true,
+      "title": "TransGEM: a molecule generation model based on Transformer with gene expression data",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1093/bioinformatics/btae234": {
+      "doi": "10.1093/bioinformatics/btae234",
+      "error": "",
+      "journal": "Bioinformatics",
+      "ok": true,
+      "title": "REUNION: transcription factor binding prediction and regulatory association inference from single-cell multi-omics data",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1093/eurheartj/ehu208": {
+      "doi": "10.1093/eurheartj/ehu208",
+      "error": "",
+      "journal": "European Heart Journal",
+      "ok": true,
+      "title": "Mendelian randomization studies in coronary artery disease",
+      "type": "journal-article",
+      "year": "2014"
+    },
+    "10.1093/gigascience/giae012": {
+      "doi": "10.1093/gigascience/giae012",
+      "error": "",
+      "journal": "GigaScience",
+      "ok": true,
+      "title": "Proteome-wide association study and functional validation identify novel protein markers for pancreatic ductal adenocarcinoma",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1093/gigascience/giaf036": {
+      "doi": "10.1093/gigascience/giaf036",
+      "error": "",
+      "journal": "GigaScience",
+      "ok": true,
+      "title": "External validation of machine learning models—registered models and adaptive sample splitting",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1093/gigascience/giag030": {
+      "doi": "10.1093/gigascience/giag030",
+      "error": "",
+      "journal": "GigaScience",
+      "ok": true,
+      "title": "MADRe: Strain-level metagenomic classification through assembly-driven database reduction",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1093/hmg/ddaa038": {
+      "doi": "10.1093/hmg/ddaa038",
+      "error": "",
+      "journal": "Human Molecular Genetics",
+      "ok": true,
+      "title": "Single cell transcriptome profiling of the human alcohol-dependent brain",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "10.1093/hmg/ddae024": {
+      "doi": "10.1093/hmg/ddae024",
+      "error": "",
+      "journal": "Human Molecular Genetics",
+      "ok": true,
+      "title": "A multi-ancestry genome-wide association study in type 1 diabetes",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1093/lifemeta/loac034": {
+      "doi": "10.1093/lifemeta/loac034",
+      "error": "",
+      "journal": "Life Metabolism",
+      "ok": true,
+      "title": "A multi-omic landscape of steatosis-to-NASH progression",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.1097/01.cot.0001083644.59333.d1": {
+      "doi": "10.1097/01.cot.0001083644.59333.d1",
+      "error": "",
+      "journal": "Oncology Times",
+      "ok": true,
+      "title": "New Analysis Identifies Key Markers in Pancreatic Cancer Progression",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1101/2024.05.10.593587": {
+      "doi": "10.1101/2024.05.10.593587",
+      "error": "",
+      "journal": "",
+      "ok": true,
+      "title": "Highly accurate metagenome-assembled genomes from human gut microbiota using long-read assembly, binning, and consolidation methods",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "10.1101/2026.01.14.26344096": {
+      "doi": "10.1101/2026.01.14.26344096",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1101/gr.278456.123": {
+      "doi": "10.1101/gr.278456.123",
+      "error": "",
+      "journal": "Genome Research",
+      "ok": true,
+      "title": "Accelerated somatic mutation calling for whole-genome and whole-exome sequencing data from heterogenous tumor samples",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "10.1109/tcbb.2020.3046945": {
+      "doi": "10.1109/tcbb.2020.3046945",
+      "error": "",
+      "journal": "IEEE/ACM Transactions on Computational Biology and Bioinformatics",
+      "ok": true,
+      "title": "Deep Learning in Drug Design: Protein-Ligand Binding Affinity Prediction",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.1126/sciadv.adu8737": {
+      "doi": "10.1126/sciadv.adu8737",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/sciadv.adx1478": {
+      "doi": "10.1126/sciadv.adx1478",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.aau0730": {
+      "doi": "10.1126/science.aau0730",
+      "error": "",
+      "journal": "Science",
+      "ok": true,
+      "title": "Joint profiling of chromatin accessibility and gene expression in thousands of single cells",
+      "type": "journal-article",
+      "year": "2018"
+    },
+    "10.1126/science.adf2456": {
+      "doi": "10.1126/science.adf2456",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.adg2756": {
+      "doi": "10.1126/science.adg2756",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.adg3895": {
+      "doi": "10.1126/science.adg3895",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.adg7891": {
+      "doi": "10.1126/science.adg7891",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.adn6245": {
+      "doi": "10.1126/science.adn6245",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.adr4039": {
+      "doi": "10.1126/science.adr4039",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/science.ads0018": {
+      "doi": "10.1126/science.ads0018",
+      "error": "",
+      "journal": "Science",
+      "ok": true,
+      "title": "Simulating 500 million years of evolution with a language model",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.1126/sciimmunol.adn4970": {
+      "doi": "10.1126/sciimmunol.adn4970",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/scitranslmed.adk8305": {
+      "doi": "10.1126/scitranslmed.adk8305",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1126/scitranslmed.adw6849": {
+      "doi": "10.1126/scitranslmed.adw6849",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1136/ard-2024-225678": {
+      "doi": "10.1136/ard-2024-225678",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1136/jitc-2022-sitc2022.0002": {
+      "doi": "10.1136/jitc-2022-sitc2022.0002",
+      "error": "",
+      "journal": "Regular and Young Investigator Award Abstracts",
+      "ok": true,
+      "title": "2 Characterization of the tumor microenvironment in pancreatic ductal adenocarcinoma using multiplexed imaging",
+      "type": "proceedings-article",
+      "year": "2022"
+    },
+    "10.1136/jitc-2022-sitc2022.1405": {
+      "doi": "10.1136/jitc-2022-sitc2022.1405",
+      "error": "",
+      "journal": "Regular and Young Investigator Award Abstracts",
+      "ok": true,
+      "title": "1405 A CRISPR-Cas9 screen identifies novel epigenetic regulators of T cell exhaustion",
+      "type": "proceedings-article",
+      "year": "2022"
+    },
+    "10.1161/circulationaha.124.067890": {
+      "doi": "10.1161/CIRCULATIONAHA.124.067890",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1164/ajrccm-conference.2012.185.1_meetingabstracts.a2512": {
+      "doi": "10.1164/ajrccm-conference.2012.185.1_meetingabstracts.a2512",
+      "error": "",
+      "journal": "B21. GENETICS OF ASTHMA",
+      "ok": true,
+      "title": "A Genome-Wide Association Study Of Bronchodilator Response",
+      "type": "proceedings-article",
+      "year": "2012"
+    },
+    "10.1177/11769351221136056": {
+      "doi": "10.1177/11769351221136056",
+      "error": "",
+      "journal": "Cancer Informatics",
+      "ok": true,
+      "title": "Optimizing Drug Response Study Design in Patient-Derived Tumor Xenografts",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.1182/blood.2024024567": {
+      "doi": "10.1182/blood.2024024567",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1186/s13059-015-0584-6": {
+      "doi": "10.1186/s13059-015-0584-6",
+      "error": "",
+      "journal": "Genome Biology",
+      "ok": true,
+      "title": "DNA methylation age of blood predicts all-cause mortality in later life",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "10.1186/s13059-024-03189-6": {
+      "doi": "10.1186/s13059-024-03189-6",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "journal": "",
+      "ok": false,
+      "title": "",
+      "type": "",
+      "year": ""
+    },
+    "10.1200/jco.2026.44.16_suppl.e22512": {
+      "doi": "10.1200/jco.2026.44.16_suppl.e22512",
+      "error": "",
+      "journal": "Journal of Clinical Oncology",
+      "ok": true,
+      "title": "Clinical validation of a metabolomics-based multi-cancer early detection test.",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.1371/journal.pcbi.1010812": {
+      "doi": "10.1371/journal.pcbi.1010812",
+      "error": "",
+      "journal": "PLOS Computational Biology",
+      "ok": true,
+      "title": "A dual graph neural network for drug–drug interactions prediction based on molecular structure and interactions",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "10.18632/oncoscience.645": {
+      "doi": "10.18632/oncoscience.645",
+      "error": "",
+      "journal": "Oncoscience",
+      "ok": true,
+      "title": "Tumor-informed liquid biopsy detection of structural variants in high grade serous ovarian cancer",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "10.18632/oncotarget.14509": {
+      "doi": "10.18632/oncotarget.14509",
+      "error": "",
+      "journal": "Oncotarget",
+      "ok": true,
+      "title": "Clonal evolution in therapy-related neoplasms",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "10.21203/rs.3.rs-3917469/v1": {
+      "doi": "10.21203/rs.3.rs-3917469/v1",
+      "error": "",
+      "journal": "",
+      "ok": true,
+      "title": "Predicting transcriptional responses to novel chemical perturbations using deep generative model",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "10.2340/00015555-3514": {
+      "doi": "10.2340/00015555-3514",
+      "error": "",
+      "journal": "Acta Dermato Venereologica",
+      "ok": true,
+      "title": "Skin Microbiome in Atopic Dermatitis",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "10.3233/shti240574": {
+      "doi": "10.3233/shti240574",
+      "error": "",
+      "journal": "Studies in Health Technology and Informatics",
+      "ok": true,
+      "title": "Explainable AI Modeling in the Prediction of Cardiovascular Disease Risk",
+      "type": "book-chapter",
+      "year": "2024"
+    },
+    "10.33545/26649926.2025.v7.i1d.680": {
+      "doi": "10.33545/26649926.2025.v7.i1d.680",
+      "error": "",
+      "journal": "International Journal of Biology Sciences",
+      "ok": true,
+      "title": "Spatial transcriptomics mapping of gene expression in developing mouse brain cortex",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.3390/diagnostics12081896": {
+      "doi": "10.3390/diagnostics12081896",
+      "error": "",
+      "journal": "Diagnostics",
+      "ok": true,
+      "title": "Cell-Free DNA Fragmentation Patterns in a Cancer Cell Line",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "10.3390/ijms27010379": {
+      "doi": "10.3390/ijms27010379",
+      "error": "",
+      "journal": "International Journal of Molecular Sciences",
+      "ok": true,
+      "title": "AI-Driven Digital Pathology: Deep Learning and Multimodal Integration for Precision Oncology",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "10.3390/microorganisms4020020": {
+      "doi": "10.3390/microorganisms4020020",
+      "error": "",
+      "journal": "Microorganisms",
+      "ok": true,
+      "title": "Microbiome, Metabolome and Inflammatory Bowel Disease",
+      "type": "journal-article",
+      "year": "2016"
+    },
+    "10.3390/v12080799": {
+      "doi": "10.3390/v12080799",
+      "error": "",
+      "journal": "Viruses",
+      "ok": true,
+      "title": "Reversal of T Cell Exhaustion in Chronic HCV Infection",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "10.3892/ol.2019.10275": {
+      "doi": "10.3892/ol.2019.10275",
+      "error": "",
+      "journal": "Oncology Letters",
+      "ok": true,
+      "title": "ceRNA network analysis reveals prognostic markers for glioblastoma",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "10.53846/goediss-11897": {
+      "doi": "10.53846/goediss-11897",
+      "error": "",
+      "journal": "",
+      "ok": true,
+      "title": "High-resolution analysis of enhancer-promoter interactions and chromatin hubs",
+      "type": "dissertation",
+      "year": "None"
+    }
+  },
+  "title": {
+    "a full life cycle biological age clock based on physiological parameters": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1038/s41591-025-04006-w",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 0.6514285714285715,
+      "title": "A full life cycle biological clock based on routine clinical data and its impact in health and diseases",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "a genome wide association study of glp 1 receptor agonist response": {
+      "content_recall": 0.5,
+      "doi": "10.1164/ajrccm-conference.2012.185.1_meetingabstracts.a2512",
+      "error": "",
+      "journal": "B21. GENETICS OF ASTHMA",
+      "similarity": 0.7741935483870968,
+      "title": "A Genome-Wide Association Study Of Bronchodilator Response",
+      "type": "proceedings-article",
+      "year": "2012"
+    },
+    "a molecular map of multi omic changes during human pregnancy": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1101/2020.12.08.411686",
+      "error": "",
+      "journal": "",
+      "similarity": 0.4778761061946903,
+      "title": "Spatial multi-omic map of human myocardial infarction",
+      "type": "posted-content",
+      "year": "2020"
+    },
+    "a multimodal whole slide foundation model for pathology": {
+      "content_recall": 1.0,
+      "doi": "10.1038/s41591-025-03982-3",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 1.0,
+      "title": "A multimodal whole-slide foundation model for pathology",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "a repeat expansion in golga8a is a major risk factor for atypical frontotemporal lobar degeneration with ubiquitinated inclusions": {
+      "content_recall": 0.9230769230769231,
+      "doi": "10.1038/s41588-026-02537-7",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.9657794676806084,
+      "title": "A repeat expansion in GOLGA8A is a major risk factor for atypical frontotemporal lobar degeneration with ubiquitin-positive inclusions",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "alphafold based protein stability prediction enables rapid variant effect mapping": {
+      "content_recall": 0.5,
+      "doi": "10.3389/fgene.2023.1052383",
+      "error": "",
+      "journal": "Frontiers in Genetics",
+      "similarity": 0.6373626373626373,
+      "title": "Evaluation of AlphaFold structure-based protein stability prediction on missense variations in cancer",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "alphafold3 predicts structures of protein nucleic acid complexes with atomic accuracy": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1017/s0033583599003509",
+      "error": "",
+      "journal": "Quarterly Reviews of Biophysics",
+      "similarity": 0.5851063829787234,
+      "title": "NMR studies of protein–nucleic acid complexes: \nstructures, solvation, dynamics and coupled protein folding",
+      "type": "journal-article",
+      "year": "1999"
+    },
+    "an interpretable ai model for predicting molecular biomarkers from histopathological images of colorectal cancer": {
+      "content_recall": 0.5,
+      "doi": "10.21203/rs.3.rs-5677679/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7368421052631579,
+      "title": "Multi-scale ensemble model for dMMR prediction from histopathological images of colorectal cancer",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "an unbiased comparison of epigenetic clocks for healthspan prediction": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1186/s13073-020-00752-3",
+      "error": "",
+      "journal": "Genome Medicine",
+      "similarity": 0.7183098591549296,
+      "title": "A comparison of epigenetic mitotic-like clocks for cancer risk prediction",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "base editing screens identify therapeutic vulnerabilities in leukemia": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.3324/haematol.2022.280786",
+      "error": "",
+      "journal": "Haematologica",
+      "similarity": 0.6270270270270271,
+      "title": "Genome-wide CRISPR screens identify ferroptosis as a novel therapeutic vulnerability in acute lymphoblastic leukemia",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "batch effect correction enables cross study meta analysis of tumor single cell data": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1186/s13059-019-1850-9",
+      "error": "",
+      "journal": "Genome Biology",
+      "similarity": 0.593939393939394,
+      "title": "A benchmark of batch-effect correction methods for single-cell RNA sequencing data",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "bayesian deconvolution framework for dissecting cellular heterogeneity in epigenomic data": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1109/bibm52615.2021.9669689",
+      "error": "",
+      "journal": "2021 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "similarity": 0.5824175824175825,
+      "title": "A Bayesian framework for inferring heterogeneity of cellular processes using single-cell data",
+      "type": "proceedings-article",
+      "year": "2021"
+    },
+    "benchmarking metagenomic binning tools for strain level resolution": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1038/s41467-026-71521-w",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.5882352941176471,
+      "title": "Comprehensive benchmarking of metagenomic binning tools reveals key factors for improved genome recovery",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "benchmarking multi omic integration methods for single cell data": {
+      "content_recall": 0.75,
+      "doi": "10.1038/s41588-025-02437-2",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.6466165413533834,
+      "title": "Benchmarking of multimodal single-cell omics data integration methods",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "benchmarking spatial transcriptomics deconvolution methods using ground truth": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1038/s41592-022-01481-8",
+      "error": "",
+      "journal": "Nature Methods",
+      "similarity": 0.6711409395973155,
+      "title": "Benchmarking spatial and single-cell transcriptomics integration methods",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "blood protein biomarkers of aging predict organ specific decline": {
+      "content_recall": 0.5,
+      "doi": "10.1097/01.nt.0000558058.80534.70",
+      "error": "",
+      "journal": "Neurology Today",
+      "similarity": 0.6504065040650406,
+      "title": "Blood Biomarkers Plus Gene Status Predict Cognitive Decline",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "bulk rna seq differential expression analysis reveals subtype specific drivers in breast cancer": {
+      "content_recall": 0.6,
+      "doi": "10.1101/2023.10.25.563901",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6231155778894473,
+      "title": "Replicability of bulk RNA-Seq differential expression and enrichment analysis results in cancer research",
+      "type": "posted-content",
+      "year": "2023"
+    },
+    "causal epigenetic clocks distinguish between harmful and adaptive changes ewmr": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1007/978-981-96-9837-0_6",
+      "error": "",
+      "journal": "Social Lives of Plants",
+      "similarity": 0.5100671140939598,
+      "title": "How Do Plants Distinguish Between Beneficial and Harmful Microorganisms?",
+      "type": "book-chapter",
+      "year": "2025"
+    },
+    "causal modelling of gene effects from regulators to targets at single cell scale": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1038/s41586-025-09866-3",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.7466666666666667,
+      "title": "Causal modelling of gene effects from regulators to programs to traits",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "cell cell communication atlas of the human immune system in health and disease": {
+      "content_recall": 0.5,
+      "doi": "10.21203/rs.3.rs-1438584/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.704225352112676,
+      "title": "An integrated cell atlas of the human lung in health and disease",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "cell free dna fragmentation patterns predict cancer type and stage": {
+      "content_recall": 0.625,
+      "doi": "10.3390/diagnostics12081896",
+      "error": "",
+      "journal": "Diagnostics",
+      "similarity": 0.8064516129032258,
+      "title": "Cell-Free DNA Fragmentation Patterns in a Cancer Cell Line",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "cell free rna transcriptomic profiling for non invasive cancer detection": {
+      "content_recall": 0.625,
+      "doi": "10.64898/2026.04.02.26349987",
+      "error": "",
+      "journal": "",
+      "similarity": 0.655367231638418,
+      "title": "Cell-free chromatin epigenomic profiling enables non-invasive pancreatic cancer cell-state identification",
+      "type": "posted-content",
+      "year": "2026"
+    },
+    "cell segmentation and phenotyping from multiplexed immunofluorescence images": {
+      "content_recall": 0.4,
+      "doi": "10.1007/978-1-0716-3557-5_15",
+      "error": "",
+      "journal": "Methods in Molecular Biology",
+      "similarity": 0.6870229007633588,
+      "title": "Cell Cycle Mapping Using Multiplexed Immunofluorescence",
+      "type": "book-chapter",
+      "year": "2024"
+    },
+    "cell type annotation using large language models trained on 50 million cells": {
+      "content_recall": 0.625,
+      "doi": "10.1093/bioadv/vbag001",
+      "error": "",
+      "journal": "Bioinformatics Advances",
+      "similarity": 0.7862068965517242,
+      "title": "Cell type annotation using large language models (LLMs) and CytoAnalyst",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "cell type discovery in the human heart using single nucleus multi omics": {
+      "content_recall": 0.4,
+      "doi": "10.1158/1538-7445.am2026-5921",
+      "error": "",
+      "journal": "Cancer Research",
+      "similarity": 0.5536723163841808,
+      "title": "Abstract 5921: Cell type-specific mapping of endometrial cancer risk genes using single-nucleus multi-omics",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "cell type specific eqtl mapping using deconvolution of bulk brain tissue": {
+      "content_recall": 0.5,
+      "doi": "10.1183/13993003.congress-2021.oa1366",
+      "error": "",
+      "journal": "Airway cell biology and immunopathology",
+      "similarity": 0.4772727272727273,
+      "title": "Cell type eQTL deconvolution of bronchial epithelium through integration of single cell and bulk RNA-seq",
+      "type": "proceedings-article",
+      "year": "2021"
+    },
+    "cellular neighborhood analysis in pancreatic ductal adenocarcinoma using multiplexed imaging": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1136/jitc-2022-sitc2022.0002",
+      "error": "",
+      "journal": "Regular and Young Investigator Award Abstracts",
+      "similarity": 0.7128712871287128,
+      "title": "2 Characterization of the tumor microenvironment in pancreatic ductal adenocarcinoma using multiplexed imaging",
+      "type": "proceedings-article",
+      "year": "2022"
+    },
+    "characterization of subclonal variants in hg002 genome in a bottle reference material": {
+      "content_recall": 1.0,
+      "doi": "10.1016/j.xgen.2025.101104",
+      "error": "",
+      "journal": "Cell Genomics",
+      "similarity": 0.783410138248848,
+      "title": "Characterization of subclonal variants in HG002 Genome in a Bottle reference material as a resource for benchmarking variant callers",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "chromatin accessibility landscape of the human brain across development": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1007/s11427-025-3039-0",
+      "error": "",
+      "journal": "Science China Life Sciences",
+      "similarity": 0.738255033557047,
+      "title": "Chromatin accessibility landscape during mammalian preimplantation development",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "chromatin conformation capture reveals 3d genome organization in stem cell differentiation": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.5352/jls.2012.22.11.1587",
+      "error": "",
+      "journal": "Journal of Life Science",
+      "similarity": 0.562874251497006,
+      "title": "3C (Chromatin Conformation Capture): A Technique to Study Chromatin Organization",
+      "type": "journal-article",
+      "year": "2012"
+    },
+    "circulating metabolites genetics and lifestyle factors in age related macular degeneration": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1586/17469899.4.1.79",
+      "error": "",
+      "journal": "Expert Review of Ophthalmology",
+      "similarity": 0.6617647058823529,
+      "title": "Lifestyle and age-related macular degeneration",
+      "type": "journal-article",
+      "year": "2009"
+    },
+    "circulating tumor dna profiling in early stage cancers reveals minimal residual disease": {
+      "content_recall": 0.6,
+      "doi": "10.46883/2022.25920975",
+      "error": "",
+      "journal": "ONCOLOGY",
+      "similarity": 0.6756756756756757,
+      "title": "Circulating Tumor DNA as a Marker of Minimal Residual Disease",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "clonal evolution and driver mutation dynamics in therapy related myeloid neoplasms": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.18632/oncotarget.14509",
+      "error": "",
+      "journal": "Oncotarget",
+      "similarity": 0.7086614173228346,
+      "title": "Clonal evolution in therapy-related neoplasms",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "clonal hematopoiesis and cardiovascular mortality in 400 000 individuals": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1016/j.exphem.2019.12.006",
+      "error": "",
+      "journal": "Experimental Hematology",
+      "similarity": 0.6984126984126984,
+      "title": "Clonal hematopoiesis, aging, and cardiovascular diseases",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "combinatorial crispr screening maps synthetic lethality in dna repair": {
+      "content_recall": 0.5,
+      "doi": "10.3390/cancers13071591",
+      "error": "",
+      "journal": "Cancers",
+      "similarity": 0.5655172413793104,
+      "title": "CRISPR Screens in Synthetic Lethality and Combinatorial Therapies for Cancer",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "complete metagenome assembled genomes from the human gut microbiome using long read sequencing": {
+      "content_recall": 0.7,
+      "doi": "10.1101/2024.05.10.593587",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7085201793721974,
+      "title": "Highly accurate metagenome-assembled genomes from human gut microbiota using long-read assembly, binning, and consolidation methods",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "comprehensive single cell reference atlas enables accurate bulk deconvolution of tumor microenvironment": {
+      "content_recall": 0.25,
+      "doi": "10.15252/msb.20209682",
+      "error": "",
+      "journal": "Molecular Systems Biology",
+      "similarity": 0.5975609756097561,
+      "title": "A single cell atlas of the human liver tumor microenvironment",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "comprehensive somatic mutation landscape of 10 000 tumors across 33 cancer types": {
+      "content_recall": 0.36363636363636365,
+      "doi": "10.1101/2025.08.12.669884",
+      "error": "",
+      "journal": "",
+      "similarity": 0.671875,
+      "title": "Mutational Landscape of TP53 Across Cancer Types",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "cross cohort validation of a blood based multi cancer early detection test": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1200/jco.2026.44.16_suppl.e22512",
+      "error": "",
+      "journal": "Journal of Clinical Oncology",
+      "similarity": 0.8211920529801324,
+      "title": "Clinical validation of a metabolomics-based multi-cancer early detection test.",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "cross population transferability of polygenic risk scores for complex diseases": {
+      "content_recall": 0.625,
+      "doi": "10.1007/s10519-026-10265-1",
+      "error": "",
+      "journal": "Behavior Genetics",
+      "similarity": 0.7469879518072289,
+      "title": "Insights into the Cross-Population Transferability of Polygenic Scores for Substance Use",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "cross species single cell analysis of pancreatic islets identifies conserved cell types": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1038/s41588-022-01197-7",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.6305418719211823,
+      "title": "Deep learning of cross-species single-cell landscapes identifies conserved regulatory programs underlying cell types",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "cross tissue cell composition estimation using methylation deconvolution": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.ymeth.2023.08.004",
+      "error": "",
+      "journal": "Methods",
+      "similarity": 0.5193370165745856,
+      "title": "Deconvolution of immune cell composition and biological age of hepatocellular carcinoma using DNA methylation",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "cross tissue gene co expression reveals shared genetic architecture of complex traits": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.ajhg.2017.09.022",
+      "error": "",
+      "journal": "The American Journal of Human Genetics",
+      "similarity": 0.7111111111111111,
+      "title": "Local Genetic Correlation Gives Insights into the Shared Genetic Architecture of Complex Traits",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "cut tag profiling of histone modifications in rare primary cells": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1007/978-1-0716-4168-2_22",
+      "error": "",
+      "journal": "Methods in Molecular Biology",
+      "similarity": 0.6382978723404256,
+      "title": "Genome-Wide Profiling of Histone Modifications in Fission Yeast Using CUT&amp;Tag",
+      "type": "book-chapter",
+      "year": "2025"
+    },
+    "deep generative models design functional protein sequences with desired properties": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.7554/elife.46935",
+      "error": "",
+      "journal": "eLife",
+      "similarity": 0.647887323943662,
+      "title": "Deep generative models for T cell receptor protein sequences",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "deep learning based clustering of spatial transcriptomics data reveals tumor niches": {
+      "content_recall": 0.375,
+      "doi": "10.1093/bioinformatics/btab704",
+      "error": "",
+      "journal": "Bioinformatics",
+      "similarity": 0.639344262295082,
+      "title": "Clustering spatial transcriptomics data",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "deep learning based survival analysis reveals prognostic biomarkers in glioblastoma": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.3892/ol.2019.10275",
+      "error": "",
+      "journal": "Oncology Letters",
+      "similarity": 0.7516778523489933,
+      "title": "ceRNA network analysis reveals prognostic markers for glioblastoma",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "deep learning based variant calling from long read sequencing data": {
+      "content_recall": 0.875,
+      "doi": "10.1101/2024.11.17.624050",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7973856209150327,
+      "title": "Clair3-RNA: A deep learning-based small variant caller for long-read RNA sequencing data",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "deep learning on histopathology images predicts molecular features in breast cancer": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.21203/rs.3.rs-2738738/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5211267605633803,
+      "title": "Breast Cancer Using Deep Learning and Histopathology Images",
+      "type": "posted-content",
+      "year": "2023"
+    },
+    "deep learning prediction of protein ligand binding affinity for drug discovery": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1038/s43588-023-00531-1",
+      "error": "",
+      "journal": "Nature Computational Science",
+      "similarity": 0.8026315789473685,
+      "title": "Efficient prediction of relative ligand binding affinity in drug discovery",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "deep learning predicts drug combination synergy across cancer cell lines": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1101/576017",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7105263157894737,
+      "title": "Multi-task learning predicts drug combination synergy in cells and in the clinic",
+      "type": "posted-content",
+      "year": "2019"
+    },
+    "deep learning predicts tcr antigen specificity from sequence alone": {
+      "content_recall": 0.5,
+      "doi": "10.1038/nmeth.3559",
+      "error": "",
+      "journal": "Nature Methods",
+      "similarity": 0.6486486486486487,
+      "title": "Deep learning to predict sequence specificity",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "deep mutational learning for the selection of therapeutic antibodies stable to sars cov 2 evolution": {
+      "content_recall": 0.9,
+      "doi": "10.1038/s41551-025-01353-4",
+      "error": "",
+      "journal": "Nature Biomedical Engineering",
+      "similarity": 0.7543859649122807,
+      "title": "Deep mutational learning for the selection of therapeutic antibodies resistant to the evolution of Omicron variants of SARS-CoV-2",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "deep mutational scanning of the human insulin receptor reveals a sequence structure function map": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41420-021-00799-0",
+      "error": "",
+      "journal": "Cell Death Discovery",
+      "similarity": 0.6697674418604651,
+      "title": "Microfluidic deep mutational scanning of the human executioner caspases reveals differences in structure and regulation",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "dietary metabolites regulate chromatin accessibility in intestinal stem cells": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1186/s12864-025-11405-3",
+      "error": "",
+      "journal": "BMC Genomics",
+      "similarity": 0.5621621621621622,
+      "title": "Chromatin remodeling protein BPTF mediates chromatin accessibility at gene promoters in planarian stem cells",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "digital pathology and genomic data integration for precision oncology": {
+      "content_recall": 1.0,
+      "doi": "10.3390/ijms27010379",
+      "error": "",
+      "journal": "International Journal of Molecular Sciences",
+      "similarity": 0.75,
+      "title": "AI-Driven Digital Pathology: Deep Learning and Multimodal Integration for Precision Oncology",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "dna methylation age acceleration predicts all cause mortality in diverse populations": {
+      "content_recall": 0.7,
+      "doi": "10.1186/s13059-015-0584-6",
+      "error": "",
+      "journal": "Genome Biology",
+      "similarity": 0.7612903225806451,
+      "title": "DNA methylation age of blood predicts all-cause mortality in later life",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "drug response signatures predict clinical benefit of combination therapies": {
+      "content_recall": 0.375,
+      "doi": "10.1016/s0167-8140(12)70863-0",
+      "error": "",
+      "journal": "Radiotherapy and Oncology",
+      "similarity": 0.5942028985507246,
+      "title": "SP-0524 HYPOXIA SIGNATURES PREDICT BENEFIT FROM RADIOSENSITIZERS",
+      "type": "journal-article",
+      "year": "2012"
+    },
+    "dynamic transcriptomic landscape of wound healing in diabetic patients": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1201/9781420014884.ch12",
+      "error": "",
+      "journal": "Nutrition and Disease Prevention",
+      "similarity": 0.6564885496183206,
+      "title": "Nutritional Strategies for Wound Healing in Diabetic Patients",
+      "type": "book-chapter",
+      "year": "2006"
+    },
+    "epigenetic age acceleration and risk of neurodegenerative diseases": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.tins.2018.05.005",
+      "error": "",
+      "journal": "Trends in Neurosciences",
+      "similarity": 0.8034188034188035,
+      "title": "Epigenetic Regulation in Neurodegenerative Diseases",
+      "type": "journal-article",
+      "year": "2018"
+    },
+    "epigenetic reprogramming during immune checkpoint therapy revealed by chip seq": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.1101/2022.08.31.506051",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6711409395973155,
+      "title": "Enhancer Reprogramming in Melanoma Immune Checkpoint Therapy Resistance",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "epigenome transcriptome integration reveals regulatory circuits in immune cell differentiation": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.1038/s41598-019-51838-x",
+      "error": "",
+      "journal": "Scientific Reports",
+      "similarity": 0.5368421052631579,
+      "title": "Transcriptome analysis reveals microvascular endothelial cell-dependent pericyte differentiation",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "exercise induced transcriptomic changes in human skeletal muscle across training states": {
+      "content_recall": 0.5,
+      "doi": "10.1055/s-2008-1025758",
+      "error": "",
+      "journal": "International Journal of Sports Medicine",
+      "similarity": 0.684931506849315,
+      "title": "Exercise-Induced Ultrastructural Changes in Skeletal Muscle*",
+      "type": "journal-article",
+      "year": "1986"
+    },
+    "explainable ai for clinical risk prediction in cardiovascular disease": {
+      "content_recall": 0.8571428571428571,
+      "doi": "10.3233/shti240574",
+      "error": "",
+      "journal": "Studies in Health Technology and Informatics",
+      "similarity": 0.7943262411347518,
+      "title": "Explainable AI Modeling in the Prediction of Cardiovascular Disease Risk",
+      "type": "book-chapter",
+      "year": "2024"
+    },
+    "external validation of machine learning diagnostic models in diverse clinical settings": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1101/2023.12.01.569626",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7555555555555555,
+      "title": "External validation of machine learning models - registered models and adaptive sample splitting",
+      "type": "posted-content",
+      "year": "2023"
+    },
+    "fine mapping and colocalization reveal drug target genes for inflammatory bowel disease": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41591-021-01551-y",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 0.6242038216560509,
+      "title": "Finding the right target for drug-resistant inflammatory bowel disease",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "foundation model for computational pathology enables transfer learning across tasks": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.1038/s41591-024-02856-4",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 0.6068965517241379,
+      "title": "A visual-language foundation model for computational pathology",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "foundation model for predicting effects of genetic variants on gene expression": {
+      "content_recall": 0.5,
+      "doi": "10.1097/00004872-201106001-00053",
+      "error": "",
+      "journal": "Journal of Hypertension",
+      "similarity": 0.6474820143884892,
+      "title": "THE INFLUENCE OF GENETIC VARIANTS ON BIGLYCAN GENE EXPRESSION",
+      "type": "journal-article",
+      "year": "2011"
+    },
+    "functional metagenomics reveals antibiotic resistance gene reservoirs in urban microbiomes": {
+      "content_recall": 0.625,
+      "doi": "10.1101/456517",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6989247311827957,
+      "title": "City-wide metagenomics uncover antibiotic resistance reservoirs in urban beach and sewage waters",
+      "type": "posted-content",
+      "year": "2018"
+    },
+    "gene co expression network analysis reveals modular architecture of alzheimer s disease": {
+      "content_recall": 0.625,
+      "doi": "10.1016/j.neulet.2020.134950",
+      "error": "",
+      "journal": "Neuroscience Letters",
+      "similarity": 0.6804123711340206,
+      "title": "Weighted gene co-expression network analysis reveals specific modules and biomarkers in Parkinson’s disease",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "gene regulatory network inference using single cell foundation model embeddings": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1016/j.coisb.2021.04.007",
+      "error": "",
+      "journal": "Current Opinion in Systems Biology",
+      "similarity": 0.7851851851851852,
+      "title": "Gene regulatory network inference in single-cell biology",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "genetic architecture of the human plasma proteome reveals causal disease mechanisms": {
+      "content_recall": 0.5,
+      "doi": "10.1073/pnas.1217238110",
+      "error": "",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "similarity": 0.49032258064516127,
+      "title": "Identification of genetic variants influencing the human plasma proteome",
+      "type": "journal-article",
+      "year": "2013"
+    },
+    "genome scale crispr screen identifies mediators of t cell exhaustion": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.7554/elife.47362.003",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7368421052631579,
+      "title": "Figure 1. A genome-scale CRISPR screen identifies modulators of NK effector functions.",
+      "type": "component",
+      "year": "None"
+    },
+    "genome wide analyses of cell free dna for therapeutic decision making in metastatic pancreatic cancer": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1126/sciadv.ads5002",
+      "error": "",
+      "journal": "Science Advances",
+      "similarity": 0.82,
+      "title": "Genome-wide analyses of cell-free DNA for therapeutic monitoring of patients with pancreatic cancer",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "genome wide association analyses of chronotype in 697 828 individuals": {
+      "content_recall": 1.0,
+      "doi": "10.1530/ey.16.1.1",
+      "error": "",
+      "journal": "Yearbook of Paediatric Endocrinology",
+      "similarity": 0.770949720670391,
+      "title": "Genome-wide association analyses of chronotype in 697, 828 individuals provides insights into circadian rhythms",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "genome wide association study of immune cell traits identifies novel susceptibility loci for autoimmune diseases": {
+      "content_recall": 0.5,
+      "doi": "10.1038/ng.2645",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.7357512953367875,
+      "title": "Genome-wide association study identifies two susceptibility loci for osteosarcoma",
+      "type": "journal-article",
+      "year": "2013"
+    },
+    "genome wide meta analysis of depression identifies 236 risk loci with biological insights": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.3389/fnins.2021.722592",
+      "error": "",
+      "journal": "Frontiers in Neuroscience",
+      "similarity": 0.6455696202531646,
+      "title": "Genome-Wide Meta-Analysis Identifies Two Novel Risk Loci for Epilepsy",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "germline somatic interaction in cancer predisposition revealed by paired sequencing": {
+      "content_recall": 0.5,
+      "doi": "10.1200/po.19.00062",
+      "error": "",
+      "journal": "JCO Precision Oncology",
+      "similarity": 0.5093167701863354,
+      "title": "Pediatric Somatic Tumor Sequencing Identifies Underlying Cancer Predisposition",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "graph based spatial analysis identifies prognostic cellular neighborhoods in melanoma": {
+      "content_recall": 0.5,
+      "doi": "10.1681/asn.20223311s1213d",
+      "error": "",
+      "journal": "Journal of the American Society of Nephrology",
+      "similarity": 0.6145251396648045,
+      "title": "SeqStain Based Spatialomic Profiling of Human Kidney Tissues Identifies Cellular Neighborhoods",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "graph neural networks predict drug drug interactions from molecular structure": {
+      "content_recall": 0.75,
+      "doi": "10.1371/journal.pcbi.1010812",
+      "error": "",
+      "journal": "PLOS Computational Biology",
+      "similarity": 0.723404255319149,
+      "title": "A dual graph neural network for drug–drug interactions prediction based on molecular structure and interactions",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "gut microbiome metabolome axis in inflammatory bowel disease a multi omic study": {
+      "content_recall": 0.625,
+      "doi": "10.3390/microorganisms4020020",
+      "error": "",
+      "journal": "Microorganisms",
+      "similarity": 0.7786259541984732,
+      "title": "Microbiome, Metabolome and Inflammatory Bowel Disease",
+      "type": "journal-article",
+      "year": "2016"
+    },
+    "gwas of gut microbiome composition in 18 000 individuals identifies host genetic determinants": {
+      "content_recall": 0.2727272727272727,
+      "doi": "10.18632/aging.203661",
+      "error": "",
+      "journal": "Aging",
+      "similarity": 0.5945945945945946,
+      "title": "GWAS of canines identifies potential aging determinants",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "hallmark gene signatures for characterizing functional states of tumor infiltrating t cells": {
+      "content_recall": 0.5,
+      "doi": "10.1200/jco.2018.36.5_suppl.205",
+      "error": "",
+      "journal": "Journal of Clinical Oncology",
+      "similarity": 0.5909090909090909,
+      "title": "Development of gene expression signatures characterizing the tumor-immune interaction.",
+      "type": "journal-article",
+      "year": "2018"
+    },
+    "harmonizing multi omic data across biobanks for federated analysis": {
+      "content_recall": 0.4,
+      "doi": "10.37044/osf.io/3x274",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5734265734265734,
+      "title": "Enhancing multi-omic analyses through a federated microbiome analysis service",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "high resolution multi omics enhances prediction and detection of smorf encoded proteins in the human gut microbiome": {
+      "content_recall": 1.0,
+      "doi": "10.1038/s41467-026-72762-5",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 1.0,
+      "title": "High-resolution multi-omics enhances prediction and detection of smORF-encoded proteins in the human gut microbiome",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "high resolution single cell atlas of the human kidney reveals disease associated cell states": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1681/asn.20213210s154b",
+      "error": "",
+      "journal": "Journal of the American Society of Nephrology",
+      "similarity": 0.631578947368421,
+      "title": "A Multimodal Single Cell and Spatial Atlas of the Human Kidney in Health and Disease Delineates Cell States Associated with CKD Outcomes",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "high resolution spatial transcriptomics reveals tumor microenvironment architecture in breast cancer": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1016/j.iotech.2024.100969",
+      "error": "",
+      "journal": "Immuno-Oncology and Technology",
+      "similarity": 0.7789473684210526,
+      "title": "216P Spatial transcriptomics reveals tumor-microenvironment heterogeneity of breast cancer",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "high throughput crispr activation screen identifies enhancer gene regulatory connections": {
+      "content_recall": 0.5,
+      "doi": "10.1074/jbc.ra118.006986",
+      "error": "",
+      "journal": "Journal of Biological Chemistry",
+      "similarity": 0.5894736842105263,
+      "title": "A high-throughput chemical–genetics screen in murine adipocytes identifies insulin-regulatory pathways",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "hippo yap signaling pathway orchestrates tissue regeneration and cancer progression": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.3390/genes7090055",
+      "error": "",
+      "journal": "Genes",
+      "similarity": 0.7239263803680982,
+      "title": "Targeting the Hippo Signaling Pathway for Tissue Regeneration and Cancer Therapy",
+      "type": "journal-article",
+      "year": "2016"
+    },
+    "host microbe interaction networks in the human gut revealed by metaproteomics": {
+      "content_recall": 0.5,
+      "doi": "10.1101/2025.05.02.651468",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5534591194968553,
+      "title": "Modeling host-microbe interactions in immunocompetent engineered human gut tissues",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "hybrid assembly of complex microbial communities using nanopore and illumina": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.17504/protocols.io.kxygxywyol8j/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5081967213114754,
+      "title": "Genome assembly (Nanopore and Illumina reads) v1",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "immune cell deconvolution of tumor infiltrating lymphocytes predicts immunotherapy response": {
+      "content_recall": 0.75,
+      "doi": "10.21203/rs.3.rs-1613398/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6494845360824743,
+      "title": "Early clonal expansion of tumor-infiltrating lymphocytes predicts response to immune checkpoint therapy",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "in silico perturbation with single cell foundation models predicts drug response": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1101/2024.10.02.616248",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5497076023391813,
+      "title": "PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "in vivo crispr screen identifies immune checkpoints in tumor microenvironment": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.semcancer.2019.06.021",
+      "error": "",
+      "journal": "Seminars in Cancer Biology",
+      "similarity": 0.704,
+      "title": "Immune checkpoints in the tumor microenvironment",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "integrated multi omics of the skin microbiome in atopic dermatitis": {
+      "content_recall": 1.0,
+      "doi": "10.1002/9781119593058.ch9",
+      "error": "",
+      "journal": "Skin Microbiome Handbook",
+      "similarity": 0.7899159663865546,
+      "title": "Dysbiosis of the Skin Microbiome in Atopic Dermatitis",
+      "type": "other",
+      "year": "2020"
+    },
+    "integrated single cell multi omics analysis of cognitive decline in alzheimer s disease": {
+      "content_recall": 1.0,
+      "doi": "10.1097/00002093-200401000-00006",
+      "error": "",
+      "journal": "Alzheimer Disease &amp; Associated Disorders",
+      "similarity": 0.6617647058823529,
+      "title": "Predicting Cognitive Decline in Alzheimer Disease",
+      "type": "journal-article",
+      "year": "2004"
+    },
+    "integration of 100 single cell datasets reveals a universal immune cell taxonomy": {
+      "content_recall": 0.2,
+      "doi": "10.1002/pmic.202300282",
+      "error": "",
+      "journal": "PROTEOMICS",
+      "similarity": 0.631578947368421,
+      "title": "Integration of single‐cell proteomic datasets through distinctive proteins in cell clusters",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "integration of gwas with chromatin interactions identifies noncoding causal variants": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41588-022-01075-2",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.5174129353233831,
+      "title": "Allelic imbalance of chromatin accessibility in cancer identifies candidate causal risk variants and their mechanisms",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "integrative analysis of spatial transcriptomics and scrna seq reveals disease associated niches": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1101/2025.01.15.633111",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5555555555555556,
+      "title": "Sequencing-based Spatial Transcriptomics with scRNA-seq Sensitivity",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "integrative multi omic profiling of endometrial cancer": {
+      "content_recall": 0.75,
+      "doi": "10.1021/acsomega.4c00375.s001",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6906474820143885,
+      "title": "Integrative analysis of multi-omic data for the characteristics of Endometrial Cancer",
+      "type": "component",
+      "year": "None"
+    },
+    "integrative multi omics reveals a regulatory and exhausted state t cell landscape in chronic lymphocytic leukemia": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1038/s41467-025-61822-x",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.7258064516129032,
+      "title": "Integrative multi-omics reveals a regulatory and exhausted T-cell landscape in CLL and identifies galectin-9 as an immunotherapy target",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "integrative multi omics reveals microbial genomic variants linked to autism spectrum disorder": {
+      "content_recall": 0.8333333333333334,
+      "doi": "10.1016/j.xcrm.2025.102516",
+      "error": "",
+      "journal": "Cell Reports Medicine",
+      "similarity": 0.8235294117647058,
+      "title": "Integrative multi-omics reveals microbial genomic variants driving altered host-microbe interactions in autism spectrum disorder",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "integrative pathway analysis of multi omic data in rheumatoid arthritis": {
+      "content_recall": 0.25,
+      "doi": "10.1021/acsomega.4c00375.s001",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6666666666666666,
+      "title": "Integrative analysis of multi-omic data for the characteristics of Endometrial Cancer",
+      "type": "component",
+      "year": "None"
+    },
+    "integrative single cell metabolomics and phenotypic profiling reveals heterogeneity during oxidative stress and senescence": {
+      "content_recall": 0.625,
+      "doi": "10.1038/s41467-025-57992-3",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.8650793650793651,
+      "title": "Integrative single-cell metabolomics and phenotypic profiling reveals metabolic heterogeneity of cellular oxidation and senescence",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "interplay of genetic predisposition plasma metabolome and lifestyle in cognitive ageing and dementia risk": {
+      "content_recall": 0.8,
+      "doi": "10.1038/s41591-025-03891-5",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 0.7058823529411765,
+      "title": "Interplay of genetic predisposition, plasma metabolome and Mediterranean diet in dementia risk and cognitive function",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "joint analysis of single cell rna and protein expression in cite seq": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41592-019-0466-z",
+      "error": "",
+      "journal": "Nature Methods",
+      "similarity": 0.60431654676259,
+      "title": "Joint analysis of heterogeneous single-cell RNA-seq dataset collections",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "joint profiling of chromatin accessibility and gene expression in immune cells": {
+      "content_recall": 0.8571428571428571,
+      "doi": "10.1126/science.aau0730",
+      "error": "",
+      "journal": "Science",
+      "similarity": 0.8875739644970414,
+      "title": "Joint profiling of chromatin accessibility and gene expression in thousands of single cells",
+      "type": "journal-article",
+      "year": "2018"
+    },
+    "large scale gwas identifies genetic loci associated with brain cortical thickness and surface area": {
+      "content_recall": 0.5,
+      "doi": "10.1016/s1569-9056(17)31978-4",
+      "error": "",
+      "journal": "European Urology Supplements",
+      "similarity": 0.6421052631578947,
+      "title": "Large-scale genetic study identifies new susceptibility loci associated with prostate cancer",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "ligand receptor analysis reveals tumor stroma crosstalk driving immunosuppression": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1016/s0960-9776(15)70016-0",
+      "error": "",
+      "journal": "The Breast",
+      "similarity": 0.5241379310344828,
+      "title": "PG 4.01 Tumor–stroma crosstalk: targeting stroma and inflammation",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "locityper enables targeted genotyping of complex disease loci using short read and long read whole genome sequencing": {
+      "content_recall": 0.4166666666666667,
+      "doi": "10.1038/s41588-025-02362-4",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.6483516483516484,
+      "title": "Locityper enables targeted genotyping of complex polymorphic genes",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "long read metagenomics of the ocean virome reveals novel viral lineages": {
+      "content_recall": 0.5,
+      "doi": "10.3390/v13122457",
+      "error": "",
+      "journal": "Viruses",
+      "similarity": 0.5664739884393064,
+      "title": "Metagenomics Analysis of the Wheat Virome Identifies Novel Plant and Fungal-Associated Viral Sequences",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "long read transcriptomics of a diverse human cohort improves gene annotation and disease variant interpretation": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1038/s41467-025-66096-x",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.7093596059113301,
+      "title": "Long-read transcriptomics of a diverse human cohort reveals ancestry bias in gene annotation",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "longitudinal analysis of the plasma metabolome in depression and anxiety": {
+      "content_recall": 0.6,
+      "doi": "10.1111/j.1467-6494.2006.00432.x",
+      "error": "",
+      "journal": "Journal of Personality",
+      "similarity": 0.6013071895424836,
+      "title": "Longitudinal Effects of Hope on Depression and Anxiety: A Latent Variable Analysis",
+      "type": "journal-article",
+      "year": "2007"
+    },
+    "longitudinal multi omic profiling of human aging reveals molecular trajectories": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.7150/thno.61832",
+      "error": "",
+      "journal": "Theranostics",
+      "similarity": 0.6303030303030303,
+      "title": "Multi-omic profiling of plasma reveals molecular alterations in children with COVID-19",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "longitudinal profiling of the microbiome at four body sites reveals core stability and individualized dynamics": {
+      "content_recall": 1.0,
+      "doi": "10.1016/j.chom.2024.02.012",
+      "error": "",
+      "journal": "Cell Host &amp; Microbe",
+      "similarity": 0.8943089430894309,
+      "title": "Longitudinal profiling of the microbiome at four body sites reveals core stability and individualized dynamics during health and disease",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "longitudinal proteomics reveals dynamic biomarkers for heart failure prognosis": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1021/acs.jproteome.3c00537.s002",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5816326530612245,
+      "title": "Proteomics Analysis of Serum Reveals Potential Biomarkers for Heart Failure Patients with Phlegm-Blood Stasis Syndrome",
+      "type": "component",
+      "year": "None"
+    },
+    "longitudinal single cell multiomic atlas of high risk neuroblastoma": {
+      "content_recall": 0.5,
+      "doi": "10.1101/2024.03.06.583588",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7105263157894737,
+      "title": "A longitudinal single-cell and spatial multiomic atlas of pediatric high-grade glioma",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "longitudinal tcr repertoire dynamics during checkpoint immunotherapy": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.3390/cells14151223",
+      "error": "",
+      "journal": "Cells",
+      "similarity": 0.5714285714285714,
+      "title": "Exploiting TCR Repertoire Analysis to Select Therapeutic TCRs for Cancer Immunotherapy",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "longitudinal transcriptomic profiling of sars cov 2 infection reveals immune trajectory": {
+      "content_recall": 0.5,
+      "doi": "10.3389/fimmu.2022.984553",
+      "error": "",
+      "journal": "Frontiers in Immunology",
+      "similarity": 0.5698324022346368,
+      "title": "Immune-profiling of SARS-CoV-2 viremic patients reveals dysregulated innate immune responses",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "machine learning based integration of transcriptome and digital pathology images for predicting chemoresistance in muscle invasive bladder cancer": {
+      "content_recall": 0.9285714285714286,
+      "doi": "10.1038/s12276-026-01718-y",
+      "error": "",
+      "journal": "Experimental &amp; Molecular Medicine",
+      "similarity": 0.9752650176678446,
+      "title": "Machine learning-based integration of transcriptome and digital pathology for predicting chemoresistance in muscle-invasive bladder cancer",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "machine learning guided protein design for therapeutic antibody optimization": {
+      "content_recall": 0.625,
+      "doi": "10.26434/chemrxiv-2024-wt75q-v2",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6751592356687898,
+      "title": "Machine Learning-Guided Strategies for Reaction Condition Design and Optimization",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "machine learning models predict antibiotic resistance from whole genome sequences": {
+      "content_recall": 0.75,
+      "doi": "10.3389/fmicb.2020.00048",
+      "error": "",
+      "journal": "Frontiers in Microbiology",
+      "similarity": 0.6968325791855203,
+      "title": "Evaluation of Machine Learning Models for Predicting Antimicrobial Resistance of Actinobacillus pleuropneumoniae From Whole Genome Sequences",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "madre modular and scalable pipeline for long read strain level metagenomic classification": {
+      "content_recall": 0.4,
+      "doi": "10.3389/fbinf.2022.846922",
+      "error": "",
+      "journal": "Frontiers in Bioinformatics",
+      "similarity": 0.6321243523316062,
+      "title": "MIntO: A Modular and Scalable Pipeline For Microbiome Metagenomic and Metatranscriptomic Data Integration",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "massively parallel functional testing of noncoding variants using crispr interference": {
+      "content_recall": 0.625,
+      "doi": "10.1016/j.ajhg.2020.12.003",
+      "error": "",
+      "journal": "The American Journal of Human Genetics",
+      "similarity": 0.6703910614525139,
+      "title": "Massively parallel functional testing of MSH2 missense variants conferring Lynch syndrome risk",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "maternal microbiome shapes infant immune development a longitudinal multi omic study": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.ajog.2021.11.1329",
+      "error": "",
+      "journal": "American Journal of Obstetrics and Gynecology",
+      "similarity": 0.46774193548387094,
+      "title": "A Multi-Site Study to Determine the Influence of the Maternal Microbiome, by Mode of Delivery, on Infant Gut Microbiome Development: Maternal Microbiome Legacy Project",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "mendelian randomization analysis of circulating metabolites and coronary artery disease risk": {
+      "content_recall": 0.625,
+      "doi": "10.2139/ssrn.4631478",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7934782608695652,
+      "title": "Mendelian Randomization Analysis of 22 Gastrointestinal Diseases and Coronary Artery Disease",
+      "type": "posted-content",
+      "year": "2023"
+    },
+    "metabolic pathway rewiring in drug resistant cancers revealed by crispr screening": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.1016/j.critrevonc.2020.102995",
+      "error": "",
+      "journal": "Critical Reviews in Oncology/Hematology",
+      "similarity": 0.6060606060606061,
+      "title": "Metabolic rewiring in melanoma drug-resistant cells",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "metabolic reprogramming drives histone modification changes in cancer": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.7150/ijbs.116088",
+      "error": "",
+      "journal": "International Journal of Biological Sciences",
+      "similarity": 0.6938775510204082,
+      "title": "Lactate metabolic reprogramming and histone lactylation modification in sepsis",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "metabolite sensing gpcrs link diet to epigenetic programming in macrophages": {
+      "content_recall": 0.375,
+      "doi": "10.3390/cancers12061411",
+      "error": "",
+      "journal": "Cancers",
+      "similarity": 0.5534591194968553,
+      "title": "Transcriptional, Epigenetic and Metabolic Programming of Tumor-Associated Macrophages",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "metabolome genome integration reveals metabolic disease risk architecture": {
+      "content_recall": 0.5,
+      "doi": "10.1111/jgh.16024",
+      "error": "",
+      "journal": "Journal of Gastroenterology and Hepatology",
+      "similarity": 0.6586826347305389,
+      "title": "Metabolome and transcriptome integration reveals metabolic profile of hepatocellular carcinoma",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "microbial signals in primary and metastatic brain tumors": {
+      "content_recall": 1.0,
+      "doi": "10.1038/s41591-025-03957-4",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 1.0,
+      "title": "Microbial signals in primary and metastatic brain tumors",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "minimal residual disease detection by ctdna in early stage colorectal cancer": {
+      "content_recall": 0.8888888888888888,
+      "doi": "10.1016/j.annonc.2020.08.531",
+      "error": "",
+      "journal": "Annals of Oncology",
+      "similarity": 0.6834170854271356,
+      "title": "420P Minimal residual disease detection and tracking tumour evolution using ctDNA in stage I-III colorectal cancer patients",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "mitochondrial activity scoring in single cells reveals metabolic heterogeneity in stem cells": {
+      "content_recall": 0.5,
+      "doi": "10.1007/978-3-030-11096-3_11",
+      "error": "",
+      "journal": "Advances in Experimental Medicine and Biology",
+      "similarity": 0.6165413533834586,
+      "title": "Mitochondrial Heterogeneity in Stem Cells",
+      "type": "book-chapter",
+      "year": "2019"
+    },
+    "mitoperturb seq identifies gene specific single cell mitochondrial phenotypes": {
+      "content_recall": 0.8571428571428571,
+      "doi": "10.1096/mmdmr2025.s05.p01",
+      "error": "",
+      "journal": "Video Digital Object Group",
+      "similarity": 0.8235294117647058,
+      "title": "MitoPerturb-Seq identifies gene-specific single-cell responses to mitochondrial DNA depletion",
+      "type": "dataset",
+      "year": "2025"
+    },
+    "molecular dynamics simulation of drug resistant kinase mutations reveals allosteric mechanisms": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1016/j.meegid.2018.11.001",
+      "error": "",
+      "journal": "Infection, Genetics and Evolution",
+      "similarity": 0.5670103092783505,
+      "title": "Molecular dynamics simulation analysis of conessine against multi drug resistant Serratia marcescens",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "molecular graph neural networks predict drug target interactions at scale": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1101/473074",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7297297297297297,
+      "title": "Graph Convolutional Neural Networks for Predicting Drug-Target Interactions",
+      "type": "posted-content",
+      "year": "2018"
+    },
+    "multi ancestry biobank analysis of glp 1 drug response": {
+      "content_recall": 0.4,
+      "doi": "10.1038/s41386-025-02117-z",
+      "error": "",
+      "journal": "Neuropsychopharmacology",
+      "similarity": 0.6056338028169014,
+      "title": "Multi-ancestry genome-wide association meta-analysis of buprenorphine treatment response",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "multi cancer early detection via cell free dna methylation profiling in 100 000 individuals": {
+      "content_recall": 0.5454545454545454,
+      "doi": "10.1182/blood-2025-1748",
+      "error": "",
+      "journal": "Blood",
+      "similarity": 0.5760869565217391,
+      "title": "Non-invasive detection and classification of lymphoma via cell-free DNA methylation profiling",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "multi ethnic genome wide association study of blood pressure identifies novel loci": {
+      "content_recall": 0.875,
+      "doi": "10.1038/s41467-017-01913-6",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.6844919786096256,
+      "title": "A large multi-ethnic genome-wide association study identifies novel genetic loci for intraocular pressure",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "multi modal integration reveals regulatory circuits in inflammatory disease": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.21203/rs.3.rs-8860995/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5780346820809249,
+      "title": "Multi-Modal Data Integration Reveals Functionally Credible Predictive Biomarkers in Ovarian Cancer",
+      "type": "posted-content",
+      "year": "2026"
+    },
+    "multi modal single cell profiling of the human bone marrow reveals hematopoietic hierarchy": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1126/scitranslmed.abf0113",
+      "error": "",
+      "journal": "Science Translational Medicine",
+      "similarity": 0.5925925925925926,
+      "title": "Single-cell profiling of human bone marrow progenitors reveals mechanisms of failing erythropoiesis in Diamond-Blackfan anemia",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "multi omic atlas identifies biological pathways and pharmacodynamic biomarkers of nivolumab response in psoriasis": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1016/j.euroneuro.2022.07.417",
+      "error": "",
+      "journal": "European Neuropsychopharmacology",
+      "similarity": 0.526829268292683,
+      "title": "T121. MULTI-OMIC NETWORK ANALYSIS IDENTIFIES KEY NEUROBIOLOGICAL PATHWAYS IN OPIOID ADDICTION",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "multi omic definition of metabolic obesity through adipose transcriptomics gut microbiome and plasma metabolomics": {
+      "content_recall": 0.6363636363636364,
+      "doi": "10.1038/s41591-025-04009-7",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 0.7722772277227723,
+      "title": "Multi-omic definition of metabolic obesity through adipose tissue–microbiome interactions",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "multi omic drug response profiling in patient derived xenografts": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1177/11769351221136056",
+      "error": "",
+      "journal": "Cancer Informatics",
+      "similarity": 0.7445255474452555,
+      "title": "Optimizing Drug Response Study Design in Patient-Derived Tumor Xenografts",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "multi omic integration improves survival prediction in acute myeloid leukemia": {
+      "content_recall": 0.625,
+      "doi": "10.1097/01.cot.0000668164.34765.bd",
+      "error": "",
+      "journal": "Oncology Times",
+      "similarity": 0.6993006993006993,
+      "title": "Venetoclax + Azacitidine Improves Survival in Acute Myeloid Leukemia",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "multi omic landscape of chronic kidney disease progression": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1007/978-3-030-83082-3_4",
+      "error": "",
+      "journal": "Approaches to Chronic Kidney Disease",
+      "similarity": 0.76,
+      "title": "Slowing Chronic Kidney Disease Progression",
+      "type": "book-chapter",
+      "year": "2022"
+    },
+    "multi omic profiling reveals determinants of human health and disease": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1038/s41586-025-09686-5",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.6713286713286714,
+      "title": "Multi-omic profiling reveals age-related immune dynamics in healthy adults",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "multi omic single cell analysis of tumor evolution in therapy resistant cancers": {
+      "content_recall": 0.5,
+      "doi": "10.1007/s44178-026-00261-0",
+      "error": "",
+      "journal": "Holistic Integrative Oncology",
+      "similarity": 0.6557377049180327,
+      "title": "Single-cell analysis reveals tumor cell evolution from ADT-naïve to castration-resistant prostate cancer",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "multi omics analysis of aging human brain reveals cell type specific changes": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1038/s41586-025-08838-x",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.6013986013986014,
+      "title": "Spatial multi-omics reveals cell-type-specific nuclear compartments",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "multi resolution analysis of enhancer promoter interactions in gene regulation": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.53846/goediss-11897",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7741935483870968,
+      "title": "High-resolution analysis of enhancer-promoter interactions and chromatin hubs",
+      "type": "dissertation",
+      "year": "None"
+    },
+    "multi tissue transcriptomic clock reveals organ specific aging rates": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1101/2025.01.28.635350",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6625,
+      "title": "Multi-tissue transcriptomic aging atlas reveals predictive aging biomarkers in the killifish",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "multimodal liquid biopsy and radiological signatures of pancreatic liver metastasis": {
+      "content_recall": 0.5,
+      "doi": "10.1007/s11605-023-05723-8",
+      "error": "",
+      "journal": "Journal of Gastrointestinal Surgery",
+      "similarity": 0.5443786982248521,
+      "title": "Liquid Biopsy by ctDNA in Liver Transplantation for Colorectal Cancer Liver Metastasis",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "mutational signature analysis of 12 000 whole genomes reveals novel processes": {
+      "content_recall": 0.375,
+      "doi": "10.1101/2022.01.23.477261",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5185185185185185,
+      "title": "Regional Mutational Signature Activities in Cancer Genomes",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "nad metabolism regulates sirtuin mediated histone deacetylation during aging": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1101/2022.09.08.507183",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5859872611464968,
+      "title": "Histone deacetylase 3 regulates microglial function through histone deacetylation",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "nanoparticle mediated gene delivery to immune cells transcriptomic evaluation": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1016/s1471-4914(02)00004-7",
+      "error": "",
+      "journal": "Trends in Molecular Medicine",
+      "similarity": 0.7153284671532847,
+      "title": "Nanoparticle-mediated gene delivery to tumour neovasculature",
+      "type": "journal-article",
+      "year": "2003"
+    },
+    "neuron glia communication network disruption in neurodegenerative diseases": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1016/j.neures.2010.07.402",
+      "error": "",
+      "journal": "Neuroscience Research",
+      "similarity": 0.6349206349206349,
+      "title": "Neuropathology of glia in neurodegenerative diseases",
+      "type": "journal-article",
+      "year": "2010"
+    },
+    "nf kappab signaling in chronic inflammation and age related diseases": {
+      "content_recall": 0.5,
+      "doi": "10.1002/mco2.104",
+      "error": "",
+      "journal": "MedComm",
+      "similarity": 0.7543859649122807,
+      "title": "NF‐κB signaling in inflammation and cancer",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "non invasive cervical cancer detection in urine using multimodal cfdna fragmentomics and methylomics": {
+      "content_recall": 0.5,
+      "doi": "10.1200/jco.2023.41.16_suppl.4128",
+      "error": "",
+      "journal": "Journal of Clinical Oncology",
+      "similarity": 0.4312267657992565,
+      "title": "Development and validation of a non-invasive cfDNA targeted sequencing assay for early-stage hepatocellular carcinoma detection using cfDNA methylation and fragmentomics.",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "oral gut microbial translocation in colorectal cancer revealed by strain level analysis": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.1103/physreve.99.032413",
+      "error": "",
+      "journal": "Physical Review E",
+      "similarity": 0.5786163522012578,
+      "title": "Extreme value analysis of gut microbial alterations in colorectal cancer",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "organoid based drug screening identifies personalized therapy for pancreatic cancer": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.36290/xon.2023.020",
+      "error": "",
+      "journal": "Onkologie",
+      "similarity": 0.6290322580645161,
+      "title": "Personalized therapy in pancreatic cancer",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "paired single cell rna and tcr sequencing reveals clonal dynamics in autoimmunity": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1158/2159-8290.cd-rw2021-095",
+      "error": "",
+      "journal": "Cancer Discovery",
+      "similarity": 0.6896551724137931,
+      "title": "Time-Series Single-Cell Sequencing Reveals Tumor Clonal Dynamics",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "pan cancer analysis of tumor mutational burden and immune pathway activation": {
+      "content_recall": 0.625,
+      "doi": "10.1038/s43856-021-00054-8",
+      "error": "",
+      "journal": "Communications Medicine",
+      "similarity": 0.6585365853658537,
+      "title": "Pan-cancer analysis of the effect of biopsy site on tumor mutational burden observations",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "pan cancer analysis of whole genomes reveals noncoding driver mutations": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1101/162784",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6728971962616822,
+      "title": "Pan-cancer analysis of whole genomes",
+      "type": "posted-content",
+      "year": "2017"
+    },
+    "pathway activity inference from transcriptomics using single sample gsea variants": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1371/journal.pcbi.1013666",
+      "error": "",
+      "journal": "PLOS Computational Biology",
+      "similarity": 0.5238095238095238,
+      "title": "Inferring pathway activity from single-cell and spatial transcriptomics data with PaaSc",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "perturb seq dissection of gene regulatory networks in human neurons": {
+      "content_recall": 0.5,
+      "doi": "10.1007/978-3-030-17938-0_29",
+      "error": "",
+      "journal": "Lecture Notes in Computer Science",
+      "similarity": 0.5801526717557252,
+      "title": "Analysis of Gene Regulatory Networks Inferred from ChIP-seq Data",
+      "type": "book-chapter",
+      "year": "2019"
+    },
+    "pharmacogenomic analysis in diverse populations reveals ancestry specific drug responses": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1016/j.euroneuro.2018.08.035",
+      "error": "",
+      "journal": "European Neuropsychopharmacology",
+      "similarity": 0.48,
+      "title": "28GENETIC ASSOCIATION ANALYSES IN DIVERSE ANCESTRY POPULATIONS",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "phenome wide association study of clonal hematopoiesis in 500 000 individuals": {
+      "content_recall": 0.5,
+      "doi": "10.1182/bloodadvances.2021006755",
+      "error": "",
+      "journal": "Blood Advances",
+      "similarity": 0.6666666666666666,
+      "title": "Monocytosis and its association with clonal hematopoiesis in community-dwelling individuals",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "platelets sequester extracellular dna capturing tumor derived mutations": {
+      "content_recall": 0.875,
+      "doi": "10.1126/science.adp3971",
+      "error": "",
+      "journal": "Science",
+      "similarity": 0.8609271523178808,
+      "title": "Platelets sequester extracellular DNA, capturing tumor-derived and free fetal DNA",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "polygenic risk scores for schizophrenia predict cognitive trajectory from childhood": {
+      "content_recall": 0.625,
+      "doi": "10.1038/nn.4040",
+      "error": "",
+      "journal": "Nature Neuroscience",
+      "similarity": 0.6666666666666666,
+      "title": "Polygenic risk scores for schizophrenia and bipolar disorder predict creativity",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "predicting cellular responses to chemical perturbations using deep generative models": {
+      "content_recall": 0.75,
+      "doi": "10.21203/rs.3.rs-3917469/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.8555555555555555,
+      "title": "Predicting transcriptional responses to novel chemical perturbations using deep generative model",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "predicting patient survival from multi modal clinical and molecular data using transformers": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1080/03610918.2011.636165",
+      "error": "",
+      "journal": "Communications in Statistics - Simulation and Computation",
+      "similarity": 0.5502645502645502,
+      "title": "Predicting Patient Survival from Proteomic Profile using Mass Spectrometry Data: An Empirical Study",
+      "type": "journal-article",
+      "year": "2013"
+    },
+    "protein language model predicts pathogenicity of missense mutations at scale": {
+      "content_recall": 0.5,
+      "doi": "10.1002/prot.26342",
+      "error": "",
+      "journal": "Proteins: Structure, Function, and Bioinformatics",
+      "similarity": 0.7153284671532847,
+      "title": "Circuit topology predicts pathogenicity of missense mutations",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "pseudotime analysis of t cell exhaustion trajectories in chronic infection": {
+      "content_recall": 0.6,
+      "doi": "10.3390/v12080799",
+      "error": "",
+      "journal": "Viruses",
+      "similarity": 0.703125,
+      "title": "Reversal of T Cell Exhaustion in Chronic HCV Infection",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "public tcr clonotypes in sars cov 2 infection predict disease severity": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1002/jmv.29199",
+      "error": "",
+      "journal": "Journal of Medical Virology",
+      "similarity": 0.6705202312138728,
+      "title": "Tracking antigen‐specific TCR clonotypes in SARS‐CoV‐2 infection reveals distinct severity trajectories",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "rare variant association analysis in 185 000 exomes reveals gene disease connections": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.21203/rs.3.rs-116709/v1",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5483870967741935,
+      "title": "An Effective Gene-Based Rare Variant Association Analysis Pipeline for Case-Control Studies of Disease",
+      "type": "posted-content",
+      "year": "2020"
+    },
+    "reactive oxygen species signaling in cancer immunity and immunotherapy resistance": {
+      "content_recall": 0.625,
+      "doi": "10.3389/978-2-8325-5032-8",
+      "error": "",
+      "journal": "Frontiers Research Topics",
+      "similarity": 0.6938775510204082,
+      "title": "Reactive Oxygen Species (ROS): Key Components in Cancer Immunotherapy",
+      "type": "edited-book",
+      "year": "2024"
+    },
+    "real world deployment of a fine tuned pathology foundation model for ai assisted screening of egfr mutations in lung adenocarcinoma": {
+      "content_recall": 0.6,
+      "doi": "10.1038/s41591-025-03780-x",
+      "error": "",
+      "journal": "Nature Medicine",
+      "similarity": 0.7012987012987013,
+      "title": "Real-world deployment of a fine-tuned pathology foundation model for lung cancer biomarker detection",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "real world pharmacogenomics in electronic health records reveals drug gene interactions": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1093/jamia/ocw161",
+      "error": "",
+      "journal": "Journal of the American Medical Informatics Association",
+      "similarity": 0.5868263473053892,
+      "title": "Synergistic drug combinations from electronic health records and gene expression",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "reference free deconvolution reveals hidden cell populations in bulk tissue rna seq": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.1101/2022.05.08.491077",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5562913907284768,
+      "title": "MuSiC2: cell type deconvolution for multi-condition bulk RNA-seq data",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "reference mapping of 5 million single cells enables rapid annotation of new datasets": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1038/s41592-019-0535-3",
+      "error": "",
+      "journal": "Nature Methods",
+      "similarity": 0.64,
+      "title": "Supervised classification enables rapid annotation of cell atlases",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "repeat element landscapes in cancer and cell free dna identify clinically relevant repeat characteristics": {
+      "content_recall": 0.5,
+      "doi": "10.1126/scitranslmed.adj9283",
+      "error": "",
+      "journal": "Science Translational Medicine",
+      "similarity": 0.5555555555555556,
+      "title": "Genome-wide repeat landscapes in cancer and cell-free DNA",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "replicability of single cell atlases across laboratories and platforms": {
+      "content_recall": 0.4,
+      "doi": "10.1101/2025.02.24.639959",
+      "error": "",
+      "journal": "",
+      "similarity": 0.5657894736842105,
+      "title": "Cluster replicability in single-cell and single-nucleus atlases of the mouse brain",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "restriction endonuclease based nanopore sensing of methylated cell free dna for pancreatic ductal adenocarcinoma detection": {
+      "content_recall": 0.4166666666666667,
+      "doi": "10.1016/j.ajpath.2018.03.020",
+      "error": "",
+      "journal": "The American Journal of Pathology",
+      "similarity": 0.6030150753768844,
+      "title": "Circulating Tumor Cells and Cell-Free DNA in Pancreatic Ductal Adenocarcinoma",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "rna velocity analysis reveals lineage bifurcation in intestinal stem cells": {
+      "content_recall": 0.5,
+      "doi": "10.1101/2025.05.08.652522",
+      "error": "",
+      "journal": "",
+      "similarity": 0.631578947368421,
+      "title": "Tet1 safeguards lineage allocation in intestinal stem cells",
+      "type": "posted-content",
+      "year": "2025"
+    },
+    "sceptre robust analysis of single cell crispr screens with improved statistical power": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.1186/s13059-021-02545-2",
+      "error": "",
+      "journal": "Genome Biology",
+      "similarity": 0.562874251497006,
+      "title": "SCEPTRE improves calibration and sensitivity in single-cell CRISPR screen analysis",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "scfoundation large scale foundation model for single cell transcriptomics": {
+      "content_recall": 0.8333333333333334,
+      "doi": "10.1101/2023.05.29.542705",
+      "error": "",
+      "journal": "",
+      "similarity": 0.8787878787878788,
+      "title": "Large Scale Foundation Model on Single-cell Transcriptomics",
+      "type": "posted-content",
+      "year": "2023"
+    },
+    "self supervised learning on whole slide images predicts immunotherapy response": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1109/tai.2024.3365779",
+      "error": "",
+      "journal": "IEEE Transactions on Artificial Intelligence",
+      "similarity": 0.6521739130434783,
+      "title": "Context-Aware Self-Supervised Learning of Whole Slide Images",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "senescence associated secretory phenotype signature predicts tissue aging": {
+      "content_recall": 0.625,
+      "doi": "10.1101/gad.290635.116",
+      "error": "",
+      "journal": "Genes &amp; Development",
+      "similarity": 0.7176470588235294,
+      "title": "The senescence-associated secretory phenotype induces cellular plasticity and tissue regeneration",
+      "type": "journal-article",
+      "year": "2017"
+    },
+    "shotgun metagenomics reveals microbial signatures associated with colorectal cancer": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1038/s41576-019-0126-2",
+      "error": "",
+      "journal": "Nature Reviews Genetics",
+      "similarity": 0.6451612903225806,
+      "title": "Microbial signatures of colorectal cancer",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "single cell and spatial transcriptomics implicate a switch from interferon to hypoxia dependent inflammation in gastric cancer": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41467-025-65421-8",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.6477732793522267,
+      "title": "Single-cell and spatial transcriptomics implicate a prognostic function of tertiary lymphoid structures in gastric cancer",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "single cell atac seq reveals chromatin regulatory programs in cancer": {
+      "content_recall": 0.5,
+      "doi": "10.1126/science.adk9217",
+      "error": "",
+      "journal": "Science",
+      "similarity": 0.7108433734939759,
+      "title": "Single-cell chromatin accessibility reveals malignant regulatory programs in primary human cancers",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "single cell chromatin and transcriptome analysis of cardiac remodeling after injury": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1007/s10143-024-02349-5",
+      "error": "",
+      "journal": "Neurosurgical Review",
+      "similarity": 0.6883116883116883,
+      "title": "Single-cell transcriptome analysis upon ECM-remodeling meningioma cells",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "single cell co expression network analysis identifies cell type specific regulatory modules": {
+      "content_recall": 0.5,
+      "doi": "10.1101/2022.10.06.511215",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7040816326530612,
+      "title": "Single-cell allele-specific expression analysis reveals dynamic and cell-type-specific regulatory effects",
+      "type": "posted-content",
+      "year": "2022"
+    },
+    "single cell crispr screening reveals context dependent essential genes in cancer": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.1038/s41586-024-07332-0",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.6282051282051282,
+      "title": "Single-cell analysis reveals context-dependent, cell-level selection of mtDNA",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "single cell foundation model enables rapid integration of new modalities": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.1371/journal.pcbi.1014231",
+      "error": "",
+      "journal": "PLOS Computational Biology",
+      "similarity": 0.6666666666666666,
+      "title": "Single-cell data integration across weakly linked modalities",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "single cell gene set enrichment analysis reveals cell type specific pathway activation": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.1016/j.ajpath.2025.12.015",
+      "error": "",
+      "journal": "The American Journal of Pathology",
+      "similarity": 0.6888888888888889,
+      "title": "Single-Cell Network Analysis Reveals Cell-Type–Specific Pathology following Retinal Detachment",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "single cell informed deconvolution reveals myeloid cell diversity in pancreatic cancer": {
+      "content_recall": 0.5,
+      "doi": "10.3389/fonc.2022.881871",
+      "error": "",
+      "journal": "Frontiers in Oncology",
+      "similarity": 0.6101694915254238,
+      "title": "Using Single Cell Transcriptomics to Elucidate the Myeloid Compartment in Pancreatic Cancer",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "single cell methylome and transcriptome co profiling in the human brain": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1093/hmg/ddaa038",
+      "error": "",
+      "journal": "Human Molecular Genetics",
+      "similarity": 0.7272727272727273,
+      "title": "Single cell transcriptome profiling of the human alcohol-dependent brain",
+      "type": "journal-article",
+      "year": "2020"
+    },
+    "single cell multi omics identifies metabolism linked mechanisms of resistance in acute myeloid leukemia": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.stem.2023.04.001",
+      "error": "",
+      "journal": "Cell Stem Cell",
+      "similarity": 0.6666666666666666,
+      "title": "Clonally resolved single-cell multi-omics identifies routes of cellular differentiation in acute myeloid leukemia",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "single cell multi omics of the developing human cortex": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1038/s41588-024-02008-x",
+      "error": "",
+      "journal": "Nature Genetics",
+      "similarity": 0.6666666666666666,
+      "title": "Single-cell 3D multi-omics during human brain development",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "single cell multiomics analysis reveals ctcf as a key regulator in embryonic lung development": {
+      "content_recall": 0.7142857142857143,
+      "doi": "10.1038/s41467-025-65757-1",
+      "error": "",
+      "journal": "Nature Communications",
+      "similarity": 0.7414634146341463,
+      "title": "Single-cell multiomics analysis reveals CTCF as a key regulator of lung morphogenesis and progenitor maintenance",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "single cell tcr and transcriptome analysis reveals tumor reactive t cell signatures": {
+      "content_recall": 0.4,
+      "doi": "10.5772/intechopen.84558",
+      "error": "",
+      "journal": "Transcriptome Analysis",
+      "similarity": 0.7164179104477612,
+      "title": "Single-Cell Transcriptome Analysis in Tumor Tissues",
+      "type": "book-chapter",
+      "year": "2019"
+    },
+    "single cell temporal dynamics of human immune response to viral infection": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1101/2020.08.19.255893",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6785714285714286,
+      "title": "Single-cell transcriptomics reveals immune response of intestinal cell types to viral infection",
+      "type": "posted-content",
+      "year": "2020"
+    },
+    "single cell transcriptomic aging clocks for human immune cells": {
+      "content_recall": 0.4,
+      "doi": "10.1093/nsr/nwaa180",
+      "error": "",
+      "journal": "National Science Review",
+      "similarity": 0.7563025210084033,
+      "title": "Single-cell transcriptomic landscape of human blood cells",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "single cell transcriptomic analysis reveals immune checkpoint pathway heterogeneity in tumor microenvironment": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1038/s41392-025-02226-7",
+      "error": "",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "similarity": 0.683982683982684,
+      "title": "Single-cell transcriptomic analysis reveals gut microbiota-immunotherapy synergy through modulating tumor microenvironment",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "single cell transcriptomic atlas of human blood immune cells across the lifespan": {
+      "content_recall": 0.8333333333333334,
+      "doi": "10.1016/j.celrep.2026.117072",
+      "error": "",
+      "journal": "Cell Reports",
+      "similarity": 0.8666666666666667,
+      "title": "Single-cell transcriptional and epigenomic landscape of human blood immune cells across the lifespan",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "single cell transcriptomic atlas of the human lung across development and disease": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1038/s41586-024-07493-y",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.7529411764705882,
+      "title": "Single-cell atlas of the human brain vasculature across development, adulthood and disease",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "single nucleotide variant profiling in liquid biopsy with sparse deep learning on targeted error corrected cfdna sequencing": {
+      "content_recall": 0.38461538461538464,
+      "doi": "10.1126/sciadv.aed1757",
+      "error": "",
+      "journal": "Science Advances",
+      "similarity": 0.6878306878306878,
+      "title": "Single-nucleotide variant profiling in liquid biopsy with RECO-Cas",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "somatic mosaicism across human tissues at single cell resolution": {
+      "content_recall": 0.8333333333333334,
+      "doi": "10.1038/s41586-025-09096-7",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.7192982456140351,
+      "title": "The Somatic Mosaicism across Human Tissues Network",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "somatic mutation and selection at population scale": {
+      "content_recall": 1.0,
+      "doi": "10.1038/s41586-025-09584-w",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 1.0,
+      "title": "Somatic mutation and selection at population scale",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "spatial deconvolution of visium data using single cell references across human tissues": {
+      "content_recall": 0.2857142857142857,
+      "doi": "10.1101/gr.272344.120",
+      "error": "",
+      "journal": "Genome Research",
+      "similarity": 0.632183908045977,
+      "title": "Likelihood-based deconvolution of bulk gene expression data using single-cell references",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "spatial metabolomics and epigenomics integration reveals metabolic epigenetic crosstalk in tumors": {
+      "content_recall": 0.375,
+      "doi": "10.1007/s11306-014-0713-3",
+      "error": "",
+      "journal": "Metabolomics",
+      "similarity": 0.5052631578947369,
+      "title": "Integration of untargeted metabolomics with transcriptomics reveals active metabolic pathways",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "spatial metabolomics reveals metabolic zonation in the liver microenvironment": {
+      "content_recall": 0.5,
+      "doi": "10.1016/s0168-8278(18)30327-1",
+      "error": "",
+      "journal": "Journal of Hepatology",
+      "similarity": 0.6216216216216216,
+      "title": "Spatial sorting of hepatocytes reveals broad zonation of liver proteome",
+      "type": "journal-article",
+      "year": "2018"
+    },
+    "spatial multi omics integration reveals cell type specific regulatory programs": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41586-025-08838-x",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.7034482758620689,
+      "title": "Spatial multi-omics reveals cell-type-specific nuclear compartments",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "spatial proteomic profiling of immune niches in human lymphoid tissues": {
+      "content_recall": 0.5,
+      "doi": "10.1093/pnasnexus/pgae285",
+      "error": "",
+      "journal": "PNAS Nexus",
+      "similarity": 0.6198830409356725,
+      "title": "Spatial immunophenotyping using multiplexed imaging of immune follicles in secondary lymphoid tissues",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "spatial transcriptomic atlas of the human fetal development": {
+      "content_recall": 0.8,
+      "doi": "10.1038/s42003-025-08070-3",
+      "error": "",
+      "journal": "Communications Biology",
+      "similarity": 0.671875,
+      "title": "Transcriptomic sex differences in early human fetal brain development",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "spatial transcriptomics guided analysis of h e images reveals tumor microenvironment": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1016/j.jbc.2026.112636",
+      "error": "",
+      "journal": "Journal of Biological Chemistry",
+      "similarity": 0.65,
+      "title": "Abstract 5646 Spatial Transcriptomics Meta-analysis Reveals Subtype-Specific Tumor Microenvironment in Breast Cancer",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "spatial transcriptomics reveals gene expression gradients in the developing human brain": {
+      "content_recall": 0.75,
+      "doi": "10.33545/26649926.2025.v7.i1d.680",
+      "error": "",
+      "journal": "International Journal of Biology Sciences",
+      "similarity": 0.7411764705882353,
+      "title": "Spatial transcriptomics mapping of gene expression in developing mouse brain cortex",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "spatially resolved cell cell communication in the developing human embryo": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1093/eurheartj/ehad655.3042",
+      "error": "",
+      "journal": "European Heart Journal",
+      "similarity": 0.6086956521739131,
+      "title": "A spatially-resolved multiomic cell atlas reveals gene regulatory networks underlying cell specification in the developing human heart",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "strain resolved metagenomics reveals microdiversity in clinical infections": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1038/s41564-025-02119-z",
+      "error": "",
+      "journal": "Nature Microbiology",
+      "similarity": 0.7142857142857143,
+      "title": "Genome-resolved metagenomics reveals microbiome diversity across 48 tick species",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "structural proteomics reveals the landscape of cancer driver mutations": {
+      "content_recall": 0.6666666666666666,
+      "doi": "10.1093/narcan/zcac040",
+      "error": "",
+      "journal": "NAR Cancer",
+      "similarity": 0.5536723163841808,
+      "title": "Systemic structural analysis of alterations reveals a common structural basis of driver mutations in cancer",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "structural variant discovery in 15 000 genomes using graph based genotyping": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1158/1538-7445.am2026-7274",
+      "error": "",
+      "journal": "Cancer Research",
+      "similarity": 0.576271186440678,
+      "title": "Abstract 7274: Structural variant signature discovery across &amp;gt;8,000 TCGA whole genomes using QuantHDP",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "structural variation in 1 019 diverse humans from long read sequencing": {
+      "content_recall": 1.0,
+      "doi": "10.1038/s41586-025-09290-7",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.9305555555555556,
+      "title": "Structural variation in 1,019 diverse humans based on long-read sequencing",
+      "type": "journal-article",
+      "year": "2025"
+    },
+    "subcellular spatial transcriptomics maps gene expression in intact tissues": {
+      "content_recall": 0.5,
+      "doi": "10.1038/s41587-022-01577-8",
+      "error": "",
+      "journal": "Nature Biotechnology",
+      "similarity": 0.6814814814814815,
+      "title": "Spatial transcriptomics with light barcodes in intact tissues",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "systematic colocalization analysis identifies causal genes for autoimmune diseases": {
+      "content_recall": 0.42857142857142855,
+      "doi": "10.1038/s41436-021-01243-5",
+      "error": "",
+      "journal": "Genetics in Medicine",
+      "similarity": 0.631578947368421,
+      "title": "An integrative multiomics analysis identifies putative causal genes for COVID-19 severity",
+      "type": "journal-article",
+      "year": "2021"
+    },
+    "systems level multi omics integration in inflammatory bowel disease": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.imlet.2014.07.014",
+      "error": "",
+      "journal": "Immunology Letters",
+      "similarity": 0.7008547008547008,
+      "title": "Multi-omics analysis of inflammatory bowel disease",
+      "type": "journal-article",
+      "year": "2014"
+    },
+    "targeting t cell plasticity in kidney and gut inflammation by in vivo single cell crispr screening": {
+      "content_recall": 0.875,
+      "doi": "10.1126/sciimmunol.add6774",
+      "error": "",
+      "journal": "Science Immunology",
+      "similarity": 0.9435897435897436,
+      "title": "Targeting T cell plasticity in kidney and gut inflammation by pooled single-cell CRISPR screening",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "temporal proteomic profiling reveals circadian regulated plasma proteins": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1021/pr500370g",
+      "error": "",
+      "journal": "Journal of Proteome Research",
+      "similarity": 0.6198830409356725,
+      "title": "Quantitative Proteomic Profiling Reveals Differentially Regulated Proteins in Cystic Fibrosis Cells",
+      "type": "journal-article",
+      "year": "2014"
+    },
+    "totalvi unified probabilistic model for single cell rna and protein": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1101/496810",
+      "error": "",
+      "journal": "",
+      "similarity": 0.6153846153846154,
+      "title": "Scalable probabilistic matrix factorization for single-cell RNA-seq analysis",
+      "type": "posted-content",
+      "year": "2018"
+    },
+    "trajectory inference reveals developmental continuum in human hematopoiesis": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.3389/fimmu.2022.898827",
+      "error": "",
+      "journal": "Frontiers in Immunology",
+      "similarity": 0.611764705882353,
+      "title": "Vitamin C deficiency reveals developmental differences between neonatal and adult hematopoiesis",
+      "type": "journal-article",
+      "year": "2022"
+    },
+    "trans ancestry genome wide association study of type 2 diabetes in 1 4 million individuals": {
+      "content_recall": 0.75,
+      "doi": "10.26226/morressier.5d9b6228ea541d6ca84937ab",
+      "error": "",
+      "journal": "",
+      "similarity": 0.8045977011494253,
+      "title": "Trans-ethnic association study of type 2 diabetes in more than a million individuals",
+      "type": "posted-content",
+      "year": "2019"
+    },
+    "transcriptome wide association study with colocalization identifies schizophrenia risk genes": {
+      "content_recall": 0.75,
+      "doi": "10.1017/s0033291723000417",
+      "error": "",
+      "journal": "Psychological Medicine",
+      "similarity": 0.6979166666666666,
+      "title": "Brain transcriptome-wide association study implicates novel risk genes underlying schizophrenia risk",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "transcriptomic meta analysis of neurodegenerative diseases reveals convergent pathways": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1038/nature10110",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.6746987951807228,
+      "title": "Transcriptomic analysis of autistic brain reveals convergent molecular pathology",
+      "type": "journal-article",
+      "year": "2011"
+    },
+    "transcriptomic signatures of treatment response in inflammatory bowel disease": {
+      "content_recall": 0.5714285714285714,
+      "doi": "10.1186/s13073-015-0162-2",
+      "error": "",
+      "journal": "Genome Medicine",
+      "similarity": 0.7746478873239436,
+      "title": "Transcriptomic landscape of lncRNAs in inflammatory bowel disease",
+      "type": "journal-article",
+      "year": "2015"
+    },
+    "transfer learning from single cell models to spatial transcriptomics data": {
+      "content_recall": 0.8,
+      "doi": "10.1101/2024.02.28.582493",
+      "error": "",
+      "journal": "",
+      "similarity": 0.7195121951219512,
+      "title": "Transfer learning of multicellular organization via single-cell and spatial transcriptomics",
+      "type": "posted-content",
+      "year": "2024"
+    },
+    "tumor mutational landscape and immune contexture jointly predict immunotherapy survival": {
+      "content_recall": 0.3333333333333333,
+      "doi": "10.1016/j.coi.2015.11.009",
+      "error": "",
+      "journal": "Current Opinion in Immunology",
+      "similarity": 0.6046511627906976,
+      "title": "Cancer immune contexture and immunotherapy",
+      "type": "journal-article",
+      "year": "2016"
+    },
+    "ultra deep sequencing reveals mutational burden in normal tissues during aging": {
+      "content_recall": 0.4444444444444444,
+      "doi": "10.1158/2767-9764.crc-23-0140",
+      "error": "",
+      "journal": "Cancer Research Communications",
+      "similarity": 0.6172839506172839,
+      "title": "Ultra-Deep Sequencing Reveals the Mutational Landscape of Classical Hodgkin Lymphoma",
+      "type": "journal-article",
+      "year": "2023"
+    },
+    "ultra sensitive detection of somatic mutations in cell free dna using error corrected sequencing": {
+      "content_recall": 0.6,
+      "doi": "10.1016/j.ebiom.2019.02.053",
+      "error": "",
+      "journal": "EBioMedicine",
+      "similarity": 0.7261904761904762,
+      "title": "Towards a more sensitive detection of somatic mutations in cell-free DNA",
+      "type": "journal-article",
+      "year": "2019"
+    },
+    "universal aging clock predicts death risk across multiple mammalian species": {
+      "content_recall": 0.4,
+      "doi": "10.1111/j.1600-0706.2012.20751.x",
+      "error": "",
+      "journal": "Oikos",
+      "similarity": 0.6,
+      "title": "Universal scaling of species‐abundance distributions across multiple scales",
+      "type": "journal-article",
+      "year": "2013"
+    },
+    "universal transcriptomic hallmarks of mammalian ageing and rejuvenation": {
+      "content_recall": 0.8333333333333334,
+      "doi": "10.1038/s41586-026-10542-3",
+      "error": "",
+      "journal": "Nature",
+      "similarity": 0.8920863309352518,
+      "title": "Universal transcriptomic hallmarks of mammalian ageing and mortality",
+      "type": "journal-article",
+      "year": "2026"
+    },
+    "wgcna identifies key hub genes in pancreatic cancer progression and metastasis": {
+      "content_recall": 0.5555555555555556,
+      "doi": "10.1097/01.cot.0001083644.59333.d1",
+      "error": "",
+      "journal": "Oncology Times",
+      "similarity": 0.7397260273972602,
+      "title": "New Analysis Identifies Key Markers in Pancreatic Cancer Progression",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "whole genome cell free dna analysis for comprehensive cancer detection": {
+      "content_recall": 0.8333333333333334,
+      "doi": "10.1200/po.24.00111",
+      "error": "",
+      "journal": "JCO Precision Oncology",
+      "similarity": 0.5368421052631579,
+      "title": "Genome-Scale Multimodal Analysis of Cell-Free DNA Whole-Methylome Sequencing for Noninvasive Esophageal Cancer Detection",
+      "type": "journal-article",
+      "year": "2024"
+    },
+    "zero shot cell type annotation across species using foundation models": {
+      "content_recall": 0.5,
+      "doi": "10.1016/j.aej.2025.12.065",
+      "error": "",
+      "journal": "Alexandria Engineering Journal",
+      "similarity": 0.6666666666666666,
+      "title": "Zero-shot attack detection in UAV networks using foundation models",
+      "type": "journal-article",
+      "year": "2026"
+    }
+  }
+}

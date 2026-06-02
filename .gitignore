@@ -35,7 +35,7 @@ sdist/
 var/
 wheels/
 *.egg-info/
-.installed.cfg
+.installed_cfg
 *.egg
 
 # Temporary files
@@ -45,3 +45,19 @@ wheels/
 
 # Claude Code artifacts
 .claude/
+
+# Large genomic data files (count matrices, hundreds of MB each)
+*.mtx
+
+# Third-party source code dumps (install via pip or git submodule)
+**/LINGER-main/
+
+# Job execution logs and artifacts
+**/jobs/
+
+# Example task raw data (download from GEO, not stored in git)
+04_待创建/example_tasks/**/data/
+04_待创建/example_tasks/**/*.pdf
+
+# OS metadata in data dirs
+**/data/.DS_Store

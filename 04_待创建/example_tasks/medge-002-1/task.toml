@@ -1,0 +1,35 @@
+version = "1.0"
+
+[metadata]
+author_name = "MedgeBench"
+difficulty = "hard"
+category = "genomics"
+task_type = "multiomics_integration"
+paper_doi = "10.1038/s41587-024-02182-7"
+
+[verifier]
+timeout_sec = 900.0
+
+[verifier.env]
+ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY}"
+MODEL_NAME = "claude-sonnet-4-6"
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 16384
+storage_mb = 20480
+gpus = 0
+allow_internet = true
+
+[medge]
+is_trap = false
+trap_type = ""
+scoring_llm_weight = 0.8
+scoring_verify_weight = 0.2
+expected_bare_score = 25
+expected_cheat_score = 70
+score_gap = 45

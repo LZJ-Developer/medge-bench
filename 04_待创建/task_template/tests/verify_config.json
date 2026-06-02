@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "type": "file_exists",
+      "path": "/app/output/[输出文件名]",
+      "weight": 10,
+      "description": "[检查项描述，如 差异表达结果文件存在]"
+    },
+    {
+      "type": "value_match",
+      "path": "/app/output/[输出文件名]",
+      "expected_file": "expected_outputs/[期望文件名]",
+      "match_strategy": "[exact / jaccard / rmse / cosine]",
+      "threshold": 0.7,
+      "weight": 20,
+      "description": "[检查项描述，如 Top 10 基因匹配度 ≥ 70%]"
+    },
+    {
+      "type": "code_executable",
+      "extract_from": "trace.md",
+      "weight": 15,
+      "description": "trace 中的代码可执行"
+    }
+  ],
+  "total_weight": 100,
+  "notes": "[可选：配置说明]"
+}
